@@ -2,13 +2,37 @@
   {
     "source": "tg:pickzonedaily",
     "tipster": "TG:pickzonedaily",
+    "homeTeam": "Arsenal",
+    "awayTeam": "Manchester City",
+    "league": "Premier League",
+    "kickoff": "2026-11-29T16:30:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "manchester city",
+    "odds": 1.74
+  },
+  {
+    "source": "tg:pickzonedaily",
+    "tipster": "TG:pickzonedaily",
+    "homeTeam": "Deportivo La Coruna",
+    "awayTeam": "Barcelona",
+    "league": "La Liga",
+    "kickoff": "2026-11-29T15:15:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "barcelona",
+    "odds": 1.6
+  },
+  {
+    "source": "tg:pickzonedaily",
+    "tipster": "TG:pickzonedaily",
     "homeTeam": "Lecce",
     "awayTeam": "Atalanta",
     "league": "Serie A",
     "kickoff": "2026-11-30T17:30:00.000Z",
     "dateVerified": true,
     "market": "1X2",
-    "selection": "away",
+    "selection": "atalanta",
     "odds": 1.94
   },
   {
@@ -20,31 +44,19 @@
     "kickoff": "2026-11-30T19:45:00.000Z",
     "dateVerified": true,
     "market": "1X2",
-    "selection": "away",
+    "selection": "ac milan",
     "odds": 1.73
   },
   {
     "source": "tg:pickzonedaily",
     "tipster": "TG:pickzonedaily",
-    "homeTeam": "Espanyol",
-    "awayTeam": "Getafe",
-    "league": "La Liga",
-    "kickoff": "2026-11-30T20:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 2.05
-  },
-  {
-    "source": "tg:pickzonedaily",
-    "tipster": "TG:pickzonedaily",
     "homeTeam": "Real Madrid",
-    "awayTeam": "Alaves",
+    "awayTeam": "Alavés",
     "league": "La Liga",
-    "kickoff": "2026-11-28T20:00:00.000Z",
-    "dateVerified": true,
+    "kickoff": "2026-11-29T18:00:00Z",
+    "dateVerified": false,
     "market": "1X2",
-    "selection": "home",
+    "selection": "real madrid",
     "odds": 1.78
   },
   {
@@ -53,10 +65,10 @@
     "homeTeam": "Torino",
     "awayTeam": "Lazio",
     "league": "Serie A",
-    "kickoff": "2026-11-28T17:00:00.000Z",
-    "dateVerified": true,
+    "kickoff": "2026-11-29T18:00:00Z",
+    "dateVerified": false,
     "market": "1X2",
-    "selection": "away",
+    "selection": "lazio",
     "odds": 2.2
   }
 ]
