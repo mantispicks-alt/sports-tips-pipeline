@@ -2,6 +2,19 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
+    "homeTeam": "Chungnam Asan FC",
+    "awayTeam": "Busan IPark",
+    "league": "KR2",
+    "kickoff": "2026-11-29T05:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 2.8,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
     "homeTeam": "Deportivo La Coruna",
     "awayTeam": "Barcelona",
     "league": "ES1",
@@ -93,27 +106,14 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Fulham FC",
-    "awayTeam": "AFC Bournemouth",
+    "homeTeam": "Fulham",
+    "awayTeam": "Bournemouth",
     "league": "UK1",
     "kickoff": "2026-11-29T14:05:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
     "odds": 2.7,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Chungnam Asan FC",
-    "awayTeam": "Busan IPark",
-    "league": "KR2",
-    "kickoff": "2026-11-29T05:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 2.8,
     "sport": "football"
   },
   {
@@ -127,6 +127,19 @@
     "market": "1X2",
     "selection": "away",
     "odds": 2.85,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "SpVgg Greuther Fürth",
+    "awayTeam": "Arminia Bielefeld",
+    "league": "DE2",
+    "kickoff": "2026-11-29T12:30:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 3,
     "sport": "football"
   }
 ]
