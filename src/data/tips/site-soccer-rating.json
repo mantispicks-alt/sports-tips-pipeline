@@ -54,6 +54,19 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
+    "homeTeam": "VV St. Truiden",
+    "awayTeam": "Ajax Amsterdam",
+    "league": "ECLCU",
+    "kickoff": "2026-11-29T00:00:00Z",
+    "dateVerified": false,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 2.2,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
     "homeTeam": "Shillong Lajong FC",
     "awayTeam": "Rajasthan United",
     "league": "IN2",
@@ -114,19 +127,6 @@
     "market": "1X2",
     "selection": "away",
     "odds": 2.6,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Fulham FC",
-    "awayTeam": "AFC Bournemouth",
-    "league": "UK1",
-    "kickoff": "2026-11-29T14:05:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 2.7,
     "sport": "football"
   }
 ]
