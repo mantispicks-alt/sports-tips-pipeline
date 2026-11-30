@@ -2,12 +2,12 @@
   {
     "source": "web:betagamers",
     "tipster": "BetaGamers",
-    "homeTeam": "Zeleznikar Pancevo",
+    "homeTeam": "Zeleznidar Pancevo",
     "awayTeam": "OFK Beograd",
-    "league": "Serbia Mozzart Bet Super Liga",
+    "league": "Serbia: Mozzart Bet Super Liga",
     "kickoff": "2026-11-30T00:00:00Z",
     "market": "1X2",
-    "selection": "home",
+    "selection": "away",
     "odds": null
   },
   {
@@ -15,7 +15,7 @@
     "tipster": "BetaGamers",
     "homeTeam": "AC Milan U23",
     "awayTeam": "Real Calepina",
-    "league": "Italy Serie D",
+    "league": "Italy: Serie D - Group B",
     "kickoff": "2026-11-30T00:00:00Z",
     "market": "1X2",
     "selection": "home",
@@ -26,7 +26,7 @@
     "tipster": "BetaGamers",
     "homeTeam": "Club Milano",
     "awayTeam": "Piacenza",
-    "league": "Italy Serie D",
+    "league": "Italy: Serie D - Group B",
     "kickoff": "2026-11-30T00:00:00Z",
     "market": "1X2",
     "selection": "away",
@@ -37,10 +37,43 @@
     "tipster": "BetaGamers",
     "homeTeam": "VfR Mannheim",
     "awayTeam": "FSV Frankfurt",
-    "league": "Germany Regionalliga Sudwest",
+    "league": "Germany: Regionalliga Sudwest",
     "kickoff": "2026-11-30T00:00:00Z",
     "market": "1X2",
     "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:betagamers",
+    "tipster": "BetaGamers",
+    "homeTeam": "Ural",
+    "awayTeam": "Shinnik Yaroslavl",
+    "league": "Russia: Fnl",
+    "kickoff": "2026-11-30T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:betagamers",
+    "tipster": "BetaGamers",
+    "homeTeam": "Ahrobiznes Volochysk",
+    "awayTeam": "Kolos Kovalivka",
+    "league": "Ukraine: Persha Liga",
+    "kickoff": "2026-11-30T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": null
+  },
+  {
+    "source": "web:betagamers",
+    "tipster": "BetaGamers",
+    "homeTeam": "Everton",
+    "awayTeam": "O'Higgins",
+    "league": "Chile: Liga De Primera",
+    "kickoff": "2026-11-30T00:00:00Z",
+    "market": "DC",
+    "selection": "x2",
     "odds": null
   }
 ]
