@@ -52,7 +52,7 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.54,
+    "odds": 1.53,
     "confidence": 0.61
   },
   {
@@ -122,7 +122,7 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.45,
+    "odds": 1.46,
     "confidence": 0.64
   },
   {
@@ -2130,6 +2130,20 @@
   {
     "source": "bzzoiro",
     "tipster": "BSD Market",
+    "homeTeam": "Boca Juniors",
+    "awayTeam": "Club Atlético Platense",
+    "league": "Copa Argentina",
+    "kickoff": "2026-12-02T23:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.5,
+    "confidence": 0.63
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
     "homeTeam": "New England Revolution",
     "awayTeam": "Philadelphia Union",
     "league": "MLS",
@@ -3806,6 +3820,34 @@
     "selection": "over",
     "odds": 1.61,
     "confidence": 0.59
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "Celtic",
+    "awayTeam": "St. Johnstone",
+    "league": "Scottish Premiership",
+    "kickoff": "2026-12-05T15:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.15,
+    "confidence": 0.79
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "Celtic",
+    "awayTeam": "St. Johnstone",
+    "league": "Scottish Premiership",
+    "kickoff": "2026-12-05T15:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.33,
+    "confidence": 0.72
   },
   {
     "source": "bzzoiro",
