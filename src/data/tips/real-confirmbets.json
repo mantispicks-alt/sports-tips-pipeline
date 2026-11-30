@@ -68,6 +68,17 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
+    "homeTeam": "Casa Pia AC",
+    "awayTeam": "SC Braga",
+    "league": "Portugal Primeira Liga",
+    "kickoff": "2026-11-30T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
     "homeTeam": "Cagliari",
     "awayTeam": "AC Milan",
     "league": "Italy Serie A",
@@ -90,13 +101,14 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
-    "homeTeam": "Shakhtar Donetsk",
-    "awayTeam": "Bukovyna Chernivtsi",
-    "league": "Ukraine Premier League",
+    "homeTeam": "OB",
+    "awayTeam": "FC Nordsjaelland",
+    "league": "Denmark Superliga",
     "kickoff": "2026-11-30T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
-    "odds": null
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 1.5
   },
   {
     "source": "web:confirmbets",
@@ -112,23 +124,13 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
-    "homeTeam": "Chindia Targoviste",
-    "awayTeam": "Ramnicu Valcea",
-    "league": "Romania Liga II",
+    "homeTeam": "Torpedo Kutaisi",
+    "awayTeam": "FC Gagra",
+    "league": "Georgia Erovnuli Liga",
     "kickoff": "2026-11-30T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
-    "odds": null
-  },
-  {
-    "source": "web:confirmbets",
-    "tipster": "ConfirmBets",
-    "homeTeam": "Goztepe",
-    "awayTeam": "Trabzonspor",
-    "league": "Turkiye Süper Lig",
-    "kickoff": "2026-11-30T00:00:00Z",
-    "market": "1X2",
-    "selection": "away",
-    "odds": null
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 1.5
   }
 ]
