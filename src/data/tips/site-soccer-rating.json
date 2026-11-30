@@ -2,7 +2,7 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Numancia",
+    "homeTeam": "CD Numancia",
     "awayTeam": "Athletic Bilbao",
     "league": "ESCUP",
     "kickoff": "2026-12-01T20:00:00.000Z",
@@ -54,19 +54,6 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Lecce",
-    "awayTeam": "Atalanta",
-    "league": "IT1",
-    "kickoff": "2026-11-30T17:30:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 1.85,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
     "homeTeam": "St. Truidense VV",
     "awayTeam": "Ajax Amsterdam",
     "league": "ECLCU",
@@ -93,19 +80,6 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "UD Levante Valencia",
-    "awayTeam": "CD Alaves",
-    "league": "ES1",
-    "kickoff": "2026-11-30T00:00:00Z",
-    "dateVerified": false,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 2.6,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
     "homeTeam": "RSC Anderlecht",
     "awayTeam": "TSG Hoffenheim",
     "league": "ELCUP",
@@ -127,6 +101,32 @@
     "market": "1X2",
     "selection": "away",
     "odds": 2.6,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Levante UD",
+    "awayTeam": "Deportivo Alaves",
+    "league": "ES1",
+    "kickoff": "2026-12-12T13:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 2.6,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "RC Lens",
+    "awayTeam": "Bodoe/Glimt",
+    "league": "CLCUP",
+    "kickoff": "2026-12-09T13:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 2.85,
     "sport": "football"
   }
 ]
