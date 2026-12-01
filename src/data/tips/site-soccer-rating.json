@@ -2,7 +2,7 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Numancia",
+    "homeTeam": "CD Numancia",
     "awayTeam": "Athletic Bilbao",
     "league": "ESCUP",
     "kickoff": "2026-12-01T20:00:00.000Z",
@@ -93,27 +93,14 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "RSC Anderlecht",
-    "awayTeam": "TSG Hoffenheim",
-    "league": "ELCUP",
-    "kickoff": "2026-12-10T17:45:00.000Z",
+    "homeTeam": "Real Zaragoza",
+    "awayTeam": "Burgos CF",
+    "league": "ESCUP",
+    "kickoff": "2026-12-03T20:00:00.000Z",
     "dateVerified": true,
     "market": "1X2",
-    "selection": "away",
-    "odds": 2.6,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "FC Kairat Almaty",
-    "awayTeam": "CS Universitatea Craiova",
-    "league": "ECLCU",
-    "kickoff": "2026-12-10T15:30:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 2.6,
+    "selection": "home",
+    "odds": 2.5,
     "sport": "football"
   },
   {
@@ -126,6 +113,19 @@
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
+    "odds": 2.6,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "RSC Anderlecht",
+    "awayTeam": "TSG Hoffenheim",
+    "league": "ELCUP",
+    "kickoff": "2026-12-10T17:45:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
     "odds": 2.6,
     "sport": "football"
   }
