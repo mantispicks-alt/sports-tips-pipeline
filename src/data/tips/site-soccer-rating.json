@@ -2,7 +2,7 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "CD Numancia",
+    "homeTeam": "Numancia",
     "awayTeam": "Athletic Bilbao",
     "league": "ESCUP",
     "kickoff": "2026-12-01T20:00:00.000Z",
@@ -93,19 +93,6 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Levante UD",
-    "awayTeam": "Deportivo Alaves",
-    "league": "ES1",
-    "kickoff": "2026-12-12T13:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 2.6,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
     "homeTeam": "RSC Anderlecht",
     "awayTeam": "TSG Hoffenheim",
     "league": "ELCUP",
@@ -126,6 +113,19 @@
     "dateVerified": true,
     "market": "1X2",
     "selection": "away",
+    "odds": 2.6,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Levante UD",
+    "awayTeam": "Deportivo Alaves",
+    "league": "ES1",
+    "kickoff": "2026-12-12T13:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
     "odds": 2.6,
     "sport": "football"
   }
