@@ -1584,6 +1584,48 @@
   {
     "source": "bzzoiro",
     "tipster": "BSD Market",
+    "homeTeam": "Heart of Midlothian",
+    "awayTeam": "Aberdeen",
+    "league": "Scottish Premiership",
+    "kickoff": "2026-12-02T19:45:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.56,
+    "confidence": 0.6
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "Heart of Midlothian",
+    "awayTeam": "Aberdeen",
+    "league": "Scottish Premiership",
+    "kickoff": "2026-12-02T19:45:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.52,
+    "confidence": 0.61
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "Heart of Midlothian",
+    "awayTeam": "Aberdeen",
+    "league": "Scottish Premiership",
+    "kickoff": "2026-12-02T19:45:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": 1.59,
+    "confidence": 0.58
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
     "homeTeam": "Eintracht Frankfurt",
     "awayTeam": "Borussia Dortmund",
     "league": "DFB Pokal",
@@ -1668,44 +1710,30 @@
   {
     "source": "bzzoiro",
     "tipster": "BSD Market",
-    "homeTeam": "Heart of Midlothian",
-    "awayTeam": "Aberdeen",
+    "homeTeam": "Dundee FC",
+    "awayTeam": "Celtic",
     "league": "Scottish Premiership",
     "kickoff": "2026-12-02T19:45:00.000Z",
     "dateVerified": true,
     "sport": "football",
     "market": "1X2",
-    "selection": "home",
-    "odds": 1.56,
-    "confidence": 0.6
+    "selection": "away",
+    "odds": 1.32,
+    "confidence": 0.71
   },
   {
     "source": "bzzoiro",
     "tipster": "BSD Market",
-    "homeTeam": "Heart of Midlothian",
-    "awayTeam": "Aberdeen",
+    "homeTeam": "Dundee FC",
+    "awayTeam": "Celtic",
     "league": "Scottish Premiership",
     "kickoff": "2026-12-02T19:45:00.000Z",
     "dateVerified": true,
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.52,
-    "confidence": 0.61
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
-    "homeTeam": "Heart of Midlothian",
-    "awayTeam": "Aberdeen",
-    "league": "Scottish Premiership",
-    "kickoff": "2026-12-02T19:45:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": 1.59,
-    "confidence": 0.58
+    "odds": 1.41,
+    "confidence": 0.66
   },
   {
     "source": "bzzoiro",
@@ -1804,34 +1832,6 @@
     "selection": "yes",
     "odds": 1.57,
     "confidence": 0.59
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
-    "homeTeam": "Dundee FC",
-    "awayTeam": "Celtic",
-    "league": "Scottish Premiership",
-    "kickoff": "2026-12-02T19:45:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "1X2",
-    "selection": "away",
-    "odds": 1.32,
-    "confidence": 0.71
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
-    "homeTeam": "Dundee FC",
-    "awayTeam": "Celtic",
-    "league": "Scottish Premiership",
-    "kickoff": "2026-12-02T19:45:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.41,
-    "confidence": 0.66
   },
   {
     "source": "bzzoiro",
@@ -2334,7 +2334,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.54,
+    "odds": 1.53,
     "confidence": 0.6
   },
   {
@@ -2374,10 +2374,10 @@
     "kickoff": "2026-12-03T11:00:00.000Z",
     "dateVerified": true,
     "sport": "football",
-    "market": "1X2",
-    "selection": "away",
-    "odds": 1.8,
-    "confidence": 0.5
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": 1.62,
+    "confidence": 0.57
   },
   {
     "source": "bzzoiro",
@@ -2920,23 +2920,23 @@
     "kickoff": "2026-12-04T17:30:00.000Z",
     "dateVerified": true,
     "sport": "football",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.66,
-    "confidence": 0.56
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": 1.6,
+    "confidence": 0.58
   },
   {
     "source": "bzzoiro",
     "tipster": "BSD Market",
-    "homeTeam": "Arminia Bielefeld",
-    "awayTeam": "SG Dynamo Dresden",
+    "homeTeam": "Energie Cottbus",
+    "awayTeam": "VfL Osnabrück",
     "league": "2. Bundesliga",
     "kickoff": "2026-12-04T17:30:00.000Z",
     "dateVerified": true,
     "sport": "football",
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": 1.58,
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.56,
     "confidence": 0.59
   },
   {
@@ -2948,24 +2948,10 @@
     "kickoff": "2026-12-04T17:30:00.000Z",
     "dateVerified": true,
     "sport": "football",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.54,
-    "confidence": 0.6
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
-    "homeTeam": "Energie Cottbus",
-    "awayTeam": "VfL Osnabrück",
-    "league": "2. Bundesliga",
-    "kickoff": "2026-12-04T17:30:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.44,
-    "confidence": 0.64
+    "odds": 1.46,
+    "confidence": 0.63
   },
   {
     "source": "bzzoiro",
@@ -3230,8 +3216,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.43,
-    "confidence": 0.65
+    "odds": 1.44,
+    "confidence": 0.64
   },
   {
     "source": "bzzoiro",
@@ -3328,8 +3314,8 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "no",
-    "odds": 1.54,
-    "confidence": 0.59
+    "odds": 1.53,
+    "confidence": 0.6
   },
   {
     "source": "bzzoiro",
@@ -3456,20 +3442,6 @@
     "selection": "home",
     "odds": 1.8,
     "confidence": 0.51
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
-    "homeTeam": "Pisa",
-    "awayTeam": "Sampdoria",
-    "league": "Serie B",
-    "kickoff": "2026-12-04T19:30:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": 1.66,
-    "confidence": 0.56
   },
   {
     "source": "bzzoiro",
@@ -3832,7 +3804,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.75,
+    "odds": 1.76,
     "confidence": 0.52
   },
   {
@@ -3846,8 +3818,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.57,
-    "confidence": 0.6
+    "odds": 1.63,
+    "confidence": 0.57
   },
   {
     "source": "bzzoiro",
@@ -3860,8 +3832,8 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.53,
-    "confidence": 0.61
+    "odds": 1.58,
+    "confidence": 0.59
   },
   {
     "source": "bzzoiro",
@@ -3874,42 +3846,14 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.57,
-    "confidence": 0.6
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
-    "homeTeam": "1. FC Nürnberg",
-    "awayTeam": "VfL Bochum 1848",
-    "league": "2. Bundesliga",
-    "kickoff": "2026-12-05T12:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": 1.5,
-    "confidence": 0.63
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
-    "homeTeam": "Karlsruher SC",
-    "awayTeam": "Holstein Kiel",
-    "league": "2. Bundesliga",
-    "kickoff": "2026-12-05T12:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "OU25",
-    "selection": "over",
     "odds": 1.53,
     "confidence": 0.61
   },
   {
     "source": "bzzoiro",
     "tipster": "BSD Market",
-    "homeTeam": "Karlsruher SC",
-    "awayTeam": "Holstein Kiel",
+    "homeTeam": "1. FC Nürnberg",
+    "awayTeam": "VfL Bochum 1848",
     "league": "2. Bundesliga",
     "kickoff": "2026-12-05T12:00:00.000Z",
     "dateVerified": true,
@@ -3917,43 +3861,43 @@
     "market": "BTTS",
     "selection": "yes",
     "odds": 1.44,
-    "confidence": 0.65
+    "confidence": 0.64
   },
   {
     "source": "bzzoiro",
     "tipster": "BSD Market",
-    "homeTeam": "Al-Fayha",
-    "awayTeam": "Al-Fateh",
-    "league": "Saudi Pro League",
-    "kickoff": "2026-12-05T12:15:00.000Z",
+    "homeTeam": "Karlsruher SC",
+    "awayTeam": "Holstein Kiel",
+    "league": "2. Bundesliga",
+    "kickoff": "2026-12-05T12:00:00.000Z",
     "dateVerified": true,
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.66,
-    "confidence": 0.57
+    "odds": 1.57,
+    "confidence": 0.59
   },
   {
     "source": "bzzoiro",
     "tipster": "BSD Market",
-    "homeTeam": "Al-Fayha",
-    "awayTeam": "Al-Fateh",
-    "league": "Saudi Pro League",
-    "kickoff": "2026-12-05T12:15:00.000Z",
+    "homeTeam": "Karlsruher SC",
+    "awayTeam": "Holstein Kiel",
+    "league": "2. Bundesliga",
+    "kickoff": "2026-12-05T12:00:00.000Z",
     "dateVerified": true,
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.53,
-    "confidence": 0.61
+    "odds": 1.47,
+    "confidence": 0.63
   },
   {
     "source": "bzzoiro",
     "tipster": "BSD Market",
-    "homeTeam": "Bolton Wanderers",
-    "awayTeam": "Blackburn Rovers",
-    "league": "Championship",
-    "kickoff": "2026-12-05T12:30:00.000Z",
+    "homeTeam": "Al-Fayha",
+    "awayTeam": "Al-Fateh",
+    "league": "Saudi Pro League",
+    "kickoff": "2026-12-05T12:15:00.000Z",
     "dateVerified": true,
     "sport": "football",
     "market": "OU25",
@@ -3964,10 +3908,10 @@
   {
     "source": "bzzoiro",
     "tipster": "BSD Market",
-    "homeTeam": "Bolton Wanderers",
-    "awayTeam": "Blackburn Rovers",
-    "league": "Championship",
-    "kickoff": "2026-12-05T12:30:00.000Z",
+    "homeTeam": "Al-Fayha",
+    "awayTeam": "Al-Fateh",
+    "league": "Saudi Pro League",
+    "kickoff": "2026-12-05T12:15:00.000Z",
     "dateVerified": true,
     "sport": "football",
     "market": "BTTS",
@@ -4002,6 +3946,34 @@
     "selection": "over",
     "odds": 1.39,
     "confidence": 0.67
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "Bolton Wanderers",
+    "awayTeam": "Blackburn Rovers",
+    "league": "Championship",
+    "kickoff": "2026-12-05T12:30:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.66,
+    "confidence": 0.57
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "Bolton Wanderers",
+    "awayTeam": "Blackburn Rovers",
+    "league": "Championship",
+    "kickoff": "2026-12-05T12:30:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": 1.53,
+    "confidence": 0.61
   },
   {
     "source": "bzzoiro",
@@ -4128,6 +4100,20 @@
     "selection": "over",
     "odds": 1.61,
     "confidence": 0.58
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "Real Sociedad B",
+    "awayTeam": "Leganés",
+    "league": "Segunda División",
+    "kickoff": "2026-12-05T13:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": 1.58,
+    "confidence": 0.59
   },
   {
     "source": "bzzoiro",
@@ -5868,34 +5854,6 @@
   {
     "source": "bzzoiro",
     "tipster": "BSD Market",
-    "homeTeam": "RC Lens",
-    "awayTeam": "Le Havre",
-    "league": "Ligue 1",
-    "kickoff": "2026-12-05T19:45:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.36,
-    "confidence": 0.68
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
-    "homeTeam": "RC Lens",
-    "awayTeam": "Le Havre",
-    "league": "Ligue 1",
-    "kickoff": "2026-12-05T19:45:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.53,
-    "confidence": 0.62
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
     "homeTeam": "Paris FC",
     "awayTeam": "Le Mans",
     "league": "Ligue 1",
@@ -5966,6 +5924,34 @@
   {
     "source": "bzzoiro",
     "tipster": "BSD Market",
+    "homeTeam": "RC Lens",
+    "awayTeam": "Le Havre",
+    "league": "Ligue 1",
+    "kickoff": "2026-12-05T19:45:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.36,
+    "confidence": 0.68
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "RC Lens",
+    "awayTeam": "Le Havre",
+    "league": "Ligue 1",
+    "kickoff": "2026-12-05T19:45:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.53,
+    "confidence": 0.62
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
     "homeTeam": "FC Barcelona",
     "awayTeam": "Celta Vigo",
     "league": "La Liga",
@@ -5990,6 +5976,20 @@
     "selection": "over",
     "odds": 1.22,
     "confidence": 0.78
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "CD Tenerife",
+    "awayTeam": "CD Eldense",
+    "league": "Segunda División",
+    "kickoff": "2026-12-05T20:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "under",
+    "odds": 1.57,
+    "confidence": 0.6
   },
   {
     "source": "bzzoiro",
@@ -6228,6 +6228,76 @@
     "selection": "under",
     "odds": 1.61,
     "confidence": 0.58
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "Arda Kardzhali",
+    "awayTeam": "FK Dunav Ruse",
+    "league": "Parva Liga",
+    "kickoff": "2026-12-06T10:45:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.45,
+    "confidence": 0.63
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "SC Heerenveen",
+    "awayTeam": "SC Cambuur",
+    "league": "Eredivisie",
+    "kickoff": "2026-12-06T11:15:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.61,
+    "confidence": 0.58
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "SC Heerenveen",
+    "awayTeam": "SC Cambuur",
+    "league": "Eredivisie",
+    "kickoff": "2026-12-06T11:15:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.36,
+    "confidence": 0.7
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "SC Heerenveen",
+    "awayTeam": "SC Cambuur",
+    "league": "Eredivisie",
+    "kickoff": "2026-12-06T11:15:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": 1.44,
+    "confidence": 0.65
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "Genoa",
+    "awayTeam": "Torino",
+    "league": "Serie A",
+    "kickoff": "2026-12-06T11:30:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "under",
+    "odds": 1.61,
+    "confidence": 0.59
   },
   {
     "source": "bzzoiro",
