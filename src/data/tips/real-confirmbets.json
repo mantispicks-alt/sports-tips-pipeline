@@ -2,6 +2,28 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
+    "homeTeam": "Barcelona",
+    "awayTeam": "Atletico Madrid",
+    "league": "Spain LaLiga",
+    "kickoff": "2026-12-02T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Newcastle United",
+    "awayTeam": "Manchester United",
+    "league": "England Premier League",
+    "kickoff": "2026-12-02T00:00:00Z",
+    "market": "DC",
+    "selection": "1x",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
     "homeTeam": "Dundee FC",
     "awayTeam": "Celtic",
     "league": "Scotland Premiership",
@@ -38,12 +60,12 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
-    "homeTeam": "AFC Bournemouth",
-    "awayTeam": "Brighton",
-    "league": "England Premier League",
+    "homeTeam": "Real Sociedad",
+    "awayTeam": "Real Madrid",
+    "league": "Spain LaLiga",
     "kickoff": "2026-12-02T00:00:00Z",
-    "market": "DNB",
-    "selection": "home",
+    "market": "1X2",
+    "selection": "away",
     "odds": null
   },
   {
@@ -60,13 +82,34 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
-    "homeTeam": "Chelsea",
-    "awayTeam": "Crystal Palace",
+    "homeTeam": "Dundee FC",
+    "awayTeam": "Celtic",
+    "league": "Scotland Premiership",
+    "kickoff": "2026-12-02T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Hull City",
+    "awayTeam": "Nottingham Forest",
     "league": "England Premier League",
     "kickoff": "2026-12-02T00:00:00Z",
-    "market": "OU25",
-    "selection": "over",
-    "odds": null,
-    "line": 1.5
+    "market": "1X2",
+    "selection": "away",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Real Sociedad",
+    "awayTeam": "Real Madrid",
+    "league": "Spain LaLiga",
+    "kickoff": "2026-12-02T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": null
   }
 ]
