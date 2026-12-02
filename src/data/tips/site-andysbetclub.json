@@ -2,9 +2,22 @@
   {
     "source": "site:andysbetclub",
     "tipster": "Andy's Bet Club",
+    "homeTeam": "Hull",
+    "awayTeam": "Nott'm Forest",
+    "league": "Premier League",
+    "kickoff": "2026-12-02T19:30:00.000Z",
+    "dateVerified": true,
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": null,
+    "sport": "football"
+  },
+  {
+    "source": "site:andysbetclub",
+    "tipster": "Andy's Bet Club",
     "homeTeam": "Bayer Leverkusen",
     "awayTeam": "RB Leipzig",
-    "league": "Bundesliga",
+    "league": "Various",
     "kickoff": "2026-12-02T17:00:00.000Z",
     "dateVerified": true,
     "market": "BTTS",
@@ -28,27 +41,15 @@
   {
     "source": "site:andysbetclub",
     "tipster": "Andy's Bet Club",
-    "homeTeam": "Hull",
-    "awayTeam": "Nott'm Forest",
+    "homeTeam": "Newcastle",
+    "awayTeam": "Man United",
     "league": "Premier League",
-    "kickoff": "2026-12-02T19:30:00.000Z",
+    "kickoff": "2026-12-02T20:15:00.000Z",
     "dateVerified": true,
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": 3.62,
-    "sport": "football"
-  },
-  {
-    "source": "site:andysbetclub",
-    "tipster": "Andy's Bet Club",
-    "homeTeam": "Liverpool FC",
-    "awayTeam": "Sunderland AFC",
-    "league": "Premier League",
-    "kickoff": "2026-12-02T19:30:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 2,
-    "sport": "football"
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "sport": "football",
+    "line": 0.5
   }
 ]
