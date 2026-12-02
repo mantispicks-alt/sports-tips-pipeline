@@ -38,7 +38,7 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.6,
+    "odds": 1.61,
     "confidence": 0.58
   },
   {
@@ -66,8 +66,36 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.62,
-    "confidence": 0.57
+    "odds": 1.6,
+    "confidence": 0.58
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "Keçiörengücü",
+    "awayTeam": "Mardin 1969 Spor",
+    "league": "Ziraat Turkiye Kupasi",
+    "kickoff": "2026-12-02T10:30:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.64,
+    "confidence": 0.56
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "Keçiörengücü",
+    "awayTeam": "Mardin 1969 Spor",
+    "league": "Ziraat Turkiye Kupasi",
+    "kickoff": "2026-12-02T10:30:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": 1.54,
+    "confidence": 0.6
   },
   {
     "source": "bzzoiro",
@@ -94,7 +122,49 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.64,
+    "odds": 1.63,
+    "confidence": 0.57
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "1461 Trabzon",
+    "awayTeam": "Sarıyer",
+    "league": "Ziraat Turkiye Kupasi",
+    "kickoff": "2026-12-02T10:30:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.7,
+    "confidence": 0.54
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "1461 Trabzon",
+    "awayTeam": "Sarıyer",
+    "league": "Ziraat Turkiye Kupasi",
+    "kickoff": "2026-12-02T10:30:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.63,
+    "confidence": 0.57
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "1461 Trabzon",
+    "awayTeam": "Sarıyer",
+    "league": "Ziraat Turkiye Kupasi",
+    "kickoff": "2026-12-02T10:30:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": 1.63,
     "confidence": 0.57
   },
   {
@@ -142,76 +212,6 @@
   {
     "source": "bzzoiro",
     "tipster": "BSD Market",
-    "homeTeam": "Keçiörengücü",
-    "awayTeam": "Mardin 1969 Spor",
-    "league": "Ziraat Turkiye Kupasi",
-    "kickoff": "2026-12-02T10:30:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.64,
-    "confidence": 0.56
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
-    "homeTeam": "Keçiörengücü",
-    "awayTeam": "Mardin 1969 Spor",
-    "league": "Ziraat Turkiye Kupasi",
-    "kickoff": "2026-12-02T10:30:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": 1.55,
-    "confidence": 0.6
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
-    "homeTeam": "1461 Trabzon",
-    "awayTeam": "Sarıyer",
-    "league": "Ziraat Turkiye Kupasi",
-    "kickoff": "2026-12-02T10:30:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.7,
-    "confidence": 0.54
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
-    "homeTeam": "1461 Trabzon",
-    "awayTeam": "Sarıyer",
-    "league": "Ziraat Turkiye Kupasi",
-    "kickoff": "2026-12-02T10:30:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.63,
-    "confidence": 0.57
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
-    "homeTeam": "1461 Trabzon",
-    "awayTeam": "Sarıyer",
-    "league": "Ziraat Turkiye Kupasi",
-    "kickoff": "2026-12-02T10:30:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": 1.63,
-    "confidence": 0.57
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
     "homeTeam": "Silivrispor",
     "awayTeam": "Bursaspor",
     "league": "Ziraat Turkiye Kupasi",
@@ -222,20 +222,6 @@
     "selection": "away",
     "odds": 1.76,
     "confidence": 0.52
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
-    "homeTeam": "Silivrispor",
-    "awayTeam": "Bursaspor",
-    "league": "Ziraat Turkiye Kupasi",
-    "kickoff": "2026-12-02T10:30:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": 1.65,
-    "confidence": 0.56
   },
   {
     "source": "bzzoiro",
@@ -374,8 +360,8 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.56,
-    "confidence": 0.59
+    "odds": 1.55,
+    "confidence": 0.6
   },
   {
     "source": "bzzoiro",
@@ -416,8 +402,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.67,
-    "confidence": 0.54
+    "odds": 1.56,
+    "confidence": 0.58
   },
   {
     "source": "bzzoiro",
@@ -430,8 +416,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.65,
-    "confidence": 0.57
+    "odds": 1.48,
+    "confidence": 0.62
   },
   {
     "source": "bzzoiro",
@@ -446,20 +432,6 @@
     "selection": "yes",
     "odds": 1.57,
     "confidence": 0.59
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
-    "homeTeam": "GKS Tychy",
-    "awayTeam": "Chrobry Głogów",
-    "league": "Puchar Polski",
-    "kickoff": "2026-12-02T14:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": 1.64,
-    "confidence": 0.57
   },
   {
     "source": "bzzoiro",
@@ -492,20 +464,6 @@
   {
     "source": "bzzoiro",
     "tipster": "BSD Market",
-    "homeTeam": "OKS Odra Opole",
-    "awayTeam": "Ruch Chorzów",
-    "league": "Puchar Polski",
-    "kickoff": "2026-12-02T17:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": 1.65,
-    "confidence": 0.56
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
     "homeTeam": "Bayer 04 Leverkusen",
     "awayTeam": "RB Leipzig",
     "league": "DFB Pokal",
@@ -514,8 +472,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.32,
-    "confidence": 0.71
+    "odds": 1.31,
+    "confidence": 0.72
   },
   {
     "source": "bzzoiro",
@@ -542,8 +500,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.57,
-    "confidence": 0.59
+    "odds": 1.59,
+    "confidence": 0.58
   },
   {
     "source": "bzzoiro",
@@ -556,8 +514,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.56,
-    "confidence": 0.6
+    "odds": 1.59,
+    "confidence": 0.59
   },
   {
     "source": "bzzoiro",
@@ -570,8 +528,8 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.61,
-    "confidence": 0.58
+    "odds": 1.63,
+    "confidence": 0.57
   },
   {
     "source": "bzzoiro",
@@ -654,7 +612,7 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.44,
+    "odds": 1.43,
     "confidence": 0.65
   },
   {
@@ -683,7 +641,7 @@
     "market": "BTTS",
     "selection": "yes",
     "odds": 1.61,
-    "confidence": 0.58
+    "confidence": 0.57
   },
   {
     "source": "bzzoiro",
@@ -738,7 +696,7 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.62,
+    "odds": 1.63,
     "confidence": 0.57
   },
   {
@@ -878,7 +836,7 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.64,
+    "odds": 1.63,
     "confidence": 0.57
   },
   {
@@ -906,7 +864,7 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.42,
+    "odds": 1.43,
     "confidence": 0.65
   },
   {
@@ -1004,7 +962,7 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.57,
+    "odds": 1.58,
     "confidence": 0.59
   },
   {
@@ -1046,8 +1004,8 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.56,
-    "confidence": 0.6
+    "odds": 1.58,
+    "confidence": 0.59
   },
   {
     "source": "bzzoiro",
@@ -1102,8 +1060,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.39,
-    "confidence": 0.67
+    "odds": 1.38,
+    "confidence": 0.68
   },
   {
     "source": "bzzoiro",
@@ -1156,23 +1114,9 @@
     "kickoff": "2026-12-02T20:00:00.000Z",
     "dateVerified": true,
     "sport": "football",
-    "market": "1X2",
-    "selection": "away",
-    "odds": 1.8,
-    "confidence": 0.5
-  },
-  {
-    "source": "bzzoiro",
-    "tipster": "BSD Market",
-    "homeTeam": "Polonia Warszawa",
-    "awayTeam": "Raków Częstochowa",
-    "league": "Puchar Polski",
-    "kickoff": "2026-12-02T20:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.59,
+    "odds": 1.58,
     "confidence": 0.59
   },
   {
@@ -1187,7 +1131,7 @@
     "market": "BTTS",
     "selection": "yes",
     "odds": 1.53,
-    "confidence": 0.6
+    "confidence": 0.61
   },
   {
     "source": "bzzoiro",
@@ -1270,8 +1214,8 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.63,
-    "confidence": 0.57
+    "odds": 1.66,
+    "confidence": 0.56
   },
   {
     "source": "bzzoiro",
@@ -1298,7 +1242,7 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.55,
+    "odds": 1.56,
     "confidence": 0.6
   },
   {
@@ -1396,8 +1340,8 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "no",
-    "odds": 1.54,
-    "confidence": 0.6
+    "odds": 1.56,
+    "confidence": 0.59
   },
   {
     "source": "bzzoiro",
@@ -1438,7 +1382,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.08,
+    "odds": 1.07,
     "confidence": 0.88
   },
   {
@@ -1452,7 +1396,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.2,
+    "odds": 1.21,
     "confidence": 0.78
   },
   {
@@ -1466,7 +1410,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.72,
+    "odds": 1.73,
     "confidence": 0.54
   },
   {
@@ -1495,7 +1439,7 @@
     "market": "BTTS",
     "selection": "yes",
     "odds": 1.51,
-    "confidence": 0.61
+    "confidence": 0.62
   },
   {
     "source": "bzzoiro",
@@ -1508,7 +1452,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.66,
+    "odds": 1.65,
     "confidence": 0.57
   },
   {
@@ -1522,8 +1466,8 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.57,
-    "confidence": 0.59
+    "odds": 1.56,
+    "confidence": 0.6
   },
   {
     "source": "bzzoiro",
@@ -1550,8 +1494,8 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.58,
-    "confidence": 0.59
+    "odds": 1.56,
+    "confidence": 0.6
   },
   {
     "source": "bzzoiro",
@@ -1578,8 +1522,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.81,
-    "confidence": 0.51
+    "odds": 1.79,
+    "confidence": 0.52
   },
   {
     "source": "bzzoiro",
@@ -1606,8 +1550,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.56,
-    "confidence": 0.59
+    "odds": 1.64,
+    "confidence": 0.57
   },
   {
     "source": "bzzoiro",
@@ -1662,8 +1606,8 @@
     "sport": "football",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.49,
-    "confidence": 0.62
+    "odds": 1.55,
+    "confidence": 0.6
   },
   {
     "source": "bzzoiro",
@@ -7754,6 +7698,34 @@
     "selection": "yes",
     "odds": 1.57,
     "confidence": 0.59
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "Kongsvinger",
+    "awayTeam": "Stabæk Fotball",
+    "league": "Eliteserien",
+    "kickoff": "2026-12-06T16:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.25,
+    "confidence": 0.76
+  },
+  {
+    "source": "bzzoiro",
+    "tipster": "BSD Market",
+    "homeTeam": "Kongsvinger",
+    "awayTeam": "Stabæk Fotball",
+    "league": "Eliteserien",
+    "kickoff": "2026-12-06T16:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": 1.25,
+    "confidence": 0.75
   },
   {
     "source": "bzzoiro",
