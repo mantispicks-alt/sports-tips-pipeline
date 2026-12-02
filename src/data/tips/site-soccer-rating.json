@@ -54,6 +54,19 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
+    "homeTeam": "Fortuna Koln",
+    "awayTeam": "Hansa Rostock",
+    "league": "DE3",
+    "kickoff": "2026-12-05T13:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 2.15,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
     "homeTeam": "St. Truidense VV",
     "awayTeam": "Ajax Amsterdam",
     "league": "ECLCU",
@@ -94,7 +107,7 @@
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
     "homeTeam": "Real Zaragoza",
-    "awayTeam": "Burgos",
+    "awayTeam": "Burgos CF",
     "league": "ESCUP",
     "kickoff": "2026-12-03T20:00:00.000Z",
     "dateVerified": true,
@@ -113,19 +126,6 @@
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
-    "odds": 2.6,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "RSC Anderlecht",
-    "awayTeam": "TSG Hoffenheim",
-    "league": "ELCUP",
-    "kickoff": "2026-12-10T17:45:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
     "odds": 2.6,
     "sport": "football"
   }
