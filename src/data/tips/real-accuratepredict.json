@@ -2,17 +2,6 @@
   {
     "source": "web:accuratepredict",
     "tipster": "AccuratePredict",
-    "homeTeam": "Dynamo Kyiv U19",
-    "awayTeam": "Obolon' Kyiv U19",
-    "league": "Ukraine U19 League",
-    "kickoff": "2026-12-02T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
-    "odds": null
-  },
-  {
-    "source": "web:accuratepredict",
-    "tipster": "AccuratePredict",
     "homeTeam": "Rukh Vynnyky U19",
     "awayTeam": "Metalist 1925 U19",
     "league": "Ukraine U19 League",
@@ -24,12 +13,25 @@
   {
     "source": "web:accuratepredict",
     "tipster": "AccuratePredict",
-    "homeTeam": "LNZ Cherkasy U19",
-    "awayTeam": "Shakhtar Donetsk U19",
-    "league": "Ukraine U19 League",
+    "homeTeam": "Banants II",
+    "awayTeam": "Shirak II",
+    "league": "Armenia First League",
     "kickoff": "2026-12-02T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
-    "odds": null
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 2.5
+  },
+  {
+    "source": "web:accuratepredict",
+    "tipster": "AccuratePredict",
+    "homeTeam": "Migori Youth",
+    "awayTeam": "3K",
+    "league": "Kenya FKF Premier League",
+    "kickoff": "2026-12-02T00:00:00Z",
+    "market": "OU25",
+    "selection": "under",
+    "odds": null,
+    "line": 2.5
   }
 ]
