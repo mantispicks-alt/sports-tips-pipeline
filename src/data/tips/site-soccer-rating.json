@@ -54,6 +54,19 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
+    "homeTeam": "Universidad de Chile",
+    "awayTeam": "Union La Calera",
+    "league": "CL1",
+    "kickoff": "2026-12-06T21:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.93,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
     "homeTeam": "Fortuna Koln",
     "awayTeam": "Hansa Rostock",
     "league": "DE3",
@@ -107,26 +120,13 @@
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
     "homeTeam": "Real Zaragoza",
-    "awayTeam": "Burgos CF",
+    "awayTeam": "Burgos",
     "league": "ESCUP",
     "kickoff": "2026-12-03T20:00:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
     "odds": 2.5,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Cobresal",
-    "awayTeam": "Colo-Colo",
-    "league": "CL1",
-    "kickoff": "2026-12-06T21:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 2.55,
     "sport": "football"
   }
 ]
