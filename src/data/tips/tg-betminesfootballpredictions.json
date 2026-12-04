@@ -50,8 +50,8 @@
   {
     "source": "tg:betminesfootballpredictions",
     "tipster": "TG:betminesfootballpredictions",
-    "homeTeam": "Manchester United (Bookings)",
-    "awayTeam": "Coventry City (Bookings)",
+    "homeTeam": "Manchester United",
+    "awayTeam": "Coventry City",
     "league": "Premier League",
     "kickoff": "2026-12-05T15:00:00.000Z",
     "dateVerified": true,
@@ -116,7 +116,7 @@
     "kickoff": "2026-12-04T18:00:00Z",
     "dateVerified": false,
     "market": "BTTS",
-    "selection": "yes",
+    "selection": "no",
     "odds": null
   },
   {
@@ -262,7 +262,8 @@
     "dateVerified": false,
     "market": "OU25",
     "selection": "over",
-    "odds": null
+    "odds": null,
+    "line": 2.5
   },
   {
     "source": "tg:betminesfootballpredictions",
@@ -286,7 +287,8 @@
     "dateVerified": false,
     "market": "OU25",
     "selection": "over",
-    "odds": null
+    "odds": null,
+    "line": 2.5
   },
   {
     "source": "tg:betminesfootballpredictions",

@@ -6,8 +6,8 @@
     "awayTeam": "Internacional",
     "league": "Brazil: Serie A",
     "kickoff": "2026-12-04T00:00:00Z",
-    "market": "DC",
-    "selection": "1x",
+    "market": "1X2",
+    "selection": "home",
     "odds": null
   },
   {
@@ -24,23 +24,12 @@
   {
     "source": "web:betagamers",
     "tipster": "BetaGamers",
-    "homeTeam": "Goztepe",
-    "awayTeam": "Erciyes 38",
-    "league": "Turkey: Turkish Cup",
+    "homeTeam": "Juventus",
+    "awayTeam": "Sassuolo",
+    "league": "Italy: Coppa Italia",
     "kickoff": "2026-12-04T00:00:00Z",
     "market": "1X2",
     "selection": "home",
-    "odds": null
-  },
-  {
-    "source": "web:betagamers",
-    "tipster": "BetaGamers",
-    "homeTeam": "Athletico-PR",
-    "awayTeam": "Sao Paulo",
-    "league": "Brazil: Serie A",
-    "kickoff": "2026-12-04T00:00:00Z",
-    "market": "1X2",
-    "selection": "away",
     "odds": null
   },
   {
@@ -74,17 +63,6 @@
     "kickoff": "2026-12-04T00:00:00Z",
     "market": "1X2",
     "selection": "away",
-    "odds": null
-  },
-  {
-    "source": "web:betagamers",
-    "tipster": "BetaGamers",
-    "homeTeam": "Juventus",
-    "awayTeam": "Sassuolo",
-    "league": "Italy: Coppa Italia",
-    "kickoff": "2026-12-04T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
     "odds": null
   },
   {
@@ -178,6 +156,17 @@
   {
     "source": "web:betagamers",
     "tipster": "BetaGamers",
+    "homeTeam": "Spezia",
+    "awayTeam": "Pineto",
+    "league": "Italy: Serie C - Group B",
+    "kickoff": "2026-12-04T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:betagamers",
+    "tipster": "BetaGamers",
     "homeTeam": "Club Milano",
     "awayTeam": "Piacenza",
     "league": "Italy: Serie D - Group B",
@@ -211,12 +200,23 @@
   {
     "source": "web:betagamers",
     "tipster": "BetaGamers",
-    "homeTeam": "Spezia",
-    "awayTeam": "Pineto",
-    "league": "Italy: Serie C - Group B",
+    "homeTeam": "Magallanes",
+    "awayTeam": "San Marcos de Arica",
+    "league": "Chile: Liga De Ascenso",
     "kickoff": "2026-12-04T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
+    "market": "DC",
+    "selection": "x2",
+    "odds": null
+  },
+  {
+    "source": "web:betagamers",
+    "tipster": "BetaGamers",
+    "homeTeam": "S. Rzeszow U19",
+    "awayTeam": "Escola Warszawa U19",
+    "league": "Poland: Central Youth League",
+    "kickoff": "2026-12-04T00:00:00Z",
+    "market": "DC",
+    "selection": "x2",
     "odds": null
   },
   {
@@ -244,9 +244,53 @@
   {
     "source": "web:betagamers",
     "tipster": "BetaGamers",
-    "homeTeam": "Magallanes",
-    "awayTeam": "San Marcos de Arica",
-    "league": "Chile: Liga De Ascenso",
+    "homeTeam": "Heidenheim U19",
+    "awayTeam": "Augsburg U19",
+    "league": "Germany: Dfb Youth League",
+    "kickoff": "2026-12-04T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:betagamers",
+    "tipster": "BetaGamers",
+    "homeTeam": "Caerau Ely",
+    "awayTeam": "Carmarthen Town",
+    "league": "Wales: Cymru South",
+    "kickoff": "2026-12-04T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:betagamers",
+    "tipster": "BetaGamers",
+    "homeTeam": "Erbil",
+    "awayTeam": "Al Zawraa",
+    "league": "Iraq: Stars League",
+    "kickoff": "2026-12-04T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:betagamers",
+    "tipster": "BetaGamers",
+    "homeTeam": "Syunik",
+    "awayTeam": "Sardarapat",
+    "league": "Armenia: Premier League",
+    "kickoff": "2026-12-04T00:00:00Z",
+    "market": "DC",
+    "selection": "1x",
+    "odds": null
+  },
+  {
+    "source": "web:betagamers",
+    "tipster": "BetaGamers",
+    "homeTeam": "Karonga United",
+    "awayTeam": "Blue Eagles",
+    "league": "Malawi: Super League",
     "kickoff": "2026-12-04T00:00:00Z",
     "market": "DC",
     "selection": "x2",
@@ -255,12 +299,34 @@
   {
     "source": "web:betagamers",
     "tipster": "BetaGamers",
-    "homeTeam": "S. Rzeszow U19",
-    "awayTeam": "Escola Warszawa U19",
-    "league": "Poland: Central Youth League",
+    "homeTeam": "Polissya Zhytomyr",
+    "awayTeam": "Epitsentr",
+    "league": "Ukraine: Premier League",
     "kickoff": "2026-12-04T00:00:00Z",
-    "market": "DC",
-    "selection": "x2",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:betagamers",
+    "tipster": "BetaGamers",
+    "homeTeam": "Al Arabi",
+    "awayTeam": "Al Sahel",
+    "league": "Kuwait: Premier League",
+    "kickoff": "2026-12-04T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:betagamers",
+    "tipster": "BetaGamers",
+    "homeTeam": "Faetano",
+    "awayTeam": "Tre Penne",
+    "league": "San Marino: Campionato Sammarinese",
+    "kickoff": "2026-12-04T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
     "odds": null
   }
 ]
