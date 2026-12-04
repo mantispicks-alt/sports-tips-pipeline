@@ -27,12 +27,48 @@
     "source": "tg:pickzonedaily",
     "tipster": "TG:pickzonedaily",
     "homeTeam": "Toulouse",
-    "awayTeam": "PSG",
+    "awayTeam": "Paris Saint-Germain",
     "league": "Ligue 1",
-    "kickoff": "2026-12-04T18:00:00Z",
-    "dateVerified": false,
+    "kickoff": "2026-12-04T19:45:00.000Z",
+    "dateVerified": true,
     "market": "1X2",
     "selection": "away",
     "odds": 1.78
+  },
+  {
+    "source": "tg:pickzonedaily",
+    "tipster": "TG:pickzonedaily",
+    "homeTeam": "Sevilla",
+    "awayTeam": "Malaga",
+    "league": "La Liga",
+    "kickoff": "2026-12-07T20:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "tg:pickzonedaily",
+    "tipster": "TG:pickzonedaily",
+    "homeTeam": "Fiorentina",
+    "awayTeam": "Cagliari",
+    "league": "Serie A",
+    "kickoff": "2026-12-07T19:45:00.000Z",
+    "dateVerified": true,
+    "market": "DNB",
+    "selection": "away",
+    "odds": 3.9
+  },
+  {
+    "source": "tg:pickzonedaily",
+    "tipster": "TG:pickzonedaily",
+    "homeTeam": "Venezia",
+    "awayTeam": "Sassuolo",
+    "league": "Serie A",
+    "kickoff": "2026-12-07T17:30:00.000Z",
+    "dateVerified": true,
+    "market": "DNB",
+    "selection": "away",
+    "odds": 2.23
   }
 ]
