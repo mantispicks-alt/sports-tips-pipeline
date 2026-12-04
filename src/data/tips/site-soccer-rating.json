@@ -80,6 +80,19 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
+    "homeTeam": "CA Osasuna",
+    "awayTeam": "Elche CF",
+    "league": "ES1",
+    "kickoff": "2026-12-06T13:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 2.05,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
     "homeTeam": "Fortuna Koln",
     "awayTeam": "Hansa Rostock",
     "league": "DE3",
@@ -114,19 +127,6 @@
     "market": "1X2",
     "selection": "away",
     "odds": 2.25,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Racing Santander",
-    "awayTeam": "Deportivo La Coruna",
-    "league": "ES1",
-    "kickoff": "2026-12-05T13:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 2.3,
     "sport": "football"
   }
 ]
