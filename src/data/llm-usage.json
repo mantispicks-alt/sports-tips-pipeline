@@ -878,5 +878,13 @@
     "calls": 199,
     "inTok": 420556,
     "outTok": 149753
+  },
+  {
+    "day": "2026-12-04",
+    "provider": "workers-ai",
+    "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "calls": 18,
+    "inTok": 36439,
+    "outTok": 7532
   }
 ]
