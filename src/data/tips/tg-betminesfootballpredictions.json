@@ -2,18 +2,6 @@
   {
     "source": "tg:betminesfootballpredictions",
     "tipster": "TG:betminesfootballpredictions",
-    "homeTeam": "Frosinone",
-    "awayTeam": "Inter",
-    "league": "Serie A",
-    "kickoff": "2026-12-05T17:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": null
-  },
-  {
-    "source": "tg:betminesfootballpredictions",
-    "tipster": "TG:betminesfootballpredictions",
     "homeTeam": "Napoli",
     "awayTeam": "Lecce",
     "league": "Serie A",
@@ -26,18 +14,6 @@
   {
     "source": "tg:betminesfootballpredictions",
     "tipster": "TG:betminesfootballpredictions",
-    "homeTeam": "Frosinone",
-    "awayTeam": "Inter",
-    "league": "Serie A",
-    "kickoff": "2026-12-05T17:00:00.000Z",
-    "dateVerified": true,
-    "market": "DC",
-    "selection": "x2",
-    "odds": null
-  },
-  {
-    "source": "tg:betminesfootballpredictions",
-    "tipster": "TG:betminesfootballpredictions",
     "homeTeam": "AC Milan",
     "awayTeam": "Parma",
     "league": "Serie A",
@@ -45,18 +21,6 @@
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
-    "odds": null
-  },
-  {
-    "source": "tg:betminesfootballpredictions",
-    "tipster": "TG:betminesfootballpredictions",
-    "homeTeam": "Manchester United",
-    "awayTeam": "Coventry City",
-    "league": "Premier League",
-    "kickoff": "2026-12-05T15:00:00.000Z",
-    "dateVerified": true,
-    "market": "DC",
-    "selection": "1x",
     "odds": null
   },
   {
@@ -115,9 +79,10 @@
     "league": "Serie A",
     "kickoff": "2026-12-05T18:00:00Z",
     "dateVerified": false,
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": null
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 2.5
   },
   {
     "source": "tg:betminesfootballpredictions",
@@ -127,9 +92,10 @@
     "league": "Serie A",
     "kickoff": "2026-12-05T18:00:00Z",
     "dateVerified": false,
-    "market": "1X2",
-    "selection": "home",
-    "odds": null
+    "market": "OU25",
+    "selection": "under",
+    "odds": null,
+    "line": 2.5
   },
   {
     "source": "tg:betminesfootballpredictions",
@@ -250,56 +216,6 @@
     "dateVerified": false,
     "market": "1X2",
     "selection": "away",
-    "odds": null
-  },
-  {
-    "source": "tg:betminesfootballpredictions",
-    "tipster": "TG:betminesfootballpredictions",
-    "homeTeam": "Arsenal",
-    "awayTeam": "Borussia Dortmund",
-    "league": "Champions League",
-    "kickoff": "2026-12-05T18:00:00Z",
-    "dateVerified": false,
-    "market": "OU25",
-    "selection": "over",
-    "odds": null,
-    "line": 2.5
-  },
-  {
-    "source": "tg:betminesfootballpredictions",
-    "tipster": "TG:betminesfootballpredictions",
-    "homeTeam": "Como",
-    "awayTeam": "AEK Athens",
-    "league": "Champions League",
-    "kickoff": "2026-12-05T18:00:00Z",
-    "dateVerified": false,
-    "market": "1X2",
-    "selection": "home",
-    "odds": null
-  },
-  {
-    "source": "tg:betminesfootballpredictions",
-    "tipster": "TG:betminesfootballpredictions",
-    "homeTeam": "Real Madrid",
-    "awayTeam": "PSV",
-    "league": "Champions League",
-    "kickoff": "2026-12-05T18:00:00Z",
-    "dateVerified": false,
-    "market": "OU25",
-    "selection": "over",
-    "odds": null,
-    "line": 2.5
-  },
-  {
-    "source": "tg:betminesfootballpredictions",
-    "tipster": "TG:betminesfootballpredictions",
-    "homeTeam": "Manchester City",
-    "awayTeam": "Napoli",
-    "league": "Champions League",
-    "kickoff": "2026-12-05T18:00:00Z",
-    "dateVerified": false,
-    "market": "1X2",
-    "selection": "home",
     "odds": null
   }
 ]
