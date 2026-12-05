@@ -15,8 +15,8 @@
   {
     "source": "site:olbg",
     "tipster": "OLBG",
-    "homeTeam": "Chelsea",
-    "awayTeam": "Liverpool",
+    "homeTeam": "Chelsea FC",
+    "awayTeam": "Liverpool FC",
     "league": "England Premier League",
     "kickoff": "2026-12-05T12:30:00.000Z",
     "dateVerified": true,
@@ -158,8 +158,8 @@
   {
     "source": "site:olbg",
     "tipster": "OLBG",
-    "homeTeam": "Watford",
-    "awayTeam": "Millwall",
+    "homeTeam": "Watford FC",
+    "awayTeam": "Millwall FC",
     "league": "England Championship",
     "kickoff": "2026-12-05T12:30:00.000Z",
     "dateVerified": true,
@@ -197,8 +197,21 @@
   {
     "source": "site:olbg",
     "tipster": "OLBG",
-    "homeTeam": "Everton",
-    "awayTeam": "Fulham",
+    "homeTeam": "Bristol City",
+    "awayTeam": "Swansea City",
+    "league": "England Championship",
+    "kickoff": "2026-12-05T12:30:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": null,
+    "sport": "football"
+  },
+  {
+    "source": "site:olbg",
+    "tipster": "OLBG",
+    "homeTeam": "Everton FC",
+    "awayTeam": "Fulham FC",
     "league": "England Premier League",
     "kickoff": "2026-12-06T14:00:00.000Z",
     "dateVerified": true,
@@ -223,7 +236,7 @@
   {
     "source": "site:olbg",
     "tipster": "OLBG",
-    "homeTeam": "Jeju SK",
+    "homeTeam": "Jeju SK FC",
     "awayTeam": "Bucheon FC 1995",
     "league": "South Korea K League 1",
     "kickoff": "2026-12-05T05:00:00.000Z",
@@ -236,26 +249,13 @@
   {
     "source": "site:olbg",
     "tipster": "OLBG",
-    "homeTeam": "Bolton Wanderers (Bookings)",
-    "awayTeam": "Blackburn Rovers (Bookings)",
+    "homeTeam": "Bolton Wanderers",
+    "awayTeam": "Blackburn Rovers",
     "league": "England Championship",
     "kickoff": "2026-12-05T12:30:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "draw",
-    "odds": null,
-    "sport": "football"
-  },
-  {
-    "source": "site:olbg",
-    "tipster": "OLBG",
-    "homeTeam": "Modena",
-    "awayTeam": "Arezzo",
-    "league": "Italy Serie B",
-    "kickoff": "2026-12-05T14:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
     "odds": null,
     "sport": "football"
   }
