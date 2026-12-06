@@ -2,10 +2,22 @@
   {
     "source": "web:accuratepredict",
     "tipster": "AccuratePredict",
-    "homeTeam": "Konyaspor U19",
-    "awayTeam": "Gaziantep U19",
-    "league": "Turkey U19",
-    "kickoff": "2026-12-05T00:00:00Z",
+    "homeTeam": "Deportivo Cali",
+    "awayTeam": "America de Cali",
+    "league": "Colombia Primera A",
+    "kickoff": "2026-12-06T00:00:00Z",
+    "market": "OU25",
+    "selection": "under",
+    "odds": null,
+    "line": 2.5
+  },
+  {
+    "source": "web:accuratepredict",
+    "tipster": "AccuratePredict",
+    "homeTeam": "Imabari",
+    "awayTeam": "Oita Trinita",
+    "league": "Japan J2 League",
+    "kickoff": "2026-12-06T00:00:00Z",
     "market": "1X2",
     "selection": "home",
     "odds": null
@@ -13,25 +25,12 @@
   {
     "source": "web:accuratepredict",
     "tipster": "AccuratePredict",
-    "homeTeam": "FC Gifu",
-    "awayTeam": "Biwako Shiga",
-    "league": "Japan J3",
-    "kickoff": "2026-12-05T00:00:00Z",
-    "market": "OU25",
-    "selection": "under",
-    "odds": null,
-    "line": 2.5
-  },
-  {
-    "source": "web:accuratepredict",
-    "tipster": "AccuratePredict",
-    "homeTeam": "Seoul E-Land FC",
-    "awayTeam": "Daegu FC",
-    "league": "South Korea K League 2",
-    "kickoff": "2026-12-05T00:00:00Z",
-    "market": "OU25",
-    "selection": "under",
-    "odds": null,
-    "line": 2.5
+    "homeTeam": "Jamaica W",
+    "awayTeam": "Canada W",
+    "league": "World Cup Women Qualification Concacaf",
+    "kickoff": "2026-12-06T00:00:00Z",
+    "market": "BTTS",
+    "selection": "no",
+    "odds": null
   }
 ]
