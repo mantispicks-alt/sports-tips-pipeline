@@ -2,14 +2,15 @@
   {
     "source": "tg:pickzonedaily",
     "tipster": "TG:pickzonedaily",
-    "homeTeam": "Arsenal",
-    "awayTeam": "Real Madrid",
+    "homeTeam": "PSV Eindhoven",
+    "awayTeam": "Atletico Madrid",
     "league": "UEFA Champions League",
-    "kickoff": "2026-12-09T20:00:00.000Z",
+    "kickoff": "2026-12-09T15:00:00.000Z",
     "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 2.2
+    "market": "OU25",
+    "selection": "under",
+    "odds": 1.8,
+    "line": 3.5
   },
   {
     "source": "tg:pickzonedaily",
@@ -22,56 +23,6 @@
     "market": "OU25",
     "selection": "under",
     "odds": 1.92,
-    "line": 3.5
-  },
-  {
-    "source": "tg:pickzonedaily",
-    "tipster": "TG:pickzonedaily",
-    "homeTeam": "AC Milan",
-    "awayTeam": "Parma",
-    "league": "Serie A",
-    "kickoff": "2026-12-06T19:45:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.75
-  },
-  {
-    "source": "tg:pickzonedaily",
-    "tipster": "TG:pickzonedaily",
-    "homeTeam": "Juventus",
-    "awayTeam": "Udinese",
-    "league": "Serie A",
-    "kickoff": "2026-12-06T17:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.9
-  },
-  {
-    "source": "tg:pickzonedaily",
-    "tipster": "TG:pickzonedaily",
-    "homeTeam": "Barcelona",
-    "awayTeam": "Manchester City",
-    "league": "UEFA Champions League",
-    "kickoff": "2026-12-08T20:00:00.000Z",
-    "dateVerified": true,
-    "market": "OU25",
-    "selection": "under",
-    "odds": 1.88,
-    "line": 4
-  },
-  {
-    "source": "tg:pickzonedaily",
-    "tipster": "TG:pickzonedaily",
-    "homeTeam": "Roma",
-    "awayTeam": "Sporting CP",
-    "league": "UEFA Champions League",
-    "kickoff": "2026-12-08T20:00:00.000Z",
-    "dateVerified": true,
-    "market": "OU25",
-    "selection": "under",
-    "odds": 1.74,
     "line": 3.5
   }
 ]
