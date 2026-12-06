@@ -18,7 +18,7 @@
     "league": "Switzerland Challenge League",
     "kickoff": "2026-12-06T00:00:00Z",
     "market": "OU25",
-    "selection": "over",
+    "selection": "under",
     "odds": null,
     "line": 2.5
   },
@@ -55,6 +55,17 @@
     "selection": "over",
     "odds": null,
     "line": 2.5
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Monza",
+    "awayTeam": "Como 1907",
+    "league": "Italy Serie A",
+    "kickoff": "2026-12-06T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": null
   },
   {
     "source": "web:confirmbets",
@@ -106,7 +117,7 @@
     "tipster": "ConfirmBets",
     "homeTeam": "Atletico Madrid",
     "awayTeam": "Real Betis",
-    "league": "Spain LaLiga",
+    "league": "Spain La Liga",
     "kickoff": "2026-12-06T00:00:00Z",
     "market": "1X2",
     "selection": "home",
@@ -117,7 +128,7 @@
     "tipster": "ConfirmBets",
     "homeTeam": "Athletic Club",
     "awayTeam": "Real Madrid",
-    "league": "Spain LaLiga",
+    "league": "Spain La Liga",
     "kickoff": "2026-12-06T00:00:00Z",
     "market": "1X2",
     "selection": "away",
