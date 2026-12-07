@@ -62,17 +62,6 @@
   {
     "source": "web:kcpredict",
     "tipster": "KCPredict",
-    "homeTeam": "Fiorentina",
-    "awayTeam": "Cagliari",
-    "league": "Italy Serie A",
-    "kickoff": "2026-12-07T00:00:00Z",
-    "market": "1X2",
-    "selection": "away",
-    "odds": 1.21
-  },
-  {
-    "source": "web:kcpredict",
-    "tipster": "KCPredict",
     "homeTeam": "Rodez",
     "awayTeam": "Reims",
     "league": "France Ligue 2",
@@ -93,5 +82,16 @@
     "selection": "over",
     "odds": 1.52,
     "line": 2.5
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Fiorentina",
+    "awayTeam": "Cagliari",
+    "league": "Italy Serie A",
+    "kickoff": "2026-12-07T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.21
   }
 ]
