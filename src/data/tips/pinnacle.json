@@ -52,8 +52,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.6,
-    "confidence": 0.58
+    "odds": 1.56,
+    "confidence": 0.59
   },
   {
     "source": "pinnacle",
@@ -66,7 +66,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.46,
+    "odds": 1.44,
     "confidence": 0.64
   },
   {
@@ -178,7 +178,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.72,
+    "odds": 1.71,
     "confidence": 0.53
   },
   {
@@ -220,8 +220,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 2.05,
-    "confidence": 0.47
+    "odds": 2.03,
+    "confidence": 0.48
   },
   {
     "source": "pinnacle",
@@ -234,7 +234,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "under",
-    "odds": 1.71,
+    "odds": 1.7,
     "confidence": 0.57
   },
   {
@@ -254,6 +254,34 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Holstein Kiel",
+    "awayTeam": "Hannover 96",
+    "league": "Germany - Bundesliga 2",
+    "kickoff": "2026-12-12T12:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.64,
+    "confidence": 0.58
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Holstein Kiel",
+    "awayTeam": "Hannover 96",
+    "league": "Germany - Bundesliga 2",
+    "kickoff": "2026-12-12T12:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": null,
+    "confidence": 0.62
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
     "homeTeam": "Kafr Qasim",
     "awayTeam": "Maccabi Bnei Reineh",
     "league": "Israel - Ligat Leumit",
@@ -262,8 +290,22 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.8,
+    "odds": 1.79,
     "confidence": 0.51
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Kafr Qasim",
+    "awayTeam": "Maccabi Bnei Reineh",
+    "league": "Israel - Ligat Leumit",
+    "kickoff": "2026-12-07T17:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.7,
+    "confidence": 0.55
   },
   {
     "source": "pinnacle",
@@ -332,8 +374,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 2.02,
-    "confidence": 0.47
+    "odds": 1.97,
+    "confidence": 0.48
   },
   {
     "source": "pinnacle",
@@ -416,7 +458,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.95,
+    "odds": 1.93,
     "confidence": 0.5
   },
   {
@@ -430,8 +472,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.33,
-    "confidence": 0.71
+    "odds": 1.32,
+    "confidence": 0.72
   },
   {
     "source": "pinnacle",
@@ -458,8 +500,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.22,
-    "confidence": 0.76
+    "odds": 1.21,
+    "confidence": 0.77
   },
   {
     "source": "pinnacle",
@@ -514,8 +556,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.76,
-    "confidence": 0.52
+    "odds": 1.93,
+    "confidence": 0.48
   },
   {
     "source": "pinnacle",
@@ -528,8 +570,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "under",
-    "odds": 1.57,
-    "confidence": 0.59
+    "odds": 1.53,
+    "confidence": 0.61
   },
   {
     "source": "pinnacle",
@@ -542,8 +584,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.32,
-    "confidence": 0.7
+    "odds": 1.31,
+    "confidence": 0.71
   },
   {
     "source": "pinnacle",
@@ -556,7 +598,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.66,
+    "odds": 1.65,
     "confidence": 0.57
   },
   {
@@ -570,7 +612,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "under",
-    "odds": 1.44,
+    "odds": 1.45,
     "confidence": 0.64
   },
   {
@@ -612,8 +654,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "under",
-    "odds": 1.53,
-    "confidence": 0.6
+    "odds": 1.4,
+    "confidence": 0.65
   },
   {
     "source": "pinnacle",
@@ -641,20 +683,6 @@
     "market": "OU25",
     "selection": "over",
     "odds": 1.63,
-    "confidence": 0.58
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Veres Rivne",
-    "awayTeam": "Livyi Bereg",
-    "league": "Ukraine - Premier League",
-    "kickoff": "2026-12-07T11:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "OU25",
-    "selection": "under",
-    "odds": 1.65,
     "confidence": 0.58
   },
   {
@@ -696,8 +724,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.35,
-    "confidence": 0.68
+    "odds": 1.32,
+    "confidence": 0.7
   },
   {
     "source": "pinnacle",
@@ -710,8 +738,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.55,
-    "confidence": 0.58
+    "odds": 1.69,
+    "confidence": 0.53
   },
   {
     "source": "pinnacle",
@@ -724,8 +752,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.53,
-    "confidence": 0.6
+    "odds": 1.57,
+    "confidence": 0.58
   },
   {
     "source": "pinnacle",
@@ -850,8 +878,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.49,
-    "confidence": 0.64
+    "odds": 1.5,
+    "confidence": 0.63
   },
   {
     "source": "pinnacle-steam",
@@ -864,8 +892,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.49,
-    "confidence": 0.64
+    "odds": 1.5,
+    "confidence": 0.63
   },
   {
     "source": "pinnacle",
@@ -920,8 +948,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.89,
-    "confidence": 0.5
+    "odds": 1.87,
+    "confidence": 0.51
   },
   {
     "source": "pinnacle",
@@ -962,8 +990,22 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.57,
-    "confidence": 0.59
+    "odds": 1.53,
+    "confidence": 0.6
+  },
+  {
+    "source": "pinnacle-steam",
+    "tipster": "Pinnacle Steam",
+    "homeTeam": "Coventry City",
+    "awayTeam": "Bromley",
+    "league": "England - Premier League Cup U21",
+    "kickoff": "2026-12-07T19:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.53,
+    "confidence": 0.6
   },
   {
     "source": "pinnacle",
@@ -1024,6 +1066,34 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Espanyol II",
+    "awayTeam": "Naxara",
+    "league": "Spain - Segunda Federacion",
+    "kickoff": "2026-12-08T16:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.24,
+    "confidence": 0.75
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Espanyol II",
+    "awayTeam": "Naxara",
+    "league": "Spain - Segunda Federacion",
+    "kickoff": "2026-12-08T16:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.64,
+    "confidence": 0.57
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
     "homeTeam": "Barrow",
     "awayTeam": "Tamworth",
     "league": "England - National League",
@@ -1048,6 +1118,20 @@
     "selection": "over",
     "odds": 1.61,
     "confidence": 0.59
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Fulham",
+    "awayTeam": "Brondby",
+    "league": "International - Premier League Cup U21",
+    "kickoff": "2026-12-08T19:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "away",
+    "odds": 2.01,
+    "confidence": 0.45
   },
   {
     "source": "pinnacle",
@@ -1088,8 +1172,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.46,
-    "confidence": 0.66
+    "odds": 1.49,
+    "confidence": 0.64
   },
   {
     "source": "pinnacle",
@@ -1116,22 +1200,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "under",
-    "odds": 1.5,
+    "odds": 1.49,
     "confidence": 0.61
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Bole",
-    "awayTeam": "Adama Ketema",
-    "league": "Ethiopia - Premier League Women",
-    "kickoff": "2026-12-07T11:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "OU25",
-    "selection": "under",
-    "odds": 1.6,
-    "confidence": 0.58
   },
   {
     "source": "pinnacle",
@@ -1186,8 +1256,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.62,
-    "confidence": 0.59
+    "odds": 1.64,
+    "confidence": 0.58
   },
   {
     "source": "pinnacle",
@@ -1202,6 +1272,34 @@
     "selection": "over",
     "odds": 1.68,
     "confidence": 0.57
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Athletic Bilbao",
+    "awayTeam": "Alaves",
+    "league": "Spain - Primera Division Women",
+    "kickoff": "2026-12-08T11:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.64,
+    "confidence": 0.56
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Cruz Azul",
+    "awayTeam": "Chivas Guadalajara",
+    "league": "Mexico - Liga MX",
+    "kickoff": "2026-12-10T21:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "under",
+    "odds": 1.7,
+    "confidence": 0.56
   },
   {
     "source": "pinnacle",
@@ -1234,6 +1332,20 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Everton",
+    "awayTeam": "FC Nordsjaelland",
+    "league": "International - Premier League Cup U21",
+    "kickoff": "2026-12-08T19:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.45,
+    "confidence": 0.64
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
     "homeTeam": "Viborg",
     "awayTeam": "Sonderjyske",
     "league": "Denmark - Superliga",
@@ -1242,8 +1354,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.43,
-    "confidence": 0.68
+    "odds": 1.44,
+    "confidence": 0.67
   },
   {
     "source": "pinnacle",
@@ -1256,7 +1368,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.43,
+    "odds": 1.44,
     "confidence": 0.67
   },
   {
@@ -1270,8 +1382,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.64,
-    "confidence": 0.58
+    "odds": 1.61,
+    "confidence": 0.59
   },
   {
     "source": "pinnacle",
@@ -1284,7 +1396,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.55,
+    "odds": 1.54,
     "confidence": 0.61
   },
   {
@@ -1360,20 +1472,6 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Mirandes",
-    "awayTeam": "Extremadura",
-    "league": "Spain - Primera Federacion",
-    "kickoff": "2026-12-07T17:15:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.92,
-    "confidence": 0.48
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
     "homeTeam": "Melbourne Victory",
     "awayTeam": "Newcastle Jets",
     "league": "Australia - A League",
@@ -1410,7 +1508,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.49,
+    "odds": 1.48,
     "confidence": 0.65
   },
   {
@@ -1424,7 +1522,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.49,
+    "odds": 1.48,
     "confidence": 0.65
   },
   {
@@ -1438,7 +1536,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.42,
+    "odds": 1.43,
     "confidence": 0.67
   },
   {
@@ -1550,8 +1648,22 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.17,
-    "confidence": 0.79
+    "odds": 1.13,
+    "confidence": 0.82
+  },
+  {
+    "source": "pinnacle-steam",
+    "tipster": "Pinnacle Steam",
+    "homeTeam": "Nacional Potosi",
+    "awayTeam": "San Antonio Bulo Bulo",
+    "league": "Bolivia - Primera Division",
+    "kickoff": "2026-12-07T23:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.13,
+    "confidence": 0.82
   },
   {
     "source": "pinnacle",
@@ -1566,6 +1678,20 @@
     "selection": "over",
     "odds": 1.59,
     "confidence": 0.6
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Brezice",
+    "awayTeam": "Brinje Grosuplje",
+    "league": "Slovenia - U19 League",
+    "kickoff": "2026-12-07T16:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.39,
+    "confidence": 0.66
   },
   {
     "source": "pinnacle",
@@ -1592,8 +1718,22 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.55,
-    "confidence": 0.61
+    "odds": 1.58,
+    "confidence": 0.6
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "AEK Athens",
+    "awayTeam": "Galatasaray",
+    "league": "UEFA - Champions League",
+    "kickoff": "2026-12-08T20:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": null,
+    "confidence": 0.62
   },
   {
     "source": "pinnacle",
@@ -1662,8 +1802,22 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.89,
-    "confidence": 0.49
+    "odds": 1.88,
+    "confidence": 0.5
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Stevenage",
+    "awayTeam": "Gillingham",
+    "league": "England - EFL Trophy",
+    "kickoff": "2026-12-08T19:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.68,
+    "confidence": 0.56
   },
   {
     "source": "pinnacle",
@@ -1710,6 +1864,34 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Atletico Madrid",
+    "awayTeam": "Tenerife",
+    "league": "Spain - Primera Division Women",
+    "kickoff": "2026-12-08T15:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.4,
+    "confidence": 0.66
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Atletico Madrid",
+    "awayTeam": "Tenerife",
+    "league": "Spain - Primera Division Women",
+    "kickoff": "2026-12-08T15:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.54,
+    "confidence": 0.61
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
     "homeTeam": "Legia Warsaw",
     "awayTeam": "Pogon Szczecin",
     "league": "Poland - Ekstraklasa",
@@ -1732,7 +1914,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.76,
+    "odds": 1.75,
     "confidence": 0.52
   },
   {
@@ -1774,8 +1956,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.54,
-    "confidence": 0.61
+    "odds": 1.52,
+    "confidence": 0.62
   },
   {
     "source": "pinnacle",
@@ -1788,7 +1970,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.58,
+    "odds": 1.57,
     "confidence": 0.6
   },
   {
@@ -1803,7 +1985,21 @@
     "market": "OU25",
     "selection": "under",
     "odds": 1.44,
-    "confidence": 0.63
+    "confidence": 0.64
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "OC Kerkennah",
+    "awayTeam": "AS Soliman",
+    "league": "Tunisia - League 2",
+    "kickoff": "2026-12-07T13:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "BTTS",
+    "selection": "no",
+    "odds": null,
+    "confidence": 0.58
   },
   {
     "source": "pinnacle",
@@ -1920,6 +2116,34 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Estoril",
+    "awayTeam": "Estrela da Amadora",
+    "league": "Portugal - U23 Championship",
+    "kickoff": "2026-12-09T11:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.9,
+    "confidence": 0.48
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Estoril",
+    "awayTeam": "Estrela da Amadora",
+    "league": "Portugal - U23 Championship",
+    "kickoff": "2026-12-09T11:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.63,
+    "confidence": 0.58
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
     "homeTeam": "Linfield",
     "awayTeam": "Glentoran",
     "league": "Northern Ireland - Reserve League",
@@ -1928,7 +2152,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.51,
+    "odds": 1.5,
     "confidence": 0.6
   },
   {
@@ -1998,7 +2222,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 2.08,
+    "odds": 2.1,
     "confidence": 0.45
   },
   {
@@ -2110,7 +2334,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.54,
+    "odds": 1.52,
     "confidence": 0.59
   },
   {
@@ -2138,7 +2362,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.76,
+    "odds": 1.78,
     "confidence": 0.51
   },
   {
@@ -2154,48 +2378,6 @@
     "selection": "over",
     "odds": 1.46,
     "confidence": 0.63
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Shkendija Haracine",
-    "awayTeam": "Vardar",
-    "league": "North Macedonia - 1st League",
-    "kickoff": "2026-12-07T11:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "1X2",
-    "selection": "away",
-    "odds": 1.76,
-    "confidence": 0.51
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Shkendija Haracine",
-    "awayTeam": "Vardar",
-    "league": "North Macedonia - 1st League",
-    "kickoff": "2026-12-07T11:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "OU25",
-    "selection": "under",
-    "odds": 1.65,
-    "confidence": 0.56
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Drita",
-    "awayTeam": "Dukagjini",
-    "league": "Kosovo - Superliga",
-    "kickoff": "2026-12-07T12:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "OU25",
-    "selection": "under",
-    "odds": 1.57,
-    "confidence": 0.59
   },
   {
     "source": "pinnacle",
@@ -2236,8 +2418,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.99,
-    "confidence": 0.47
+    "odds": 1.94,
+    "confidence": 0.48
   },
   {
     "source": "pinnacle",
@@ -2292,8 +2474,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.25,
-    "confidence": 0.74
+    "odds": 1.26,
+    "confidence": 0.75
   },
   {
     "source": "pinnacle",
@@ -2312,6 +2494,34 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Hertha BSC",
+    "awayTeam": "Darmstadt",
+    "league": "Germany - Bundesliga 2",
+    "kickoff": "2026-12-12T12:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.34,
+    "confidence": 0.71
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Hertha BSC",
+    "awayTeam": "Darmstadt",
+    "league": "Germany - Bundesliga 2",
+    "kickoff": "2026-12-12T12:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.4,
+    "confidence": 0.68
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
     "homeTeam": "Racing United",
     "awayTeam": "Cavalier",
     "league": "Jamaica - Premier League",
@@ -2326,20 +2536,6 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
-    "homeTeam": "CSKA Sofia II",
-    "awayTeam": "Pirin Blagoevgrad",
-    "league": "Bulgaria - Second League",
-    "kickoff": "2026-12-07T12:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.08,
-    "confidence": 0.85
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
     "homeTeam": "Aston Villa",
     "awayTeam": "Paris Saint-Germain",
     "league": "UEFA - Champions League",
@@ -2349,7 +2545,7 @@
     "market": "1X2",
     "selection": "away",
     "odds": 1.88,
-    "confidence": 0.52
+    "confidence": 0.51
   },
   {
     "source": "pinnacle",
@@ -2362,7 +2558,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.47,
+    "odds": 1.46,
     "confidence": 0.65
   },
   {
@@ -2376,7 +2572,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.94,
+    "odds": 1.98,
     "confidence": 0.47
   },
   {
@@ -2390,50 +2586,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "under",
-    "odds": 1.5,
+    "odds": 1.53,
     "confidence": 0.61
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Tai Po",
-    "awayTeam": "Kitchee",
-    "league": "Hong Kong - League Cup",
-    "kickoff": "2026-12-07T12:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "1X2",
-    "selection": "away",
-    "odds": 1.54,
-    "confidence": 0.59
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Tai Po",
-    "awayTeam": "Kitchee",
-    "league": "Hong Kong - League Cup",
-    "kickoff": "2026-12-07T12:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.4,
-    "confidence": 0.65
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Prishtina",
-    "awayTeam": "Gjilani",
-    "league": "Kosovo - Superliga",
-    "kickoff": "2026-12-07T12:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "OU25",
-    "selection": "under",
-    "odds": 1.67,
-    "confidence": 0.56
   },
   {
     "source": "pinnacle",
@@ -2460,8 +2614,22 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.84,
-    "confidence": 0.51
+    "odds": 1.68,
+    "confidence": 0.56
+  },
+  {
+    "source": "pinnacle-steam",
+    "tipster": "Pinnacle Steam",
+    "homeTeam": "Chennaiyin",
+    "awayTeam": "Churchill Brothers",
+    "league": "India - Super League",
+    "kickoff": "2026-12-10T14:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.68,
+    "confidence": 0.56
   },
   {
     "source": "pinnacle",
@@ -2474,7 +2642,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.45,
+    "odds": 1.46,
     "confidence": 0.65
   },
   {
@@ -2530,8 +2698,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.94,
-    "confidence": 0.47
+    "odds": 1.93,
+    "confidence": 0.48
   },
   {
     "source": "pinnacle",
@@ -2614,7 +2782,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.62,
+    "odds": 1.61,
     "confidence": 0.58
   },
   {
@@ -2643,7 +2811,7 @@
     "market": "OU25",
     "selection": "over",
     "odds": 1.63,
-    "confidence": 0.59
+    "confidence": 0.58
   },
   {
     "source": "pinnacle",
@@ -2658,6 +2826,34 @@
     "selection": "home",
     "odds": 1.72,
     "confidence": 0.54
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Al-Najma",
+    "awayTeam": "Al-Adalah",
+    "league": "Saudi Arabia - Division 1",
+    "kickoff": "2026-12-08T14:50:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.56,
+    "confidence": 0.6
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Al-Najma",
+    "awayTeam": "Al-Adalah",
+    "league": "Saudi Arabia - Division 1",
+    "kickoff": "2026-12-08T14:50:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.66,
+    "confidence": 0.57
   },
   {
     "source": "pinnacle",
@@ -2684,8 +2880,36 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.67,
-    "confidence": 0.56
+    "odds": 1.87,
+    "confidence": 0.5
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Atletico Onubense",
+    "awayTeam": "Dos Hermanas",
+    "league": "Spain - Tercera Division",
+    "kickoff": "2026-12-08T11:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.36,
+    "confidence": 0.68
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Atletico Onubense",
+    "awayTeam": "Dos Hermanas",
+    "league": "Spain - Tercera Division",
+    "kickoff": "2026-12-08T11:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.64,
+    "confidence": 0.57
   },
   {
     "source": "pinnacle",
@@ -2698,7 +2922,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.86,
+    "odds": 1.88,
     "confidence": 0.52
   },
   {
@@ -2712,8 +2936,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 2.08,
-    "confidence": 0.46
+    "odds": 2.1,
+    "confidence": 0.45
   },
   {
     "source": "pinnacle",
@@ -2810,7 +3034,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.37,
+    "odds": 1.36,
     "confidence": 0.7
   },
   {
@@ -2824,7 +3048,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.37,
+    "odds": 1.36,
     "confidence": 0.7
   },
   {
@@ -2838,22 +3062,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.4,
-    "confidence": 0.68
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Da Nang",
-    "awayTeam": "The Cong-Viettel",
-    "league": "Vietnam - V League",
-    "kickoff": "2026-12-07T11:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "OU25",
-    "selection": "under",
-    "odds": 1.56,
-    "confidence": 0.6
+    "odds": 1.37,
+    "confidence": 0.69
   },
   {
     "source": "pinnacle",
@@ -2866,7 +3076,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.41,
+    "odds": 1.42,
     "confidence": 0.67
   },
   {
@@ -2880,7 +3090,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.41,
+    "odds": 1.42,
     "confidence": 0.67
   },
   {
@@ -2894,8 +3104,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.69,
-    "confidence": 0.56
+    "odds": 1.72,
+    "confidence": 0.55
   },
   {
     "source": "pinnacle",
@@ -2914,20 +3124,6 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Gil Vicente",
-    "awayTeam": "Leixoes",
-    "league": "Portugal - U23 Championship",
-    "kickoff": "2026-12-07T11:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.51,
-    "confidence": 0.62
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
     "homeTeam": "Lech Poznan",
     "awayTeam": "Ferencvaros",
     "league": "UEFA - Europa League",
@@ -2937,6 +3133,34 @@
     "market": "OU25",
     "selection": "over",
     "odds": 1.71,
+    "confidence": 0.56
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Churriana de la Vega",
+    "awayTeam": "Atletico Mancha Real",
+    "league": "Spain - Tercera Division",
+    "kickoff": "2026-12-08T11:30:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.75,
+    "confidence": 0.53
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Churriana de la Vega",
+    "awayTeam": "Atletico Mancha Real",
+    "league": "Spain - Tercera Division",
+    "kickoff": "2026-12-08T11:30:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "under",
+    "odds": 1.68,
     "confidence": 0.56
   },
   {
@@ -2970,6 +3194,20 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Al Ittihad Al Sakandary",
+    "awayTeam": "ENPPI",
+    "league": "Egypt - Premier League",
+    "kickoff": "2026-12-08T18:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "BTTS",
+    "selection": "no",
+    "odds": null,
+    "confidence": 0.58
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
     "homeTeam": "Huddersfield Town",
     "awayTeam": "Newcastle United U21",
     "league": "England - EFL Trophy",
@@ -2979,7 +3217,7 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.27,
-    "confidence": 0.73
+    "confidence": 0.72
   },
   {
     "source": "pinnacle",
@@ -3090,7 +3328,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.46,
+    "odds": 1.45,
     "confidence": 0.63
   },
   {
@@ -3124,6 +3362,48 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Eintracht Braunschweig",
+    "awayTeam": "Karlsruher",
+    "league": "Germany - Bundesliga 2",
+    "kickoff": "2026-12-12T12:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 2.02,
+    "confidence": 0.47
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Eintracht Braunschweig",
+    "awayTeam": "Karlsruher",
+    "league": "Germany - Bundesliga 2",
+    "kickoff": "2026-12-12T12:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.63,
+    "confidence": 0.59
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Eintracht Braunschweig",
+    "awayTeam": "Karlsruher",
+    "league": "Germany - Bundesliga 2",
+    "kickoff": "2026-12-12T12:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": null,
+    "confidence": 0.59
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
     "homeTeam": "Dinamo Bucuresti",
     "awayTeam": "Otelul Galati",
     "league": "Romania - Liga 1",
@@ -3132,8 +3412,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.53,
-    "confidence": 0.62
+    "odds": 1.52,
+    "confidence": 0.63
   },
   {
     "source": "pinnacle",
@@ -3146,8 +3426,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.48,
-    "confidence": 0.61
+    "odds": 1.65,
+    "confidence": 0.56
   },
   {
     "source": "pinnacle",
@@ -3160,8 +3440,22 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.54,
-    "confidence": 0.61
+    "odds": 1.52,
+    "confidence": 0.62
+  },
+  {
+    "source": "pinnacle-steam",
+    "tipster": "Pinnacle Steam",
+    "homeTeam": "Iberia 1999",
+    "awayTeam": "Crvena Zvezda",
+    "league": "UEFA - Conference League",
+    "kickoff": "2026-12-10T17:45:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.52,
+    "confidence": 0.62
   },
   {
     "source": "pinnacle",
@@ -3174,7 +3468,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.6,
+    "odds": 1.59,
     "confidence": 0.59
   },
   {
@@ -3236,6 +3530,62 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
+    "homeTeam": "PSM Makassar",
+    "awayTeam": "Persik Kediri",
+    "league": "Indonesia - Super League",
+    "kickoff": "2026-12-08T08:30:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.68,
+    "confidence": 0.56
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "PSM Makassar",
+    "awayTeam": "Persik Kediri",
+    "league": "Indonesia - Super League",
+    "kickoff": "2026-12-08T08:30:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": null,
+    "confidence": 0.59
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Gokulam Kerala",
+    "awayTeam": "Real Kashmir",
+    "league": "India - I-League",
+    "kickoff": "2026-12-08T13:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.92,
+    "confidence": 0.48
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Gokulam Kerala",
+    "awayTeam": "Real Kashmir",
+    "league": "India - I-League",
+    "kickoff": "2026-12-08T13:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.64,
+    "confidence": 0.57
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
     "homeTeam": "Castellon",
     "awayTeam": "Eibar",
     "league": "Spain - Segunda Division",
@@ -3274,6 +3624,20 @@
     "selection": "under",
     "odds": 1.6,
     "confidence": 0.58
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Stade Renard",
+    "awayTeam": "Canon Yaounde",
+    "league": "Cameroon - Elite One",
+    "kickoff": "2026-12-07T16:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "under",
+    "odds": 1.52,
+    "confidence": 0.6
   },
   {
     "source": "pinnacle",
@@ -3342,8 +3706,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.57,
-    "confidence": 0.58
+    "odds": 1.61,
+    "confidence": 0.56
   },
   {
     "source": "pinnacle",
@@ -3356,8 +3720,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.4,
-    "confidence": 0.66
+    "odds": 1.41,
+    "confidence": 0.65
   },
   {
     "source": "pinnacle",
@@ -3539,7 +3903,7 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.14,
-    "confidence": 0.84
+    "confidence": 0.85
   },
   {
     "source": "pinnacle",
@@ -3594,8 +3958,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.36,
-    "confidence": 0.7
+    "odds": 1.37,
+    "confidence": 0.69
   },
   {
     "source": "pinnacle-steam",
@@ -3608,8 +3972,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.36,
-    "confidence": 0.7
+    "odds": 1.37,
+    "confidence": 0.69
   },
   {
     "source": "pinnacle",
@@ -3720,7 +4084,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.54,
+    "odds": 1.56,
     "confidence": 0.59
   },
   {
@@ -3734,8 +4098,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.65,
-    "confidence": 0.57
+    "odds": 1.6,
+    "confidence": 0.59
   },
   {
     "source": "pinnacle",
@@ -3748,7 +4112,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.61,
+    "odds": 1.6,
     "confidence": 0.59
   },
   {
@@ -3762,7 +4126,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "under",
-    "odds": 1.68,
+    "odds": 1.67,
     "confidence": 0.57
   },
   {
@@ -3790,8 +4154,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.76,
-    "confidence": 0.54
+    "odds": 1.74,
+    "confidence": 0.55
   },
   {
     "source": "pinnacle",
@@ -3846,8 +4210,22 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.95,
+    "odds": 1.94,
     "confidence": 0.48
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Independiente Santa Fe",
+    "awayTeam": "Independiente Medellin",
+    "league": "Colombia - Primera A",
+    "kickoff": "2026-12-10T00:30:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 2.09,
+    "confidence": 0.45
   },
   {
     "source": "pinnacle",
@@ -3964,20 +4342,6 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Tikvesh",
-    "awayTeam": "Sileks Kratovo",
-    "league": "North Macedonia - 1st League",
-    "kickoff": "2026-12-07T12:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "OU25",
-    "selection": "under",
-    "odds": 1.67,
-    "confidence": 0.55
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
     "homeTeam": "Consadole Sapporo",
     "awayTeam": "Kataller Toyama",
     "league": "Japan - J2 League",
@@ -4020,48 +4384,6 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Zorya Luhansk",
-    "awayTeam": "Kudrivka",
-    "league": "Ukraine - Premier League",
-    "kickoff": "2026-12-07T11:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.47,
-    "confidence": 0.64
-  },
-  {
-    "source": "pinnacle-steam",
-    "tipster": "Pinnacle Steam",
-    "homeTeam": "Zorya Luhansk",
-    "awayTeam": "Kudrivka",
-    "league": "Ukraine - Premier League",
-    "kickoff": "2026-12-07T11:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.47,
-    "confidence": 0.64
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Zorya Luhansk",
-    "awayTeam": "Kudrivka",
-    "league": "Ukraine - Premier League",
-    "kickoff": "2026-12-07T11:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.62,
-    "confidence": 0.58
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
     "homeTeam": "Moreirense",
     "awayTeam": "Farense",
     "league": "Portugal - U23 Championship",
@@ -4098,8 +4420,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "under",
-    "odds": 1.66,
-    "confidence": 0.55
+    "odds": 1.6,
+    "confidence": 0.58
   },
   {
     "source": "pinnacle",
@@ -4126,7 +4448,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.39,
+    "odds": 1.38,
     "confidence": 0.69
   },
   {
@@ -4140,7 +4462,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.87,
+    "odds": 1.85,
     "confidence": 0.51
   },
   {
@@ -4154,8 +4476,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.68,
-    "confidence": 0.56
+    "odds": 1.63,
+    "confidence": 0.58
   },
   {
     "source": "pinnacle",
@@ -4336,8 +4658,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.72,
-    "confidence": 0.54
+    "odds": 1.82,
+    "confidence": 0.51
   },
   {
     "source": "pinnacle",
@@ -4350,7 +4672,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.43,
+    "odds": 1.45,
     "confidence": 0.65
   },
   {
@@ -4364,8 +4686,36 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.64,
+    "odds": 1.63,
     "confidence": 0.59
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Teranga SC",
+    "awayTeam": "AS Saloum",
+    "league": "Senegal - Ligue 2",
+    "kickoff": "2026-12-07T16:30:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "under",
+    "odds": 1.33,
+    "confidence": 0.69
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Teranga SC",
+    "awayTeam": "AS Saloum",
+    "league": "Senegal - Ligue 2",
+    "kickoff": "2026-12-07T16:30:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "BTTS",
+    "selection": "no",
+    "odds": null,
+    "confidence": 0.63
   },
   {
     "source": "pinnacle",
@@ -4392,8 +4742,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.97,
-    "confidence": 0.48
+    "odds": 1.95,
+    "confidence": 0.49
   },
   {
     "source": "pinnacle",
@@ -4532,7 +4882,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.77,
+    "odds": 1.76,
     "confidence": 0.55
   },
   {
@@ -4700,8 +5050,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.4,
-    "confidence": 0.67
+    "odds": 1.39,
+    "confidence": 0.66
   },
   {
     "source": "pinnacle",
@@ -4756,7 +5106,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "under",
-    "odds": 1.56,
+    "odds": 1.57,
     "confidence": 0.59
   },
   {
@@ -4772,20 +5122,6 @@
     "selection": "away",
     "odds": 1.73,
     "confidence": 0.54
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Al-Ahli Amman",
-    "awayTeam": "Al Ramtha SC",
-    "league": "Jordan - U20 League",
-    "kickoff": "2026-12-07T14:00:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.63,
-    "confidence": 0.57
   },
   {
     "source": "pinnacle",
@@ -4911,7 +5247,7 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.35,
-    "confidence": 0.7
+    "confidence": 0.71
   },
   {
     "source": "pinnacle-steam",
@@ -4925,7 +5261,7 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.35,
-    "confidence": 0.7
+    "confidence": 0.71
   },
   {
     "source": "pinnacle",
@@ -4966,8 +5302,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "under",
-    "odds": 1.43,
-    "confidence": 0.64
+    "odds": 1.48,
+    "confidence": 0.62
   },
   {
     "source": "pinnacle",
@@ -4995,7 +5331,7 @@
     "market": "OU25",
     "selection": "over",
     "odds": 1.66,
-    "confidence": 0.57
+    "confidence": 0.58
   },
   {
     "source": "pinnacle",
@@ -5008,7 +5344,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 2.01,
+    "odds": 2,
     "confidence": 0.45
   },
   {
@@ -5050,8 +5386,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 2.04,
-    "confidence": 0.46
+    "odds": 2.01,
+    "confidence": 0.47
   },
   {
     "source": "pinnacle",
@@ -5092,8 +5428,22 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.48,
+    "odds": 1.49,
     "confidence": 0.63
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Real Madrid",
+    "awayTeam": "Madrid CFF",
+    "league": "Spain - Primera Division Women",
+    "kickoff": "2026-12-08T18:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.17,
+    "confidence": 0.79
   },
   {
     "source": "pinnacle",
@@ -5120,8 +5470,22 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.6,
-    "confidence": 0.59
+    "odds": 1.54,
+    "confidence": 0.61
+  },
+  {
+    "source": "pinnacle-steam",
+    "tipster": "Pinnacle Steam",
+    "homeTeam": "Chelmsford City",
+    "awayTeam": "Hemel Hempstead Town",
+    "league": "England - National League South",
+    "kickoff": "2026-12-07T19:45:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.54,
+    "confidence": 0.61
   },
   {
     "source": "pinnacle",
@@ -5134,8 +5498,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.52,
-    "confidence": 0.62
+    "odds": 1.63,
+    "confidence": 0.58
   },
   {
     "source": "pinnacle",
@@ -5148,8 +5512,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.7,
-    "confidence": 0.55
+    "odds": 1.72,
+    "confidence": 0.54
   },
   {
     "source": "pinnacle",
@@ -5162,8 +5526,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "under",
-    "odds": 1.55,
-    "confidence": 0.59
+    "odds": 1.54,
+    "confidence": 0.6
   },
   {
     "source": "pinnacle",
@@ -5280,6 +5644,20 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Southampton",
+    "awayTeam": "Valencia",
+    "league": "International - Premier League Cup U21",
+    "kickoff": "2026-12-08T19:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.78,
+    "confidence": 0.51
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
     "homeTeam": "Bangor",
     "awayTeam": "Linfield",
     "league": "Northern Ireland - Premiership",
@@ -5302,8 +5680,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.7,
-    "confidence": 0.56
+    "odds": 1.74,
+    "confidence": 0.55
   },
   {
     "source": "pinnacle",
@@ -5344,8 +5722,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.64,
-    "confidence": 0.57
+    "odds": 1.67,
+    "confidence": 0.56
   },
   {
     "source": "pinnacle",
@@ -5372,7 +5750,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.4,
+    "odds": 1.42,
     "confidence": 0.67
   },
   {
@@ -5388,6 +5766,20 @@
     "selection": "over",
     "odds": 1.47,
     "confidence": 0.64
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Odisha",
+    "awayTeam": "FC Goa",
+    "league": "India - Super League",
+    "kickoff": "2026-12-09T11:30:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "away",
+    "odds": 2.06,
+    "confidence": 0.46
   },
   {
     "source": "pinnacle",
@@ -5426,9 +5818,37 @@
     "kickoff": "2026-12-07T13:45:00.000Z",
     "dateVerified": true,
     "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 2.12,
+    "confidence": 0.45
+  },
+  {
+    "source": "pinnacle-steam",
+    "tipster": "Pinnacle Steam",
+    "homeTeam": "Pakhtakor Tashkent",
+    "awayTeam": "Tractor",
+    "league": "AFC - Champions League Elite",
+    "kickoff": "2026-12-07T13:45:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 2.12,
+    "confidence": 0.45
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Pakhtakor Tashkent",
+    "awayTeam": "Tractor",
+    "league": "AFC - Champions League Elite",
+    "kickoff": "2026-12-07T13:45:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
     "market": "OU25",
     "selection": "under",
-    "odds": 1.64,
+    "odds": 1.65,
     "confidence": 0.58
   },
   {
@@ -5442,8 +5862,22 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.18,
-    "confidence": 0.81
+    "odds": 1.17,
+    "confidence": 0.82
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "FC Ahva Kfar Manda",
+    "awayTeam": "Hapoel Deir Hanna",
+    "league": "Israel - Liga Bet",
+    "kickoff": "2026-12-07T18:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.55,
+    "confidence": 0.59
   },
   {
     "source": "pinnacle",
@@ -5512,8 +5946,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.81,
-    "confidence": 0.54
+    "odds": 1.76,
+    "confidence": 0.55
   },
   {
     "source": "pinnacle",
@@ -5526,7 +5960,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.78,
+    "odds": 1.75,
     "confidence": 0.55
   },
   {
@@ -5541,7 +5975,35 @@
     "market": "OU25",
     "selection": "over",
     "odds": 1.42,
-    "confidence": 0.67
+    "confidence": 0.68
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "FC Badalona",
+    "awayTeam": "Valencia",
+    "league": "Spain - Primera Division Women",
+    "kickoff": "2026-12-08T12:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.73,
+    "confidence": 0.53
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Plymouth Argyle",
+    "awayTeam": "Peterborough United",
+    "league": "England - EFL Trophy",
+    "kickoff": "2026-12-09T19:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 2.05,
+    "confidence": 0.45
   },
   {
     "source": "pinnacle",
@@ -5554,7 +6016,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.54,
+    "odds": 1.53,
     "confidence": 0.61
   },
   {
@@ -5602,6 +6064,20 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
+    "homeTeam": "RB Linense",
+    "awayTeam": "Xerez Deportivo",
+    "league": "Spain - Tercera Division",
+    "kickoff": "2026-12-08T11:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "under",
+    "odds": 1.61,
+    "confidence": 0.58
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
     "homeTeam": "Universitatea Cluj",
     "awayTeam": "CFR Cluj",
     "league": "Romania - Liga 1",
@@ -5624,8 +6100,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.55,
-    "confidence": 0.61
+    "odds": 1.56,
+    "confidence": 0.62
   },
   {
     "source": "pinnacle",
@@ -5638,8 +6114,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.43,
-    "confidence": 0.64
+    "odds": 1.36,
+    "confidence": 0.67
   },
   {
     "source": "pinnacle",
@@ -5680,8 +6156,22 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.73,
-    "confidence": 0.54
+    "odds": 1.65,
+    "confidence": 0.57
+  },
+  {
+    "source": "pinnacle-steam",
+    "tipster": "Pinnacle Steam",
+    "homeTeam": "Hereford",
+    "awayTeam": "Buxton",
+    "league": "England - National League North",
+    "kickoff": "2026-12-08T19:45:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.65,
+    "confidence": 0.57
   },
   {
     "source": "pinnacle",
@@ -5736,7 +6226,7 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.83,
+    "odds": 1.82,
     "confidence": 0.53
   },
   {
@@ -5792,7 +6282,7 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.63,
+    "odds": 1.62,
     "confidence": 0.57
   },
   {
@@ -5806,8 +6296,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.57,
-    "confidence": 0.6
+    "odds": 1.54,
+    "confidence": 0.61
   },
   {
     "source": "pinnacle",
@@ -5820,8 +6310,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.65,
-    "confidence": 0.57
+    "odds": 1.64,
+    "confidence": 0.58
   },
   {
     "source": "pinnacle",
@@ -5834,8 +6324,22 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.99,
-    "confidence": 0.49
+    "odds": 2,
+    "confidence": 0.48
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Mladost Donja Gorica",
+    "awayTeam": "Otrant Olympic",
+    "league": "Montenegro - Prva Liga",
+    "kickoff": "2026-12-08T12:00:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.68,
+    "confidence": 0.56
   },
   {
     "source": "pinnacle",
@@ -5848,8 +6352,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.53,
-    "confidence": 0.63
+    "odds": 1.58,
+    "confidence": 0.61
   },
   {
     "source": "pinnacle-steam",
@@ -5862,8 +6366,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.53,
-    "confidence": 0.63
+    "odds": 1.58,
+    "confidence": 0.61
   },
   {
     "source": "pinnacle",
@@ -5876,8 +6380,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.66,
-    "confidence": 0.58
+    "odds": 1.69,
+    "confidence": 0.57
   },
   {
     "source": "pinnacle",
@@ -5932,8 +6436,36 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.47,
+    "odds": 1.48,
     "confidence": 0.62
+  },
+  {
+    "source": "pinnacle",
+    "tipster": "Pinnacle (sharp)",
+    "homeTeam": "Al-Zulfi",
+    "awayTeam": "Damac",
+    "league": "Saudi Arabia - Division 1",
+    "kickoff": "2026-12-07T12:15:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 2.01,
+    "confidence": 0.47
+  },
+  {
+    "source": "pinnacle-steam",
+    "tipster": "Pinnacle Steam",
+    "homeTeam": "Al-Zulfi",
+    "awayTeam": "Damac",
+    "league": "Saudi Arabia - Division 1",
+    "kickoff": "2026-12-07T12:15:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 2.01,
+    "confidence": 0.47
   },
   {
     "source": "pinnacle",
@@ -5946,8 +6478,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.81,
-    "confidence": 0.51
+    "odds": 1.83,
+    "confidence": 0.5
   },
   {
     "source": "pinnacle",
@@ -5960,8 +6492,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.46,
-    "confidence": 0.64
+    "odds": 1.4,
+    "confidence": 0.67
   },
   {
     "source": "pinnacle",
@@ -6072,8 +6604,8 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.56,
-    "confidence": 0.6
+    "odds": 1.53,
+    "confidence": 0.62
   },
   {
     "source": "pinnacle",
@@ -6086,8 +6618,22 @@
     "sport": "football",
     "market": "1X2",
     "selection": "home",
-    "odds": 1.55,
-    "confidence": 0.58
+    "odds": 1.49,
+    "confidence": 0.61
+  },
+  {
+    "source": "pinnacle-steam",
+    "tipster": "Pinnacle Steam",
+    "homeTeam": "Al Hilal",
+    "awayTeam": "Al-Ettifaq",
+    "league": "Saudi Arabia - Elite League U21",
+    "kickoff": "2026-12-07T12:10:00.000Z",
+    "dateVerified": true,
+    "sport": "football",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.49,
+    "confidence": 0.61
   },
   {
     "source": "pinnacle",
@@ -6100,8 +6646,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.5,
-    "confidence": 0.61
+    "odds": 1.48,
+    "confidence": 0.62
   },
   {
     "source": "pinnacle",
@@ -6128,8 +6674,8 @@
     "sport": "football",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.23,
-    "confidence": 0.76
+    "odds": 1.21,
+    "confidence": 0.77
   },
   {
     "source": "pinnacle",
@@ -6162,30 +6708,16 @@
   {
     "source": "pinnacle",
     "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Araz Nakhchivan",
-    "awayTeam": "Qarabag",
-    "league": "Azerbaijan - Premier League",
-    "kickoff": "2026-12-07T10:30:00.000Z",
-    "dateVerified": true,
-    "sport": "football",
-    "market": "1X2",
-    "selection": "away",
-    "odds": 1.31,
-    "confidence": 0.71
-  },
-  {
-    "source": "pinnacle",
-    "tipster": "Pinnacle (sharp)",
-    "homeTeam": "Araz Nakhchivan",
-    "awayTeam": "Qarabag",
-    "league": "Azerbaijan - Premier League",
-    "kickoff": "2026-12-07T10:30:00.000Z",
+    "homeTeam": "Fasil Kenema",
+    "awayTeam": "Addis Ketema",
+    "league": "Ethiopia - Higher League Women",
+    "kickoff": "2026-12-07T13:00:00.000Z",
     "dateVerified": true,
     "sport": "football",
     "market": "OU25",
-    "selection": "over",
-    "odds": 1.53,
-    "confidence": 0.62
+    "selection": "under",
+    "odds": 1.35,
+    "confidence": 0.68
   },
   {
     "source": "pinnacle",
@@ -6196,10 +6728,10 @@
     "kickoff": "2026-12-07T13:00:00.000Z",
     "dateVerified": true,
     "sport": "football",
-    "market": "OU25",
-    "selection": "under",
-    "odds": 1.52,
-    "confidence": 0.6
+    "market": "BTTS",
+    "selection": "no",
+    "odds": null,
+    "confidence": 0.65
   },
   {
     "source": "pinnacle",

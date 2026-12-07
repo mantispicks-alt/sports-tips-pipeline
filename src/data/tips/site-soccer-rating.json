@@ -15,8 +15,8 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Real Sociedad San Sebastian",
-    "awayTeam": "SCU Torreense",
+    "homeTeam": "Real Sociedad",
+    "awayTeam": "Torreense",
     "league": "ELCUP",
     "kickoff": "2026-12-10T20:00:00.000Z",
     "dateVerified": true,
@@ -42,7 +42,20 @@
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
     "homeTeam": "Sevilla FC",
-    "awayTeam": "Malaga CF",
+    "awayTeam": "Racing Santander",
+    "league": "ES1",
+    "kickoff": "2026-12-19T13:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.39,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Sevilla",
+    "awayTeam": "Malaga",
     "league": "ES1",
     "kickoff": "2026-12-07T20:00:00.000Z",
     "dateVerified": true,
@@ -62,6 +75,19 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.57,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Omonia Aradippou",
+    "awayTeam": "Aris Limassol",
+    "league": "CY1",
+    "kickoff": "2026-12-07T17:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.6,
     "sport": "football"
   },
   {
@@ -101,32 +127,6 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.8,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "AGF Aarhus",
-    "awayTeam": "FC Twente Enschede",
-    "league": "ECLCU",
-    "kickoff": "2026-12-10T20:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 1.82,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "SK Brann",
-    "awayTeam": "SC Braga",
-    "league": "ECLCU",
-    "kickoff": "2026-12-10T17:45:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 1.83,
     "sport": "football"
   }
 ]
