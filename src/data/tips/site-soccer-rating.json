@@ -15,6 +15,19 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
+    "homeTeam": "Real Sociedad San Sebastian",
+    "awayTeam": "SCU Torreense",
+    "league": "ELCUP",
+    "kickoff": "2026-12-10T20:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.24,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
     "homeTeam": "Hapoel Beer Sheva",
     "awayTeam": "Juventus",
     "league": "ELCUP",
@@ -28,8 +41,8 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Sevilla",
-    "awayTeam": "Malaga",
+    "homeTeam": "Sevilla FC",
+    "awayTeam": "Malaga CF",
     "league": "ES1",
     "kickoff": "2026-12-07T20:00:00.000Z",
     "dateVerified": true,
@@ -80,27 +93,27 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Brann",
-    "awayTeam": "Braga",
+    "homeTeam": "AGF Aarhus",
+    "awayTeam": "FC Twente Enschede",
+    "league": "ECLCU",
+    "kickoff": "2026-12-10T20:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.82,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "SK Brann",
+    "awayTeam": "SC Braga",
     "league": "ECLCU",
     "kickoff": "2026-12-10T17:45:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "away",
     "odds": 1.83,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "ACS Sepsi OSK Sfantu Gheorghe",
-    "awayTeam": "FC Corvinul Hunedoara 1921",
-    "league": "RO1",
-    "kickoff": "2026-12-07T15:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 2.15,
     "sport": "football"
   },
   {
@@ -114,19 +127,6 @@
     "market": "1X2",
     "selection": "away",
     "odds": 2.15,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "St. Truidense VV",
-    "awayTeam": "Ajax Amsterdam",
-    "league": "ECLCU",
-    "kickoff": "2026-12-10T20:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 2.2,
     "sport": "football"
   }
 ]
