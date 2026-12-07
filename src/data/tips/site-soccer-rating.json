@@ -28,8 +28,8 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Real Sociedad San Sebastian",
-    "awayTeam": "SCU Torreense",
+    "homeTeam": "Real Sociedad",
+    "awayTeam": "Torreense",
     "league": "ELCUP",
     "kickoff": "2026-12-10T20:00:00.000Z",
     "dateVerified": true,
@@ -62,19 +62,6 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.39,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Sevilla FC",
-    "awayTeam": "Malaga CF",
-    "league": "ES1",
-    "kickoff": "2026-12-07T20:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.46,
     "sport": "football"
   },
   {
@@ -127,6 +114,19 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.8,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "AGF Aarhus",
+    "awayTeam": "FC Twente Enschede",
+    "league": "ECLCU",
+    "kickoff": "2026-12-10T20:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.82,
     "sport": "football"
   }
 ]
