@@ -2,13 +2,13 @@
   {
     "source": "web:kcpredict",
     "tipster": "KCPredict",
-    "homeTeam": "Viking",
-    "awayTeam": "Feyenoord",
+    "homeTeam": "Feyenoord",
+    "awayTeam": "Viking",
     "league": "Intl. UEFA Champions League",
     "kickoff": "2026-12-08T00:00:00Z",
     "market": "BTTS",
     "selection": "yes",
-    "odds": 1.32
+    "odds": null
   },
   {
     "source": "web:kcpredict",
@@ -30,7 +30,7 @@
     "kickoff": "2026-12-08T00:00:00Z",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.65,
+    "odds": null,
     "line": 2.5
   },
   {
@@ -91,6 +91,74 @@
     "market": "OU25",
     "selection": "over",
     "odds": 1.52,
+    "line": 2.5
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Fiorentina",
+    "awayTeam": "Cagliari",
+    "league": "Italy Serie A",
+    "kickoff": "2026-12-08T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.24
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Al Sadd",
+    "awayTeam": "Al Quwa Al Jawiya",
+    "league": "Intl. AFC Champions League",
+    "kickoff": "2026-12-08T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.36
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Omonia 29is Maiou",
+    "awayTeam": "Omonia Nicosia",
+    "league": "Cyprus 1. Division",
+    "kickoff": "2026-12-08T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.17
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Kasımpaşa",
+    "awayTeam": "Göztepe",
+    "league": "Turkey Süper Lig",
+    "kickoff": "2026-12-08T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.26,
+    "line": 1.5
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Al-Qadisiyah FC",
+    "awayTeam": "Al Shamal",
+    "league": "Intl. AFC Champions League",
+    "kickoff": "2026-12-08T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.33
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Atletico Madrid",
+    "awayTeam": "Real Betis",
+    "league": "Spain La Liga",
+    "kickoff": "2026-12-08T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.51,
     "line": 2.5
   }
 ]

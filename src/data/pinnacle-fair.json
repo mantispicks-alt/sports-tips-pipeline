@@ -40,9 +40,9 @@
     "awayTeam": "Sabah FK (Bookings)",
     "league": "UEFA - Champions League Bookings",
     "kickoff": "2026-12-08T17:45:00.000Z",
-    "home": 0.2746181857232619,
-    "draw": 0.23279815744053162,
-    "away": 0.4925836568362064
+    "home": 0.2748899019772442,
+    "draw": 0.23254575041004247,
+    "away": 0.4925643476127133
   },
   "2026-12-12|eyupspor|galatasaray": {
     "homeTeam": "Eyupspor",
@@ -58,9 +58,9 @@
     "awayTeam": "Atletico Bucaramanga",
     "league": "Colombia - Primera A",
     "kickoff": "2026-12-09T01:15:00.000Z",
-    "home": 0.471019809244314,
-    "draw": 0.29347028613352893,
-    "away": 0.235509904622157
+    "home": 0.4724409448818898,
+    "draw": 0.29308836395450566,
+    "away": 0.23447069116360456
   },
   "2026-12-08|larne|dungannon swifts": {
     "homeTeam": "Larne",
@@ -85,9 +85,9 @@
     "awayTeam": "Al Mokawloon Al Arab",
     "league": "Egypt - Premier League",
     "kickoff": "2026-12-08T18:00:00.000Z",
-    "home": 0.44898931763360284,
-    "draw": 0.3194152192561202,
-    "away": 0.23159546311027696
+    "home": 0.4324011001917001,
+    "draw": 0.3192222887321276,
+    "away": 0.24837661107617234
   },
   "2026-12-12|iwaki fc|tokushima vortis": {
     "homeTeam": "Iwaki FC",
@@ -170,15 +170,6 @@
     "draw": 0.31166853562960606,
     "away": 0.35106158474264176
   },
-  "2026-12-08|birmingham city (bookings)|watford (bookings)": {
-    "homeTeam": "Birmingham City (Bookings)",
-    "awayTeam": "Watford (Bookings)",
-    "league": "England - Championship Bookings",
-    "kickoff": "2026-12-08T20:00:00.000Z",
-    "home": 0.2677510347390745,
-    "draw": 0.2217211958371997,
-    "away": 0.5105277694237257
-  },
   "2026-12-11|stade lausanne ouchy|aarau": {
     "homeTeam": "Stade Lausanne Ouchy",
     "awayTeam": "Aarau",
@@ -187,6 +178,15 @@
     "home": 0.5372428163564013,
     "draw": 0.22938148930299218,
     "away": 0.23337569434060648
+  },
+  "2026-12-08|birmingham city (bookings)|watford (bookings)": {
+    "homeTeam": "Birmingham City (Bookings)",
+    "awayTeam": "Watford (Bookings)",
+    "league": "England - Championship Bookings",
+    "kickoff": "2026-12-08T20:00:00.000Z",
+    "home": 0.2677510347390745,
+    "draw": 0.2217211958371997,
+    "away": 0.5105277694237257
   },
   "2026-12-12|motor lublin|widzew lodz": {
     "homeTeam": "Motor Lublin",
@@ -341,6 +341,15 @@
     "draw": 0.266695696291532,
     "away": 0.32575633491664635
   },
+  "2026-12-09|gol gohar|al-muharraq": {
+    "homeTeam": "Gol Gohar",
+    "awayTeam": "Al-Muharraq",
+    "league": "AFC - Champions League 2",
+    "kickoff": "2026-12-09T13:45:00.000Z",
+    "home": 0.37467060396996704,
+    "draw": 0.3228544566124183,
+    "away": 0.30247493941761455
+  },
   "2026-12-11|adelaide united|macarthur fc": {
     "homeTeam": "Adelaide United",
     "awayTeam": "Macarthur FC",
@@ -427,9 +436,9 @@
     "awayTeam": "Olympiakos",
     "league": "UEFA - Europa League",
     "kickoff": "2026-12-10T17:45:00.000Z",
-    "home": 0.16693348658374726,
-    "draw": 0.22244766713384592,
-    "away": 0.6106188462824069
+    "home": 0.1548177242837074,
+    "draw": 0.21568923860434688,
+    "away": 0.6294930371119457
   },
   "2026-12-10|leicester city|sheffield wednesday": {
     "homeTeam": "Leicester City",
@@ -448,6 +457,15 @@
     "home": 0.6492879348836563,
     "draw": 0.19515429429861067,
     "away": 0.15555777081773314
+  },
+  "2026-12-08|al safa beirut|al mabarrah": {
+    "homeTeam": "Al Safa Beirut",
+    "awayTeam": "Al Mabarrah",
+    "league": "Lebanon - Premier League",
+    "kickoff": "2026-12-08T12:15:00.000Z",
+    "home": 0.73717438247882,
+    "draw": 0.16734875110262806,
+    "away": 0.095476866418552
   },
   "2026-12-08|bayern munich|slavia prague": {
     "homeTeam": "Bayern Munich",
@@ -580,9 +598,9 @@
     "awayTeam": "Celta Vigo",
     "league": "UEFA - Europa League",
     "kickoff": "2026-12-10T17:45:00.000Z",
-    "home": 0.39790711489543185,
-    "draw": 0.2806050174407092,
-    "away": 0.3214878676638589
+    "home": 0.4075609238603298,
+    "draw": 0.2795374636275461,
+    "away": 0.31290161251212417
   },
   "2026-12-09|fc andorra|mallorca": {
     "homeTeam": "FC Andorra",
@@ -598,18 +616,18 @@
     "awayTeam": "Bangkok United",
     "league": "Thailand - League Cup",
     "kickoff": "2026-12-08T11:00:00.000Z",
-    "home": 0.09357795891470495,
-    "draw": 0.1520445898614134,
-    "away": 0.7543774512238816
+    "home": 0.11683893113846269,
+    "draw": 0.17754935614178158,
+    "away": 0.7056117127197556
   },
   "2026-12-08|espanyol ii|naxara": {
     "homeTeam": "Espanyol II",
     "awayTeam": "Naxara",
     "league": "Spain - Segunda Federacion",
     "kickoff": "2026-12-08T16:00:00.000Z",
-    "home": 0.7443854563298264,
-    "draw": 0.17453991282326026,
-    "away": 0.08107463084691319
+    "home": 0.746555071854847,
+    "draw": 0.17292649788526174,
+    "away": 0.08051843025989122
   },
   "2026-12-09|barrow|tamworth": {
     "homeTeam": "Barrow",
@@ -634,9 +652,9 @@
     "awayTeam": "Sheffield United",
     "league": "England - Championship",
     "kickoff": "2026-12-08T19:45:00.000Z",
-    "home": 0.37700263638207265,
-    "draw": 0.28554045832488345,
-    "away": 0.337456905293044
+    "home": 0.3775039717838262,
+    "draw": 0.2834047412805264,
+    "away": 0.3390912869356474
   },
   "2026-12-11|mushuc runa|deportivo cuenca": {
     "homeTeam": "Mushuc Runa",
@@ -715,9 +733,9 @@
     "awayTeam": "Manchester City",
     "league": "UEFA - Champions League",
     "kickoff": "2026-12-08T20:00:00.000Z",
-    "home": 0.48720882241933666,
-    "draw": 0.21986253857409274,
-    "away": 0.2929286390065707
+    "home": 0.4938651828866886,
+    "draw": 0.21867619662459736,
+    "away": 0.287458620488714
   },
   "2026-12-11|everton|arsenal": {
     "homeTeam": "Everton",
@@ -733,9 +751,9 @@
     "awayTeam": "Schalke 04",
     "league": "Germany - Bundesliga",
     "kickoff": "2026-12-11T19:30:00.000Z",
-    "home": 0.4110798347908766,
-    "draw": 0.2687391717746452,
-    "away": 0.3201809934344782
+    "home": 0.413403639820217,
+    "draw": 0.2691131727361524,
+    "away": 0.31748318744363074
   },
   "2026-12-08|athletic bilbao|alaves": {
     "homeTeam": "Athletic Bilbao",
@@ -751,9 +769,9 @@
     "awayTeam": "Chivas Guadalajara",
     "league": "Mexico - Liga MX",
     "kickoff": "2026-12-11T02:00:00.000Z",
-    "home": 0.3865396805147484,
-    "draw": 0.31510000358793017,
-    "away": 0.29836031589732137
+    "home": 0.481728472005817,
+    "draw": 0.2797687060697344,
+    "away": 0.2385028219244486
   },
   "2026-12-12|spartak trnava|ruzomberok": {
     "homeTeam": "Spartak Trnava",
@@ -814,9 +832,9 @@
     "awayTeam": "Atalanta",
     "league": "UEFA - Conference League",
     "kickoff": "2026-12-10T17:45:00.000Z",
-    "home": 0.1879416009607325,
-    "draw": 0.22615939062978102,
-    "away": 0.5858990084094866
+    "home": 0.1887068353452286,
+    "draw": 0.22671972304067037,
+    "away": 0.5845734416141009
   },
   "2026-12-10|asyut petroleum|zed": {
     "homeTeam": "Asyut Petroleum",
@@ -895,9 +913,9 @@
     "awayTeam": "Feyenoord (Bookings)",
     "league": "UEFA - Champions League Bookings",
     "kickoff": "2026-12-08T17:45:00.000Z",
-    "home": 0.3878431229211593,
-    "draw": 0.2338901275631419,
-    "away": 0.37826674951569866
+    "home": 0.38813548428562245,
+    "draw": 0.2332733466161064,
+    "away": 0.37859116909827106
   },
   "2026-12-12|rot-weiss essen|duisburg": {
     "homeTeam": "Rot-Weiss Essen",
@@ -940,9 +958,9 @@
     "awayTeam": "Internazionale",
     "league": "UEFA - Champions League",
     "kickoff": "2026-12-09T20:00:00.000Z",
-    "home": 0.3914960160845931,
-    "draw": 0.2502345669819049,
-    "away": 0.3582694169335021
+    "home": 0.39124303796523935,
+    "draw": 0.25071905275291817,
+    "away": 0.3580379092818426
   },
   "2026-12-08|persiba balikpapan|persis solo": {
     "homeTeam": "Persiba Balikpapan",
@@ -967,9 +985,9 @@
     "awayTeam": "Chonburi",
     "league": "Thailand - League Cup",
     "kickoff": "2026-12-08T11:30:00.000Z",
-    "home": 0.24910191512586327,
-    "draw": 0.21127101680067378,
-    "away": 0.5396270680734628
+    "home": 0.24846493820763138,
+    "draw": 0.20601648634983558,
+    "away": 0.5455185754425329
   },
   "2026-12-08|aek athens|galatasaray": {
     "homeTeam": "AEK Athens",
@@ -1111,9 +1129,9 @@
     "awayTeam": "Charlton Athletic",
     "league": "England - Championship",
     "kickoff": "2026-12-08T19:45:00.000Z",
-    "home": 0.5425842602309776,
-    "draw": 0.25548865090143297,
-    "away": 0.20192708886758956
+    "home": 0.5457023779144765,
+    "draw": 0.2525640626279659,
+    "away": 0.2017335594575577
   },
   "2026-12-09|liverpool (bookings)|porto (bookings)": {
     "homeTeam": "Liverpool (Bookings)",
@@ -1300,9 +1318,9 @@
     "awayTeam": "Bali United Pusam",
     "league": "Indonesia - Super League",
     "kickoff": "2026-12-08T12:00:00.000Z",
-    "home": 0.2812327333003752,
-    "draw": 0.24818972286038327,
-    "away": 0.4705775438392416
+    "home": 0.28105726872246706,
+    "draw": 0.2482064191315293,
+    "away": 0.4707363121460038
   },
   "2026-12-12|raith rovers|greenock morton": {
     "homeTeam": "Raith Rovers",
@@ -1399,9 +1417,9 @@
     "awayTeam": "Como (Bookings)",
     "league": "UEFA - Champions League Bookings",
     "kickoff": "2026-12-09T17:45:00.000Z",
-    "home": 0.38746438746438744,
-    "draw": 0.22507122507122507,
-    "away": 0.38746438746438744
+    "home": 0.3883129123468426,
+    "draw": 0.22337417530631484,
+    "away": 0.3883129123468426
   },
   "2026-12-12|keciorengucu|mardin 1969": {
     "homeTeam": "Keciorengucu",
@@ -1417,9 +1435,9 @@
     "awayTeam": "ASA Aarhus",
     "league": "Denmark - Elitedivisionen Women",
     "kickoff": "2026-12-08T18:00:00.000Z",
-    "home": 0.6934161116113823,
-    "draw": 0.1618011076251445,
-    "away": 0.1447827807634731
+    "home": 0.6924905756779698,
+    "draw": 0.16257356098820552,
+    "away": 0.14493586333382472
   },
   "2026-12-12|orense|manta": {
     "homeTeam": "Orense",
@@ -1435,9 +1453,9 @@
     "awayTeam": "Deportivo Cali",
     "league": "Colombia - Primera A",
     "kickoff": "2026-12-09T01:15:00.000Z",
-    "home": 0.6380350367312493,
-    "draw": 0.22667851093391447,
-    "away": 0.13528645233483624
+    "home": 0.6399779885365812,
+    "draw": 0.2261717694020413,
+    "away": 0.13385024206137752
   },
   "2026-12-12|wieczysta krakow|radomiak radom": {
     "homeTeam": "Wieczysta Krakow",
@@ -1466,14 +1484,23 @@
     "draw": 0.1696923326157095,
     "away": 0.6775572423727259
   },
+  "2026-12-09|arkadag|al jazira": {
+    "homeTeam": "Arkadag",
+    "awayTeam": "Al Jazira",
+    "league": "AFC - Champions League 2",
+    "kickoff": "2026-12-09T13:45:00.000Z",
+    "home": 0.3109095651653347,
+    "draw": 0.27688906563356547,
+    "away": 0.4122013692010998
+  },
   "2026-12-08|isenmulang kalteng|persija jakarta": {
     "homeTeam": "Isenmulang Kalteng",
     "awayTeam": "Persija Jakarta",
     "league": "Indonesia - Super League",
     "kickoff": "2026-12-08T12:00:00.000Z",
-    "home": 0.09381670705894829,
-    "draw": 0.1592185400678936,
-    "away": 0.7469647528731581
+    "home": 0.08996930191167625,
+    "draw": 0.15592702736587052,
+    "away": 0.7541036707224532
   },
   "2026-12-08|blackburn rovers (bookings)|norwich city (bookings)": {
     "homeTeam": "Blackburn Rovers (Bookings)",
@@ -1511,32 +1538,23 @@
     "draw": 0.2387692211183339,
     "away": 0.3072163978389229
   },
-  "2026-12-08|racing united|cavalier": {
-    "homeTeam": "Racing United",
-    "awayTeam": "Cavalier",
-    "league": "Jamaica - Premier League",
-    "kickoff": "2026-12-08T01:00:00.000Z",
-    "home": 0.3403334082533597,
-    "draw": 0.27696802893892036,
-    "away": 0.3826985628077198
-  },
   "2026-12-08|floridsdorfer ac|voitsberg": {
     "homeTeam": "Floridsdorfer AC",
     "awayTeam": "Voitsberg",
     "league": "Austria - 2. Liga",
     "kickoff": "2026-12-08T13:30:00.000Z",
-    "home": 0.34654025138085504,
-    "draw": 0.270734571391293,
-    "away": 0.3827251772278519
+    "home": 0.34704571227466474,
+    "draw": 0.2698158213741055,
+    "away": 0.38313846635122983
   },
   "2026-12-08|aston villa|paris saint-germain": {
     "homeTeam": "Aston Villa",
     "awayTeam": "Paris Saint-Germain",
     "league": "UEFA - Youth League U19",
     "kickoff": "2026-12-08T14:00:00.000Z",
-    "home": 0.31858342012258245,
-    "draw": 0.21785483876029532,
-    "away": 0.4635617411171222
+    "home": 0.3185561994046512,
+    "draw": 0.21591876045565858,
+    "away": 0.46552504013969026
   },
   "2026-12-12|bani yas|shabab al ahli": {
     "homeTeam": "Bani Yas",
@@ -1624,9 +1642,9 @@
     "awayTeam": "Al-Jandal",
     "league": "Saudi Arabia - Division 1",
     "kickoff": "2026-12-08T12:20:00.000Z",
-    "home": 0.6997611509034124,
-    "draw": 0.18804433180259955,
-    "away": 0.11219451729398798
+    "home": 0.7037808625457573,
+    "draw": 0.1865326719224055,
+    "away": 0.10968646553183704
   },
   "2026-12-08|solihull moors|worthing": {
     "homeTeam": "Solihull Moors",
@@ -1636,6 +1654,15 @@
     "home": 0.4074150930345162,
     "draw": 0.25088192571072837,
     "away": 0.34170298125475546
+  },
+  "2026-12-08|willem ii|go ahead eagles": {
+    "homeTeam": "Willem II",
+    "awayTeam": "Go Ahead Eagles",
+    "league": "Netherlands - U21 Divisie",
+    "kickoff": "2026-12-08T13:00:00.000Z",
+    "home": 0.626178087454762,
+    "draw": 0.19577477481750616,
+    "away": 0.17804713772773195
   },
   "2026-12-12|rapid vienna|sv ried": {
     "homeTeam": "Rapid Vienna",
@@ -1660,9 +1687,9 @@
     "awayTeam": "Porto",
     "league": "UEFA - Champions League",
     "kickoff": "2026-12-09T20:00:00.000Z",
-    "home": 0.6429860676117142,
-    "draw": 0.20043457350643523,
-    "away": 0.15657935888185054
+    "home": 0.643149018843164,
+    "draw": 0.20048536941356784,
+    "away": 0.15636561174326816
   },
   "2026-12-12|real betis|racing santander": {
     "homeTeam": "Real Betis",
@@ -1925,6 +1952,15 @@
     "draw": 0.22926656430849182,
     "away": 0.436801700720444
   },
+  "2026-12-09|al wahda|nasaf qarshi": {
+    "homeTeam": "Al Wahda",
+    "awayTeam": "Nasaf Qarshi",
+    "league": "AFC - Champions League 2",
+    "kickoff": "2026-12-09T16:00:00.000Z",
+    "home": 0.5148165396552653,
+    "draw": 0.2624868191547573,
+    "away": 0.22269664118997745
+  },
   "2026-12-12|dundee united|st mirren": {
     "homeTeam": "Dundee United",
     "awayTeam": "St Mirren",
@@ -1957,9 +1993,9 @@
     "awayTeam": "Besiktas",
     "league": "UEFA - Europa League",
     "kickoff": "2026-12-10T20:00:00.000Z",
-    "home": 0.6054710669292274,
-    "draw": 0.20463118935206057,
-    "away": 0.18989774371871224
+    "home": 0.6244084667795511,
+    "draw": 0.1990820146528094,
+    "away": 0.17650951856763955
   },
   "2026-12-11|etoile carouge|stade nyonnais": {
     "homeTeam": "Etoile Carouge",
@@ -1993,18 +2029,18 @@
     "awayTeam": "AVS",
     "league": "Portugal - Liga 2",
     "kickoff": "2026-12-08T14:00:00.000Z",
-    "home": 0.493404398516698,
-    "draw": 0.26843511951107235,
-    "away": 0.2381604819722296
+    "home": 0.49398870931711114,
+    "draw": 0.2676919888704993,
+    "away": 0.2383193018123896
   },
   "2026-12-08|napoli|club brugge": {
     "homeTeam": "Napoli",
     "awayTeam": "Club Brugge",
     "league": "UEFA - Champions League",
     "kickoff": "2026-12-08T20:00:00.000Z",
-    "home": 0.528406071908567,
-    "draw": 0.22634216475834262,
-    "away": 0.24525176333309018
+    "home": 0.5265668296871228,
+    "draw": 0.22747886476008977,
+    "away": 0.2459543055527874
   },
   "2026-12-08|boreham wood|sutton united": {
     "homeTeam": "Boreham Wood",
@@ -2092,9 +2128,9 @@
     "awayTeam": "Persik Kediri",
     "league": "Indonesia - Super League",
     "kickoff": "2026-12-08T08:30:00.000Z",
-    "home": 0.37697133602729604,
-    "draw": 0.2735734838598091,
-    "away": 0.3494551801128949
+    "home": 0.39113785557986874,
+    "draw": 0.2737964989059081,
+    "away": 0.33506564551422324
   },
   "2026-12-08|gokulam kerala|real kashmir": {
     "homeTeam": "Gokulam Kerala",
@@ -2119,9 +2155,9 @@
     "awayTeam": "Crystal Palace",
     "league": "UEFA - Europa League",
     "kickoff": "2026-12-10T17:45:00.000Z",
-    "home": 0.22255948633688505,
-    "draw": 0.22308192644565708,
-    "away": 0.5543585872174578
+    "home": 0.2073090557206647,
+    "draw": 0.21724853099494312,
+    "away": 0.575442413284392
   },
   "2026-12-12|levante|alaves": {
     "homeTeam": "Levante",
@@ -2146,9 +2182,9 @@
     "awayTeam": "Pisa",
     "league": "Italy - Serie B",
     "kickoff": "2026-12-08T14:00:00.000Z",
-    "home": 0.3397912145357771,
-    "draw": 0.3092971311800022,
-    "away": 0.35091165428422066
+    "home": 0.3405386569986649,
+    "draw": 0.3090876345370048,
+    "away": 0.35037370846433036
   },
   "2026-12-12|slask wroclaw|gornik zabrze": {
     "homeTeam": "Slask Wroclaw",
@@ -2164,9 +2200,9 @@
     "awayTeam": "Mantova",
     "league": "Italy - Serie B",
     "kickoff": "2026-12-08T14:00:00.000Z",
-    "home": 0.27889924273836286,
-    "draw": 0.2680531610763154,
-    "away": 0.4530475961853218
+    "home": 0.2787460959426589,
+    "draw": 0.2679658601879705,
+    "away": 0.45328804386937066
   },
   "2026-12-08|siwelele|durban city": {
     "homeTeam": "Siwelele",
@@ -2623,9 +2659,9 @@
     "awayTeam": "East Bengal",
     "league": "AFC - Champions League 2",
     "kickoff": "2026-12-08T16:00:00.000Z",
-    "home": 0.5651674934010023,
-    "draw": 0.21975406247476226,
-    "away": 0.2150784441242354
+    "home": 0.5674815479855235,
+    "draw": 0.21754495267791155,
+    "away": 0.21497349933656504
   },
   "2026-12-11|corum belediyespor|amedspor": {
     "homeTeam": "Corum Belediyespor",
@@ -2825,6 +2861,15 @@
     "draw": 0.2786312490366336,
     "away": 0.2952268406720444
   },
+  "2026-12-09|al-nahda|al faisaly amman": {
+    "homeTeam": "Al-Nahda",
+    "awayTeam": "Al Faisaly Amman",
+    "league": "AFC - Champions League 2",
+    "kickoff": "2026-12-09T16:00:00.000Z",
+    "home": 0.41202974609400145,
+    "draw": 0.3025201790258283,
+    "away": 0.2854500748801703
+  },
   "2026-12-08|worksop town|darlington": {
     "homeTeam": "Worksop Town",
     "awayTeam": "Darlington",
@@ -2842,6 +2887,15 @@
     "home": 0.26686272152227564,
     "draw": 0.22826412339685925,
     "away": 0.5048731550808649
+  },
+  "2026-12-08|sc villa|nec": {
+    "homeTeam": "SC Villa",
+    "awayTeam": "NEC",
+    "league": "Uganda - Premier League",
+    "kickoff": "2026-12-08T13:00:00.000Z",
+    "home": 0.35764334353103716,
+    "draw": 0.3427415375505774,
+    "away": 0.2996151189183855
   },
   "2026-12-12|skalica|komarno": {
     "homeTeam": "Skalica",
@@ -2888,6 +2942,15 @@
     "draw": 0.2513703877799533,
     "away": 0.335740379526166
   },
+  "2026-12-13|vancouver whitecaps|st louis city sc": {
+    "homeTeam": "Vancouver Whitecaps",
+    "awayTeam": "St Louis City SC",
+    "league": "USA - Major League Soccer",
+    "kickoff": "2026-12-13T02:00:00.000Z",
+    "home": 0.6060257091466671,
+    "draw": 0.21260816519788503,
+    "away": 0.18136612565544774
+  },
   "2026-12-12|st. gallen|fc vaduz": {
     "homeTeam": "St. Gallen",
     "awayTeam": "FC Vaduz",
@@ -2924,15 +2987,6 @@
     "draw": 0.24525377035344248,
     "away": 0.2694337195432185
   },
-  "2026-12-12|saarbrucken|wurzburger kickers": {
-    "homeTeam": "Saarbrucken",
-    "awayTeam": "Wurzburger Kickers",
-    "league": "Germany - 3. Liga",
-    "kickoff": "2026-12-12T13:00:00.000Z",
-    "home": 0.5506954280341606,
-    "draw": 0.2300267425853819,
-    "away": 0.21927782938045753
-  },
   "2026-12-12|trencin|zemplin michalovce": {
     "homeTeam": "Trencin",
     "awayTeam": "Zemplin Michalovce",
@@ -2941,6 +2995,15 @@
     "home": 0.4327965797562765,
     "draw": 0.26957044110533784,
     "away": 0.29763297913838566
+  },
+  "2026-12-12|saarbrucken|wurzburger kickers": {
+    "homeTeam": "Saarbrucken",
+    "awayTeam": "Wurzburger Kickers",
+    "league": "Germany - 3. Liga",
+    "kickoff": "2026-12-12T13:00:00.000Z",
+    "home": 0.5506954280341606,
+    "draw": 0.2300267425853819,
+    "away": 0.21927782938045753
   },
   "2026-12-12|ayr united|livingston": {
     "homeTeam": "Ayr United",
@@ -3086,6 +3149,15 @@
     "draw": 0.29004840278806465,
     "away": 0.3727575176455987
   },
+  "2026-12-09|al-rayyan|al-taawoun": {
+    "homeTeam": "Al-Rayyan",
+    "awayTeam": "Al-Taawoun",
+    "league": "AFC - Champions League 2",
+    "kickoff": "2026-12-09T16:00:00.000Z",
+    "home": 0.5309296997467744,
+    "draw": 0.24599059447726998,
+    "away": 0.22307970577595565
+  },
   "2026-12-10|persijap jepara|persita tangerang": {
     "homeTeam": "Persijap Jepara",
     "awayTeam": "Persita Tangerang",
@@ -3122,15 +3194,6 @@
     "draw": 0.2700448955821493,
     "away": 0.24959763194799173
   },
-  "2026-12-08|chesham united|weston super mare": {
-    "homeTeam": "Chesham United",
-    "awayTeam": "Weston Super Mare",
-    "league": "England - National League South",
-    "kickoff": "2026-12-08T19:45:00.000Z",
-    "home": 0.33581760955005785,
-    "draw": 0.26521958936055706,
-    "away": 0.39896280108938503
-  },
   "2026-12-09|yeovil town|wealdstone": {
     "homeTeam": "Yeovil Town",
     "awayTeam": "Wealdstone",
@@ -3139,6 +3202,15 @@
     "home": 0.5536779065225882,
     "draw": 0.21177798029770434,
     "away": 0.23454411317970753
+  },
+  "2026-12-08|chesham united|weston super mare": {
+    "homeTeam": "Chesham United",
+    "awayTeam": "Weston Super Mare",
+    "league": "England - National League South",
+    "kickoff": "2026-12-08T19:45:00.000Z",
+    "home": 0.33581760955005785,
+    "draw": 0.26521958936055706,
+    "away": 0.39896280108938503
   },
   "2026-12-12|leganes|ad ceuta": {
     "homeTeam": "Leganes",
@@ -3194,6 +3266,15 @@
     "draw": 0.20772078537692343,
     "away": 0.13165401890086698
   },
+  "2026-12-08|nejmeh|shabab al sahel": {
+    "homeTeam": "Nejmeh",
+    "awayTeam": "Shabab Al Sahel",
+    "league": "Lebanon - Premier League",
+    "kickoff": "2026-12-08T17:00:00.000Z",
+    "home": 0.6839483278003136,
+    "draw": 0.20028558157224863,
+    "away": 0.11576609062743783
+  },
   "2026-12-09|derby county|bristol city": {
     "homeTeam": "Derby County",
     "awayTeam": "Bristol City",
@@ -3202,6 +3283,15 @@
     "home": 0.3729138951510758,
     "draw": 0.2824436602327675,
     "away": 0.34464244461615673
+  },
+  "2026-12-08|al ansar|al ahed": {
+    "homeTeam": "Al Ansar",
+    "awayTeam": "Al Ahed",
+    "league": "Lebanon - Premier League",
+    "kickoff": "2026-12-08T12:45:00.000Z",
+    "home": 0.5470485824872273,
+    "draw": 0.2505807965695662,
+    "away": 0.20237062094320665
   },
   "2026-12-09|persebaya surabaya|dewa united": {
     "homeTeam": "Persebaya Surabaya",
@@ -3289,9 +3379,9 @@
     "awayTeam": "Barcelona",
     "league": "Spain - La Liga",
     "kickoff": "2026-12-12T17:30:00.000Z",
-    "home": 0.07414129372729907,
-    "draw": 0.09708623039492086,
-    "away": 0.8287724758777801
+    "home": 0.06814870477759778,
+    "draw": 0.09256702070655452,
+    "away": 0.8392842745158478
   },
   "2026-12-12|iraklis 1908 fc|aris thessaloniki": {
     "homeTeam": "Iraklis 1908 FC",
@@ -3325,9 +3415,9 @@
     "awayTeam": "Clermont",
     "league": "France - Ligue 2",
     "kickoff": "2026-12-11T19:00:00.000Z",
-    "home": 0.6184236022271644,
-    "draw": 0.22581571977572107,
-    "away": 0.15576067799711452
+    "home": 0.6391895642520122,
+    "draw": 0.21741141641224906,
+    "away": 0.14339901933573873
   },
   "2026-12-12|ruch chorzow|nieciecza": {
     "homeTeam": "Ruch Chorzow",
@@ -3406,9 +3496,9 @@
     "awayTeam": "River Plate",
     "league": "Argentina - Liga Pro",
     "kickoff": "2026-12-12T22:00:00.000Z",
-    "home": 0.2193747441992255,
-    "draw": 0.30585901835468937,
-    "away": 0.4747662374460851
+    "home": 0.2166318534198758,
+    "draw": 0.3114967826952463,
+    "away": 0.471871363884878
   },
   "2026-12-10|levski sofia|lillestrom": {
     "homeTeam": "Levski Sofia",
@@ -3463,6 +3553,15 @@
     "home": 0.12473810111613076,
     "draw": 0.18427778646150283,
     "away": 0.6909841124223666
+  },
+  "2026-12-08|cadiz ii|san roque": {
+    "homeTeam": "Cadiz II",
+    "awayTeam": "San Roque",
+    "league": "Spain - Tercera Division",
+    "kickoff": "2026-12-08T11:00:00.000Z",
+    "home": 0.28188109197733446,
+    "draw": 0.28537187949408166,
+    "away": 0.4327470285285839
   },
   "2026-12-09|arezzo|cesena": {
     "homeTeam": "Arezzo",
@@ -3703,9 +3802,9 @@
     "awayTeam": "Padova",
     "league": "Italy - Serie B",
     "kickoff": "2026-12-08T11:30:00.000Z",
-    "home": 0.6562051700115382,
-    "draw": 0.2113207681800916,
-    "away": 0.13247406180837018
+    "home": 0.6459185116632337,
+    "draw": 0.21652021325122825,
+    "away": 0.13756127508553817
   },
   "2026-12-12|fulham|brentford": {
     "homeTeam": "Fulham",
@@ -3721,9 +3820,9 @@
     "awayTeam": "Paris Saint-Germain (Bookings)",
     "league": "UEFA - Champions League Bookings",
     "kickoff": "2026-12-08T20:00:00.000Z",
-    "home": 0.46630808898087706,
-    "draw": 0.24377569999000293,
-    "away": 0.2899162110291202
+    "home": 0.4632787191417897,
+    "draw": 0.24729745062798347,
+    "away": 0.2894238302302267
   },
   "2026-12-08|atletico malagueno|torre del mar": {
     "homeTeam": "Atletico Malagueno",
@@ -3793,9 +3892,9 @@
     "awayTeam": "Lille",
     "league": "UEFA - Champions League",
     "kickoff": "2026-12-09T20:00:00.000Z",
-    "home": 0.5299532699666096,
-    "draw": 0.2304598045309341,
-    "away": 0.23958692550245625
+    "home": 0.5284096420982798,
+    "draw": 0.2312054917693349,
+    "away": 0.2403848661323854
   },
   "2026-12-08|south shields|scarborough athletic": {
     "homeTeam": "South Shields",
@@ -3838,9 +3937,9 @@
     "awayTeam": "Rasisalai United",
     "league": "Thailand - League Cup",
     "kickoff": "2026-12-08T10:00:00.000Z",
-    "home": 0.502472888969554,
-    "draw": 0.23072734697581562,
-    "away": 0.26679976405463046
+    "home": 0.49877928699318125,
+    "draw": 0.23986496085803505,
+    "away": 0.2613557521487838
   },
   "2026-12-10|orleans|caen": {
     "homeTeam": "Orleans",
@@ -3859,6 +3958,15 @@
     "home": 0.34566940247120564,
     "draw": 0.28662649211121705,
     "away": 0.3677041054175773
+  },
+  "2026-12-09|al-khaldiya|kuwait sc": {
+    "homeTeam": "Al-Khaldiya",
+    "awayTeam": "Kuwait SC",
+    "league": "AFC - Champions League 2",
+    "kickoff": "2026-12-09T16:00:00.000Z",
+    "home": 0.37377528947703276,
+    "draw": 0.27039063494083215,
+    "away": 0.3558340755821352
   },
   "2026-12-12|inter kashi|northeast united": {
     "homeTeam": "Inter Kashi",
@@ -4045,18 +4153,18 @@
     "awayTeam": "Modena",
     "league": "Italy - Serie B",
     "kickoff": "2026-12-08T18:30:00.000Z",
-    "home": 0.3029022854970217,
-    "draw": 0.29280554264712094,
-    "away": 0.4042921718558574
+    "home": 0.2906765002185938,
+    "draw": 0.2915546769564143,
+    "away": 0.41776882282499195
   },
   "2026-12-11|nantes|annecy": {
     "homeTeam": "Nantes",
     "awayTeam": "Annecy",
     "league": "France - Ligue 2",
     "kickoff": "2026-12-11T19:00:00.000Z",
-    "home": 0.617201654078364,
-    "draw": 0.22524185580261294,
-    "away": 0.15755649011902303
+    "home": 0.5998232916990551,
+    "draw": 0.2315071866203813,
+    "away": 0.16866952168056354
   },
   "2026-12-08|portimonense|ud leiria": {
     "homeTeam": "Portimonense",
@@ -4081,9 +4189,9 @@
     "awayTeam": "Envigado",
     "league": "Colombia - Primera B",
     "kickoff": "2026-12-08T22:45:00.000Z",
-    "home": 0.4755765769536646,
-    "draw": 0.31095391570047304,
-    "away": 0.21346950734586248
+    "home": 0.5079225131564662,
+    "draw": 0.2948732348468205,
+    "away": 0.1972042519967133
   },
   "2026-12-11|heracles almelo|volendam": {
     "homeTeam": "Heracles Almelo",
@@ -4126,9 +4234,9 @@
     "awayTeam": "Real Betis III",
     "league": "Spain - Tercera Division",
     "kickoff": "2026-12-08T11:00:00.000Z",
-    "home": 0.29267339762702804,
-    "draw": 0.2785260430589542,
-    "away": 0.42880055931401784
+    "home": 0.29461123721885557,
+    "draw": 0.2704202851891548,
+    "away": 0.43496847759198953
   },
   "2026-12-09|psv|atletico madrid": {
     "homeTeam": "PSV",
