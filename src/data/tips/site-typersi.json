@@ -145,8 +145,21 @@
   {
     "source": "site:typersi",
     "tipster": "Typersi Elec",
-    "homeTeam": "Al Ittihad Alexandria Club",
-    "awayTeam": "Al Sharqiya Enppi",
+    "homeTeam": "Black Man Warrior",
+    "awayTeam": "Freeport",
+    "league": "Soccer",
+    "kickoff": "2026-12-08T00:00:00Z",
+    "dateVerified": false,
+    "market": "1X2",
+    "selection": "draw",
+    "odds": 3.25,
+    "sport": "football"
+  },
+  {
+    "source": "site:typersi",
+    "tipster": "Typersi Elec",
+    "homeTeam": "Al Ittihad Al Sakandary",
+    "awayTeam": "ENPPI",
     "league": "Soccer",
     "kickoff": "2026-12-08T18:00:00.000Z",
     "dateVerified": true,
@@ -326,6 +339,32 @@
   },
   {
     "source": "site:typersi",
+    "tipster": "Typersi DODONI",
+    "homeTeam": "Sakhnin",
+    "awayTeam": "Hapoel Tel Aviv",
+    "league": "Various",
+    "kickoff": "2026-12-08T00:00:00Z",
+    "dateVerified": false,
+    "market": "1X2",
+    "selection": "draw",
+    "odds": 3.9,
+    "sport": "football"
+  },
+  {
+    "source": "site:typersi",
+    "tipster": "Typersi DODONI",
+    "homeTeam": "Vora",
+    "awayTeam": "AF Elbasani",
+    "league": "Various",
+    "kickoff": "2026-12-08T00:00:00Z",
+    "dateVerified": false,
+    "market": "1X2",
+    "selection": "draw",
+    "odds": 3.3,
+    "sport": "football"
+  },
+  {
+    "source": "site:typersi",
     "tipster": "Typersi Matteo",
     "homeTeam": "Accrington",
     "awayTeam": "Crewe",
@@ -479,19 +518,6 @@
     "market": "1X2",
     "selection": "away",
     "odds": 2.21,
-    "sport": "football"
-  },
-  {
-    "source": "site:typersi",
-    "tipster": "Typersi ABSOLUT",
-    "homeTeam": "Hannover 96 U19",
-    "awayTeam": "Hertha BSC U19",
-    "league": "Various",
-    "kickoff": "2026-12-13T13:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 2.98,
     "sport": "football"
   }
 ]
