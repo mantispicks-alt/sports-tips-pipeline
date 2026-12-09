@@ -330,8 +330,8 @@
     "homeTeam": "Gornik Zabrze",
     "awayTeam": "Avia Swidnik",
     "league": "Soccer",
-    "kickoff": "2026-12-09T14:00:00.000Z",
-    "dateVerified": true,
+    "kickoff": "2026-12-09T00:00:00Z",
+    "dateVerified": false,
     "market": "1X2",
     "selection": "draw",
     "odds": 7,
@@ -491,6 +491,19 @@
     "market": "1X2",
     "selection": "draw",
     "odds": 3.5,
+    "sport": "football"
+  },
+  {
+    "source": "site:typersi",
+    "tipster": "Typersi DODONI",
+    "homeTeam": "Celta Vigo B",
+    "awayTeam": "Mallorca",
+    "league": "Various",
+    "kickoff": "2026-12-09T00:00:00Z",
+    "dateVerified": false,
+    "market": "1X2",
+    "selection": "draw",
+    "odds": 3.9,
     "sport": "football"
   },
   {
