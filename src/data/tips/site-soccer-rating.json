@@ -28,8 +28,21 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Real Sociedad",
-    "awayTeam": "Torreense",
+    "homeTeam": "FC Porto",
+    "awayTeam": "Estrela Amadora",
+    "league": "PT1",
+    "kickoff": "2026-12-13T20:30:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.21,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Real Sociedad San Sebastian",
+    "awayTeam": "SCU Torreense",
     "league": "ELCUP",
     "kickoff": "2026-12-10T20:00:00.000Z",
     "dateVerified": true,
@@ -114,19 +127,6 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.78,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Freiburg",
-    "awayTeam": "Panathinaikos",
-    "league": "ECLCU",
-    "kickoff": "2026-12-10T17:45:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.8,
     "sport": "football"
   }
 ]
