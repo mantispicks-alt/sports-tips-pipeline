@@ -2,13 +2,14 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
-    "homeTeam": "AZ Alkmaar",
-    "awayTeam": "Sturm Graz",
+    "homeTeam": "Hapoel Beer Sheva",
+    "awayTeam": "Juventus",
     "league": "Europa league League Stage",
     "kickoff": "2026-12-10T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
-    "odds": null
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 2.5
   },
   {
     "source": "web:confirmbets",
@@ -17,8 +18,20 @@
     "awayTeam": "Sunderland",
     "league": "Europa league League Stage",
     "kickoff": "2026-12-10T00:00:00Z",
-    "market": "DC",
-    "selection": "1x",
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 2.5
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "AZ Alkmaar",
+    "awayTeam": "Sturm Graz",
+    "league": "Europa league League Stage",
+    "kickoff": "2026-12-10T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
     "odds": null
   },
   {
@@ -46,12 +59,70 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
-    "homeTeam": "Jagiellonia Bialystok",
-    "awayTeam": "Crystal Palace",
+    "homeTeam": "Lyon",
+    "awayTeam": "Union St.Gilloise",
+    "league": "Europa league League Stage",
+    "kickoff": "2026-12-10T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 1.5
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Lech Poznan",
+    "awayTeam": "Ferencvaros",
+    "league": "Europa league League Stage",
+    "kickoff": "2026-12-10T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 1.5
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "AC Milan",
+    "awayTeam": "Sunderland",
+    "league": "Europa league League Stage",
+    "kickoff": "2026-12-10T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 1.5
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "AC Milan",
+    "awayTeam": "Sunderland",
     "league": "Europa league League Stage",
     "kickoff": "2026-12-10T00:00:00Z",
     "market": "1X2",
-    "selection": "away",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Benfica",
+    "awayTeam": "OFI Crete",
+    "league": "Europa league League Stage",
+    "kickoff": "2026-12-10T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Bayer Leverkusen",
+    "awayTeam": "Besiktas",
+    "league": "Europa league League Stage",
+    "kickoff": "2026-12-10T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
     "odds": null
   }
 ]
