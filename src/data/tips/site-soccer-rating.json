@@ -28,27 +28,14 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Real Sociedad San Sebastian",
-    "awayTeam": "SCU Torreense",
+    "homeTeam": "Real Sociedad",
+    "awayTeam": "Torreense",
     "league": "ELCUP",
     "kickoff": "2026-12-10T20:00:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
     "odds": 1.24,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Hapoel Beer Sheva",
-    "awayTeam": "Juventus",
-    "league": "ELCUP",
-    "kickoff": "2026-12-10T17:45:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 1.32,
     "sport": "football"
   },
   {
@@ -61,6 +48,19 @@
     "dateVerified": false,
     "market": "1X2",
     "selection": "home",
+    "odds": 1.32,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Hapoel Beer Sheva",
+    "awayTeam": "Juventus",
+    "league": "ELCUP",
+    "kickoff": "2026-12-10T17:45:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
     "odds": 1.32,
     "sport": "football"
   },
