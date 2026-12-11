@@ -28,8 +28,8 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Porto",
-    "awayTeam": "Estrela da Amadora",
+    "homeTeam": "FC Porto",
+    "awayTeam": "Estrela Amadora",
     "league": "PT1",
     "kickoff": "2026-12-13T20:30:00.000Z",
     "dateVerified": true,
@@ -80,20 +80,7 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "MC El Bayadh",
-    "awayTeam": "RC Arbaa",
-    "league": "DZ2",
-    "kickoff": "2026-12-11T14:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.9,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Hajduk Split",
+    "homeTeam": "HNK Hajduk Split",
     "awayTeam": "HNK Rijeka",
     "league": "HR1",
     "kickoff": "2026-12-13T14:00:00.000Z",
@@ -114,6 +101,19 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.95,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "CA River Plate (ARG)",
+    "awayTeam": "CA Rosario Central",
+    "league": "AR1",
+    "kickoff": "2026-12-12T22:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 2.05,
     "sport": "football"
   },
   {
