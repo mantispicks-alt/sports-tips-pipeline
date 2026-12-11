@@ -28,8 +28,8 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "FC Porto",
-    "awayTeam": "Estrela Amadora",
+    "homeTeam": "Porto",
+    "awayTeam": "Estrela da Amadora",
     "league": "PT1",
     "kickoff": "2026-12-13T20:30:00.000Z",
     "dateVerified": true,
@@ -67,6 +67,32 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
+    "homeTeam": "MC El Bayadh",
+    "awayTeam": "RC Arbaa",
+    "league": "DZ2",
+    "kickoff": "2026-12-11T14:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.9,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Hajduk Split",
+    "awayTeam": "HNK Rijeka",
+    "league": "HR1",
+    "kickoff": "2026-12-13T14:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.95,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
     "homeTeam": "Melbourne Victory",
     "awayTeam": "Newcastle Jets",
     "league": "AU1",
@@ -74,19 +100,6 @@
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
-    "odds": 1.95,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "HNK Hajduk Split",
-    "awayTeam": "HNK Rijeka",
-    "league": "HR1",
-    "kickoff": "2026-12-13T14:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
     "odds": 1.95,
     "sport": "football"
   },
@@ -106,27 +119,14 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Boluspor",
-    "awayTeam": "Istanbulspor",
-    "league": "TU2",
-    "kickoff": "2026-12-13T10:30:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 2.25,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Levante UD",
-    "awayTeam": "Deportivo Alaves",
-    "league": "ES1",
-    "kickoff": "2026-12-12T13:00:00.000Z",
+    "homeTeam": "RB Leipzig",
+    "awayTeam": "Borussia Dortmund",
+    "league": "DE1",
+    "kickoff": "2026-12-19T17:30:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
-    "odds": 2.6,
+    "odds": 2.2,
     "sport": "football"
   }
 ]
