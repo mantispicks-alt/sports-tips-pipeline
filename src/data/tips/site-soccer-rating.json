@@ -2,6 +2,32 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
+    "homeTeam": "Melbourne Victory",
+    "awayTeam": "Newcastle Jets",
+    "league": "AU1",
+    "kickoff": "2026-12-12T08:40:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.95,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "CSC 1599 Selimbar",
+    "awayTeam": "ACS FC Bacau",
+    "league": "RO2",
+    "kickoff": "2026-12-12T09:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 4.2,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
     "homeTeam": "Real Madrid",
     "awayTeam": "CA Osasuna",
     "league": "ES1",
@@ -54,10 +80,10 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Sevilla FC",
-    "awayTeam": "Racing Santander",
+    "homeTeam": "Betis",
+    "awayTeam": "Santander",
     "league": "ES1",
-    "kickoff": "2026-12-19T13:00:00.000Z",
+    "kickoff": "2026-12-12T20:00:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
@@ -80,26 +106,13 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "HNK Hajduk Split",
+    "homeTeam": "Hajduk Split",
     "awayTeam": "HNK Rijeka",
     "league": "HR1",
     "kickoff": "2026-12-13T14:00:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "away",
-    "odds": 1.95,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Melbourne Victory",
-    "awayTeam": "Newcastle Jets",
-    "league": "AU1",
-    "kickoff": "2026-12-12T08:40:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
     "odds": 1.95,
     "sport": "football"
   },
@@ -127,6 +140,19 @@
     "market": "1X2",
     "selection": "away",
     "odds": 2.05,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Van Spor FK",
+    "awayTeam": "Esenler Erokspor",
+    "league": "TU2",
+    "kickoff": "2026-12-14T17:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 2.1,
     "sport": "football"
   }
 ]
