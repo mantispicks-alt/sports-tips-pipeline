@@ -2,53 +2,14 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Cardiff City",
-    "awayTeam": "Southampton FC",
-    "league": "UK2",
-    "kickoff": "2026-12-12T15:00:00.000Z",
-    "dateVerified": true,
+    "homeTeam": "Estoril Praia",
+    "awayTeam": "Santa Clara",
+    "league": "PT1",
+    "kickoff": "2026-12-12T00:00:00Z",
+    "dateVerified": false,
     "market": "1X2",
     "selection": "home",
-    "odds": 2.8,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Paderborn",
-    "awayTeam": "Elversberg",
-    "league": "DE1",
-    "kickoff": "2026-12-12T14:30:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 2.95,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Montrose FC",
-    "awayTeam": "Airdrieonians FC",
-    "league": "SC3",
-    "kickoff": "2026-12-12T15:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 3.1,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "FC Koln",
-    "awayTeam": "RB Leipzig",
-    "league": "DE1",
-    "kickoff": "2026-12-12T14:30:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 3.5,
+    "odds": 2.6,
     "sport": "football"
   },
   {
@@ -62,19 +23,6 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.13,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Eyupspor",
-    "awayTeam": "Galatasaray",
-    "league": "TU1",
-    "kickoff": "2026-12-12T16:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 1.16,
     "sport": "football"
   },
   {
@@ -106,10 +54,10 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Sevilla FC",
-    "awayTeam": "Racing Santander",
+    "homeTeam": "Betis",
+    "awayTeam": "Santander",
     "league": "ES1",
-    "kickoff": "2026-12-19T13:00:00.000Z",
+    "kickoff": "2026-12-12T20:00:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
@@ -132,7 +80,7 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "HNK Hajduk Split",
+    "homeTeam": "Hajduk Split",
     "awayTeam": "HNK Rijeka",
     "league": "HR1",
     "kickoff": "2026-12-13T14:00:00.000Z",
@@ -179,6 +127,19 @@
     "market": "1X2",
     "selection": "away",
     "odds": 2.1,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "FC Lugano",
+    "awayTeam": "St. Truidense VV",
+    "league": "ECLCU",
+    "kickoff": "2026-12-17T20:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 2.2,
     "sport": "football"
   }
 ]
