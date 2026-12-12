@@ -2,19 +2,6 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Steaua Bukarest",
-    "awayTeam": "Sepsi OSK Sfantu Gheorghe",
-    "league": "RO1",
-    "kickoff": "2026-12-12T00:00:00Z",
-    "dateVerified": false,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.32,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
     "homeTeam": "Real Madrid",
     "awayTeam": "CA Osasuna",
     "league": "ES1",
@@ -41,19 +28,6 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Sevilla FC",
-    "awayTeam": "Racing Santander",
-    "league": "ES1",
-    "kickoff": "2026-12-19T13:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.39,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
     "homeTeam": "Juventus",
     "awayTeam": "Monza",
     "league": "IT1",
@@ -67,7 +41,7 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "HNK Hajduk Split",
+    "homeTeam": "Hajduk Split",
     "awayTeam": "HNK Rijeka",
     "league": "HR1",
     "kickoff": "2026-12-13T14:00:00.000Z",
@@ -140,6 +114,19 @@
     "market": "1X2",
     "selection": "home",
     "odds": 2.2,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Boluspor",
+    "awayTeam": "Istanbulspor",
+    "league": "TU2",
+    "kickoff": "2026-12-13T10:30:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 2.25,
     "sport": "football"
   }
 ]

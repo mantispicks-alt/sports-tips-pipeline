@@ -2,13 +2,49 @@
   {
     "source": "tg:betminesfootballpredictions",
     "tipster": "TG:betminesfootballpredictions",
-    "homeTeam": "Como",
-    "awayTeam": "Bologna",
+    "homeTeam": "Lecce",
+    "awayTeam": "Sassuolo",
     "league": "Serie A",
-    "kickoff": "2026-12-12T19:45:00.000Z",
-    "dateVerified": true,
+    "kickoff": "2026-12-12T18:00:00Z",
+    "dateVerified": false,
+    "market": "DC",
+    "selection": "x2",
+    "odds": null
+  },
+  {
+    "source": "tg:betminesfootballpredictions",
+    "tipster": "TG:betminesfootballpredictions",
+    "homeTeam": "Betis",
+    "awayTeam": "Como",
+    "league": "Friendly",
+    "kickoff": "2026-12-12T18:00:00Z",
+    "dateVerified": false,
     "market": "BTTS",
     "selection": "yes",
+    "odds": null
+  },
+  {
+    "source": "tg:betminesfootballpredictions",
+    "tipster": "TG:betminesfootballpredictions",
+    "homeTeam": "Arsenal",
+    "awayTeam": "Real Madrid",
+    "league": "Champions League",
+    "kickoff": "2026-12-12T18:00:00Z",
+    "dateVerified": false,
+    "market": "DC",
+    "selection": "1x",
+    "odds": null
+  },
+  {
+    "source": "tg:betminesfootballpredictions",
+    "tipster": "TG:betminesfootballpredictions",
+    "homeTeam": "Dortmund",
+    "awayTeam": "Inter",
+    "league": "Champions League",
+    "kickoff": "2026-12-12T18:00:00Z",
+    "dateVerified": false,
+    "market": "1X2",
+    "selection": "away",
     "odds": null
   },
   {
@@ -67,6 +103,18 @@
     "league": "Champions League",
     "kickoff": "2026-12-12T18:00:00Z",
     "dateVerified": false,
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "tg:betminesfootballpredictions",
+    "tipster": "TG:betminesfootballpredictions",
+    "homeTeam": "Manchester United",
+    "awayTeam": "Leipzig",
+    "league": "Champions League",
+    "kickoff": "2026-12-12T18:00:00Z",
+    "dateVerified": false,
     "market": "BTTS",
     "selection": "yes",
     "odds": null
@@ -91,8 +139,8 @@
     "league": "Serie A",
     "kickoff": "2026-12-12T18:00:00Z",
     "dateVerified": false,
-    "market": "BTTS",
-    "selection": "no",
+    "market": "DC",
+    "selection": "x",
     "odds": null
   },
   {
@@ -103,8 +151,8 @@
     "league": "Serie A",
     "kickoff": "2026-12-19T10:00:00.000Z",
     "dateVerified": true,
-    "market": "BTTS",
-    "selection": "yes",
+    "market": "DC",
+    "selection": "x",
     "odds": null
   },
   {
@@ -271,32 +319,9 @@
     "league": "Serie A",
     "kickoff": "2026-12-12T18:00:00Z",
     "dateVerified": false,
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": null
-  },
-  {
-    "source": "tg:betminesfootballpredictions",
-    "tipster": "TG:betminesfootballpredictions",
-    "homeTeam": "SS Lazio",
-    "awayTeam": "Atalanta BC",
-    "league": "Serie A",
-    "kickoff": "2026-12-19T10:00:00.000Z",
-    "dateVerified": true,
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": null
-  },
-  {
-    "source": "tg:betminesfootballpredictions",
-    "tipster": "TG:betminesfootballpredictions",
-    "homeTeam": "Inter",
-    "awayTeam": "None",
-    "league": "Serie A",
-    "kickoff": "2026-12-12T18:00:00Z",
-    "dateVerified": false,
-    "market": "1X2",
-    "selection": "home",
-    "odds": null
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 2.5
   }
 ]
