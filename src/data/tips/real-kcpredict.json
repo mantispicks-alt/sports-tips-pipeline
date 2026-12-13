@@ -18,9 +18,10 @@
     "awayTeam": "NEC Nijmegen",
     "league": "Netherlands Eredivisie",
     "kickoff": "2026-12-13T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.32
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.32,
+    "line": 1.5
   },
   {
     "source": "web:kcpredict",
@@ -101,5 +102,17 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.15
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "FC Porto",
+    "awayTeam": "Estrela",
+    "league": "Portugal Primeira Liga",
+    "kickoff": "2026-12-13T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.27,
+    "line": 0.5
   }
 ]
