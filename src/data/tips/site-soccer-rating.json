@@ -2,19 +2,6 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Real Madrid",
-    "awayTeam": "CA Osasuna",
-    "league": "ES1",
-    "kickoff": "2026-12-13T20:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.13,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
     "homeTeam": "Porto",
     "awayTeam": "Estrela",
     "league": "PT1",
@@ -67,7 +54,7 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Van Spor FK",
+    "homeTeam": "Vanspor",
     "awayTeam": "Esenler Erokspor",
     "league": "TU2",
     "kickoff": "2026-12-14T17:00:00.000Z",
@@ -127,6 +114,32 @@
     "market": "1X2",
     "selection": "away",
     "odds": 3.1,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Adelaide United",
+    "awayTeam": "Brisbane Roar",
+    "league": "AU1",
+    "kickoff": "2026-12-15T08:30:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 3.1,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Crystal Palace",
+    "awayTeam": "Sunderland",
+    "league": "UKLCU",
+    "kickoff": "2026-12-16T19:30:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 3.3,
     "sport": "football"
   }
 ]
