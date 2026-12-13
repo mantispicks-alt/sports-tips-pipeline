@@ -2,6 +2,19 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
+    "homeTeam": "Lazio Roma U20",
+    "awayTeam": "AC Fiorentina U20",
+    "league": "IV1",
+    "kickoff": "2026-12-13T00:00:00Z",
+    "dateVerified": false,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 2.8,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
     "homeTeam": "Real Madrid",
     "awayTeam": "CA Osasuna",
     "league": "ES1",
@@ -67,33 +80,7 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Hajduk Split",
-    "awayTeam": "HNK Rijeka",
-    "league": "HR1",
-    "kickoff": "2026-12-13T14:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 1.95,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "AVS Futebol SAD",
-    "awayTeam": "Portimonense SAD",
-    "league": "PT2",
-    "kickoff": "2026-12-13T14:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 2.05,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Vanspor",
+    "homeTeam": "Van Spor FK",
     "awayTeam": "Esenler Erokspor",
     "league": "TU2",
     "kickoff": "2026-12-14T17:00:00.000Z",
@@ -127,6 +114,32 @@
     "market": "1X2",
     "selection": "home",
     "odds": 2.2,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Birmingham City",
+    "awayTeam": "West Ham United",
+    "league": "UK2",
+    "kickoff": "2026-12-19T12:30:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 2.7,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Ajel de Rufisque",
+    "awayTeam": "Teungueth FC",
+    "league": "SN1",
+    "kickoff": "2026-12-13T16:30:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 3,
     "sport": "football"
   }
 ]
