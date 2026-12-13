@@ -2,14 +2,40 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Lazio Roma U20",
-    "awayTeam": "AC Fiorentina U20",
-    "league": "IV1",
-    "kickoff": "2026-12-13T00:00:00Z",
-    "dateVerified": false,
+    "homeTeam": "AJEL de Rufisque",
+    "awayTeam": "Teungueth",
+    "league": "SN1",
+    "kickoff": "2026-12-13T16:30:00.000Z",
+    "dateVerified": true,
     "market": "1X2",
     "selection": "away",
-    "odds": 2.8,
+    "odds": 3,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "SK Slovan Bratislava",
+    "awayTeam": "DAC 1904 Dunajska Streda",
+    "league": "SK1",
+    "kickoff": "2026-12-13T17:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 3.1,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Hoffenheim",
+    "awayTeam": "Bayern Munich",
+    "league": "DE1",
+    "kickoff": "2026-12-13T16:30:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 4.33,
     "sport": "football"
   },
   {
@@ -80,7 +106,7 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Van Spor FK",
+    "homeTeam": "Vanspor",
     "awayTeam": "Esenler Erokspor",
     "league": "TU2",
     "kickoff": "2026-12-14T17:00:00.000Z",
@@ -132,14 +158,14 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Ajel de Rufisque",
-    "awayTeam": "Teungueth FC",
-    "league": "SN1",
-    "kickoff": "2026-12-13T16:30:00.000Z",
+    "homeTeam": "CS Universitatea Craiova",
+    "awayTeam": "FC Copenhagen",
+    "league": "ECLCU",
+    "kickoff": "2026-12-17T20:00:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "away",
-    "odds": 3,
+    "odds": 3.1,
     "sport": "football"
   }
 ]

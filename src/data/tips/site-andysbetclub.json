@@ -2,15 +2,43 @@
   {
     "source": "site:andysbetclub",
     "tipster": "Andy's Bet Club",
-    "homeTeam": "FC Porto",
-    "awayTeam": "Estrela Amadora",
-    "league": "Portuguese League",
+    "homeTeam": "Coventry",
+    "awayTeam": "Aston Villa",
+    "league": "Premier League",
+    "kickoff": "2026-12-13T16:30:00.000Z",
+    "dateVerified": true,
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "sport": "football",
+    "line": 2.5
+  },
+  {
+    "source": "site:andysbetclub",
+    "tipster": "Andy's Bet Club",
+    "homeTeam": "Porto",
+    "awayTeam": "Estrela da Amadora",
+    "league": "Various",
     "kickoff": "2026-12-13T20:30:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
-    "odds": 2.11,
+    "odds": null,
     "sport": "football"
+  },
+  {
+    "source": "site:andysbetclub",
+    "tipster": "Andy's Bet Club",
+    "homeTeam": "Porto",
+    "awayTeam": "Estrela da Amadora",
+    "league": "Various",
+    "kickoff": "2026-12-13T20:30:00.000Z",
+    "dateVerified": true,
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "sport": "football",
+    "line": 2.5
   },
   {
     "source": "site:andysbetclub",
@@ -25,44 +53,5 @@
     "odds": null,
     "sport": "football",
     "line": 2.5
-  },
-  {
-    "source": "site:andysbetclub",
-    "tipster": "Andy's Bet Club",
-    "homeTeam": "AZ Alkmaar",
-    "awayTeam": "Nijmegen",
-    "league": "Eredivisie",
-    "kickoff": "2026-12-13T15:45:00.000Z",
-    "dateVerified": true,
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": null,
-    "sport": "football"
-  },
-  {
-    "source": "site:andysbetclub",
-    "tipster": "Andy's Bet Club",
-    "homeTeam": "Ajax",
-    "awayTeam": "Cambuur",
-    "league": "Eredivisie",
-    "kickoff": "2026-12-13T19:00:00.000Z",
-    "dateVerified": true,
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": null,
-    "sport": "football"
-  },
-  {
-    "source": "site:andysbetclub",
-    "tipster": "Andy's Bet Club",
-    "homeTeam": "Real Madrid",
-    "awayTeam": "Osasuna",
-    "league": "LaLiga",
-    "kickoff": "2026-12-13T20:00:00.000Z",
-    "dateVerified": true,
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": null,
-    "sport": "football"
   }
 ]
