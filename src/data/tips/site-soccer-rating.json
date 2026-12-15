@@ -2,7 +2,7 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Arosa",
+    "homeTeam": "Arosa SC",
     "awayTeam": "Atletico Madrid",
     "league": "ESCUP",
     "kickoff": "2026-12-16T20:00:00.000Z",
@@ -41,7 +41,7 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "RC Deportivo de A Coruna",
+    "homeTeam": "Deportivo La Coruna",
     "awayTeam": "Real Madrid",
     "league": "ES1",
     "kickoff": "2026-12-20T20:00:00.000Z",
@@ -67,27 +67,14 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Telstar",
-    "awayTeam": "Willem II",
+    "homeTeam": "SC Telstar",
+    "awayTeam": "Willem II Tilburg",
     "league": "NL1",
     "kickoff": "2026-12-18T19:00:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
     "odds": 1.72,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "FC Lugano",
-    "awayTeam": "St. Truidense VV",
-    "league": "ECLCU",
-    "kickoff": "2026-12-17T20:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 2.2,
     "sport": "football"
   },
   {
@@ -119,7 +106,20 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "St. Pauli",
+    "homeTeam": "FC Lugano",
+    "awayTeam": "St. Truidense VV",
+    "league": "ECLCU",
+    "kickoff": "2026-12-17T20:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 2.2,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "FC St. Pauli",
     "awayTeam": "Hertha BSC",
     "league": "DE2",
     "kickoff": "2026-12-19T12:00:00.000Z",
