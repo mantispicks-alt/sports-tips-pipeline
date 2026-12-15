@@ -2,7 +2,20 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Arosa SC",
+    "homeTeam": "Adelaide United",
+    "awayTeam": "Brisbane Roar",
+    "league": "AU1",
+    "kickoff": "2026-12-15T08:30:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 3.1,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Arosa",
     "awayTeam": "Atletico Madrid",
     "league": "ESCUP",
     "kickoff": "2026-12-16T20:00:00.000Z",
@@ -67,8 +80,8 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "SC Telstar",
-    "awayTeam": "Willem II Tilburg",
+    "homeTeam": "Telstar",
+    "awayTeam": "Willem II",
     "league": "NL1",
     "kickoff": "2026-12-18T19:00:00.000Z",
     "dateVerified": true,
@@ -106,7 +119,7 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "FC St. Pauli",
+    "homeTeam": "St. Pauli",
     "awayTeam": "Hertha BSC",
     "league": "DE2",
     "kickoff": "2026-12-19T12:00:00.000Z",
@@ -119,13 +132,13 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Birmingham City",
-    "awayTeam": "West Ham United",
-    "league": "UK2",
-    "kickoff": "2026-12-19T12:30:00.000Z",
+    "homeTeam": "VfB Stuttgart II",
+    "awayTeam": "1. FC Saarbrucken",
+    "league": "DE3",
+    "kickoff": "2026-12-20T12:30:00.000Z",
     "dateVerified": true,
     "market": "1X2",
-    "selection": "home",
+    "selection": "away",
     "odds": 2.7,
     "sport": "football"
   }

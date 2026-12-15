@@ -72,22 +72,24 @@
     "tipster": "ConfirmBets",
     "homeTeam": "Cartagena",
     "awayTeam": "Sevilla",
-    "league": "Spain Copa del Rey Round of 32",
+    "league": "Spain Copa del Rey: Round of 32",
     "kickoff": "2026-12-15T00:00:00Z",
-    "market": "DC",
-    "selection": "x2",
-    "odds": null
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 2.5
   },
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
     "homeTeam": "Bologna",
     "awayTeam": "Palermo",
-    "league": "Italy Coppa Italia Round of 16",
+    "league": "Italy Coppa Italia: Round of 16",
     "kickoff": "2026-12-15T00:00:00Z",
-    "market": "DC",
-    "selection": "1x",
-    "odds": null
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 2.5
   },
   {
     "source": "web:confirmbets",
@@ -118,7 +120,7 @@
     "tipster": "ConfirmBets",
     "homeTeam": "CE Europa",
     "awayTeam": "Malaga",
-    "league": "Spain Copa del Rey Round of 32",
+    "league": "Spain Copa del Rey: Round of 32",
     "kickoff": "2026-12-15T00:00:00Z",
     "market": "DC",
     "selection": "1x",
@@ -127,12 +129,35 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
-    "homeTeam": "Concordia Chiajna",
-    "awayTeam": "Steaua Bucuresti",
-    "league": "Romania Liga II",
+    "homeTeam": "Antequera CF",
+    "awayTeam": "Villarreal",
+    "league": "Spain Copa del Rey: Round of 32",
     "kickoff": "2026-12-15T00:00:00Z",
-    "market": "DC",
-    "selection": "x2",
+    "market": "1X2",
+    "selection": "away",
     "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Zamora",
+    "awayTeam": "Real Betis",
+    "league": "Spain Copa del Rey: Round of 32",
+    "kickoff": "2026-12-15T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Queen’s University",
+    "awayTeam": "Cliftonville",
+    "league": "Northern ireland League Cup",
+    "kickoff": "2026-12-15T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 2.5
   }
 ]
