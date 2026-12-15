@@ -2,6 +2,44 @@
   {
     "source": "tg:pickzonedaily",
     "tipster": "TG:pickzonedaily",
+    "homeTeam": "Schalke 04",
+    "awayTeam": "Borussia Monchengladbach",
+    "league": "Bundesliga",
+    "kickoff": "2026-12-20T18:30:00.000Z",
+    "dateVerified": true,
+    "market": "DNB",
+    "selection": "home",
+    "odds": 1.6
+  },
+  {
+    "source": "tg:pickzonedaily",
+    "tipster": "TG:pickzonedaily",
+    "homeTeam": "Arsenal FC",
+    "awayTeam": "Manchester United",
+    "league": "Premier League",
+    "kickoff": "2026-12-20T16:30:00.000Z",
+    "dateVerified": true,
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.81,
+    "line": 3
+  },
+  {
+    "source": "tg:pickzonedaily",
+    "tipster": "TG:pickzonedaily",
+    "homeTeam": "RB Leipzig",
+    "awayTeam": "Borussia Dortmund",
+    "league": "Bundesliga",
+    "kickoff": "2026-12-19T17:30:00.000Z",
+    "dateVerified": true,
+    "market": "OU25",
+    "selection": "under",
+    "odds": 1.87,
+    "line": 3.5
+  },
+  {
+    "source": "tg:pickzonedaily",
+    "tipster": "TG:pickzonedaily",
     "homeTeam": "AC Milan",
     "awayTeam": "Como 1907",
     "league": "Serie A",
@@ -11,30 +49,5 @@
     "selection": "over",
     "odds": 1.77,
     "line": 2.5
-  },
-  {
-    "source": "tg:pickzonedaily",
-    "tipster": "TG:pickzonedaily",
-    "homeTeam": "Leeds United",
-    "awayTeam": "Fulham",
-    "league": "Premier League",
-    "kickoff": "2026-12-19T15:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.83
-  },
-  {
-    "source": "tg:pickzonedaily",
-    "tipster": "TG:pickzonedaily",
-    "homeTeam": "Brentford",
-    "awayTeam": "Newcastle United",
-    "league": "Premier League",
-    "kickoff": "2026-12-19T12:30:00.000Z",
-    "dateVerified": true,
-    "market": "OU25",
-    "selection": "under",
-    "odds": 1.61,
-    "line": 3.5
   }
 ]
