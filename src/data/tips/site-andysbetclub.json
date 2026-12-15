@@ -28,8 +28,8 @@
   {
     "source": "site:andysbetclub",
     "tipster": "Andy's Bet Club",
-    "homeTeam": "Bologna FC",
-    "awayTeam": "Palermo FC",
+    "homeTeam": "Bologna",
+    "awayTeam": "Palermo",
     "league": "Various",
     "kickoff": "2026-12-15T20:00:00.000Z",
     "dateVerified": true,
@@ -42,7 +42,7 @@
     "source": "site:andysbetclub",
     "tipster": "Andy's Bet Club",
     "homeTeam": "FC Cartagena",
-    "awayTeam": "Sevilla FC",
+    "awayTeam": "Sevilla",
     "league": "Various",
     "kickoff": "2026-12-15T20:00:00.000Z",
     "dateVerified": true,
@@ -56,7 +56,7 @@
     "source": "site:andysbetclub",
     "tipster": "Andy's Bet Club",
     "homeTeam": "Real Zaragoza",
-    "awayTeam": "FC Barcelona",
+    "awayTeam": "Barcelona",
     "league": "Various",
     "kickoff": "2026-12-15T20:00:00.000Z",
     "dateVerified": true,
@@ -64,5 +64,19 @@
     "selection": "away",
     "odds": null,
     "sport": "football"
+  },
+  {
+    "source": "site:andysbetclub",
+    "tipster": "Andy's Bet Club",
+    "homeTeam": "Real Zaragoza",
+    "awayTeam": "Barcelona",
+    "league": "Various",
+    "kickoff": "2026-12-15T20:00:00.000Z",
+    "dateVerified": true,
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "sport": "football",
+    "line": 2.5
   }
 ]
