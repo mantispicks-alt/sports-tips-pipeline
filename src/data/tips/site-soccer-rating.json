@@ -2,7 +2,7 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Arosa SC",
+    "homeTeam": "Arosa",
     "awayTeam": "Atletico Madrid",
     "league": "ESCUP",
     "kickoff": "2026-12-16T20:00:00.000Z",
@@ -36,6 +36,19 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.23,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Fleetwood Town",
+    "awayTeam": "Everton",
+    "league": "UKLCU",
+    "kickoff": "2026-12-17T20:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.27,
     "sport": "football"
   },
   {
@@ -93,27 +106,14 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "SC Telstar",
-    "awayTeam": "Willem II Tilburg",
+    "homeTeam": "Telstar",
+    "awayTeam": "Willem II",
     "league": "NL1",
     "kickoff": "2026-12-18T19:00:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
     "odds": 1.72,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "FC Lugano",
-    "awayTeam": "St. Truidense VV",
-    "league": "ECLCU",
-    "kickoff": "2026-12-17T20:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 2.2,
     "sport": "football"
   },
   {
