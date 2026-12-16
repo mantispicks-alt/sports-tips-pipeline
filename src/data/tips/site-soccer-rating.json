@@ -2,7 +2,7 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Arosa SC",
+    "homeTeam": "Arosa",
     "awayTeam": "Atletico Madrid",
     "league": "ESCUP",
     "kickoff": "2026-12-16T20:00:00.000Z",
@@ -67,14 +67,27 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "SC Telstar",
-    "awayTeam": "Willem II Tilburg",
+    "homeTeam": "Telstar",
+    "awayTeam": "Willem II",
     "league": "NL1",
     "kickoff": "2026-12-18T19:00:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
     "odds": 1.72,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "RB Leipzig",
+    "awayTeam": "Borussia Dortmund",
+    "league": "DE1",
+    "kickoff": "2026-12-19T17:30:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 2.2,
     "sport": "football"
   },
   {
@@ -106,20 +119,7 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "RB Leipzig",
-    "awayTeam": "Borussia Dortmund",
-    "league": "DE1",
-    "kickoff": "2026-12-19T17:30:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 2.2,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "FC St. Pauli",
+    "homeTeam": "St. Pauli",
     "awayTeam": "Hertha BSC",
     "league": "DE2",
     "kickoff": "2026-12-19T12:00:00.000Z",
