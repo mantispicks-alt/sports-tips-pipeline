@@ -6,10 +6,9 @@
     "awayTeam": "Sevilla",
     "league": "Spain Copa del Rey: Round of 32",
     "kickoff": "2026-12-16T00:00:00Z",
-    "market": "OU25",
-    "selection": "over",
-    "odds": null,
-    "line": 2.5
+    "market": "DC",
+    "selection": "x2",
+    "odds": null
   },
   {
     "source": "web:confirmbets",
@@ -18,10 +17,9 @@
     "awayTeam": "Palermo",
     "league": "Italy Coppa Italia: Round of 16",
     "kickoff": "2026-12-16T00:00:00Z",
-    "market": "OU25",
-    "selection": "over",
-    "odds": null,
-    "line": 2.5
+    "market": "DC",
+    "selection": "1x",
+    "odds": null
   },
   {
     "source": "web:confirmbets",
@@ -46,6 +44,17 @@
     "selection": "under",
     "odds": null,
     "line": 3.5
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Concordia Chiajna",
+    "awayTeam": "Steaua Bucuresti",
+    "league": "Romania Liga II",
+    "kickoff": "2026-12-16T00:00:00Z",
+    "market": "DC",
+    "selection": "x",
+    "odds": null
   },
   {
     "source": "web:confirmbets",
@@ -75,7 +84,7 @@
     "tipster": "ConfirmBets",
     "homeTeam": "Al Feiha",
     "awayTeam": "Al Nassr",
-    "league": "Saudi Professional League",
+    "league": "Saudi arabia Saudi Professional League",
     "kickoff": "2026-12-16T00:00:00Z",
     "market": "1X2",
     "selection": "away",
@@ -86,7 +95,7 @@
     "tipster": "ConfirmBets",
     "homeTeam": "Al Shabab",
     "awayTeam": "NEOM SC",
-    "league": "Saudi Professional League",
+    "league": "Saudi arabia Saudi Professional League",
     "kickoff": "2026-12-16T00:00:00Z",
     "market": "OU25",
     "selection": "over",
@@ -100,10 +109,9 @@
     "awayTeam": "Fiorentina",
     "league": "Italy Coppa Italia: Round of 16",
     "kickoff": "2026-12-16T00:00:00Z",
-    "market": "OU25",
-    "selection": "over",
-    "odds": null,
-    "line": 2.5
+    "market": "DC",
+    "selection": "1x",
+    "odds": null
   },
   {
     "source": "web:confirmbets",
@@ -127,38 +135,5 @@
     "selection": "over",
     "odds": null,
     "line": 2.5
-  },
-  {
-    "source": "web:confirmbets",
-    "tipster": "ConfirmBets",
-    "homeTeam": "Al Feiha",
-    "awayTeam": "Al Nassr",
-    "league": "Saudi Professional League",
-    "kickoff": "2026-12-16T00:00:00Z",
-    "market": "1X2",
-    "selection": "away",
-    "odds": null
-  },
-  {
-    "source": "web:confirmbets",
-    "tipster": "ConfirmBets",
-    "homeTeam": "Napoli",
-    "awayTeam": "Fiorentina",
-    "league": "Italy Coppa Italia: Round of 16",
-    "kickoff": "2026-12-16T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
-    "odds": null
-  },
-  {
-    "source": "web:confirmbets",
-    "tipster": "ConfirmBets",
-    "homeTeam": "Liverpool",
-    "awayTeam": "AFC Bournemouth",
-    "league": "England EFL Cup: Quarter-Finals",
-    "kickoff": "2026-12-16T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
-    "odds": null
   }
 ]
