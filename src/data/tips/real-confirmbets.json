@@ -14,9 +14,20 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
+    "homeTeam": "Al Feiha",
+    "awayTeam": "Al Nassr",
+    "league": "Saudi arabia Saudi Professional League",
+    "kickoff": "2026-12-16T00:00:00Z",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
     "homeTeam": "Al Shabab",
     "awayTeam": "NEOM SC",
-    "league": "Saudi Professional League",
+    "league": "Saudi arabia Saudi Professional League",
     "kickoff": "2026-12-16T00:00:00Z",
     "market": "OU25",
     "selection": "over",
@@ -26,21 +37,20 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
-    "homeTeam": "Al Feiha",
-    "awayTeam": "Al Nassr",
-    "league": "Saudi Professional League",
+    "homeTeam": "Napoli",
+    "awayTeam": "Fiorentina",
+    "league": "Italy Coppa Italia: Round of 16",
     "kickoff": "2026-12-16T00:00:00Z",
-    "market": "OU25",
-    "selection": "over",
-    "odds": null,
-    "line": 2.5
+    "market": "DC",
+    "selection": "1x",
+    "odds": null
   },
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
     "homeTeam": "Loznica",
     "awayTeam": "FK Metalac",
-    "league": "Prva Liga",
+    "league": "Serbia Prva Liga",
     "kickoff": "2026-12-16T00:00:00Z",
     "market": "1X2",
     "selection": "home",
@@ -51,21 +61,10 @@
     "tipster": "ConfirmBets",
     "homeTeam": "Gamba Osaka",
     "awayTeam": "Kashiwa Reysol",
-    "league": "J1 League",
+    "league": "Japan J1 League",
     "kickoff": "2026-12-16T00:00:00Z",
     "market": "1X2",
     "selection": "away",
-    "odds": null
-  },
-  {
-    "source": "web:confirmbets",
-    "tipster": "ConfirmBets",
-    "homeTeam": "Chennaiyin FC",
-    "awayTeam": "Inter Kashi",
-    "league": "Super League",
-    "kickoff": "2026-12-16T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
     "odds": null
   }
 ]
