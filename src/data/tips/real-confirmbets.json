@@ -28,7 +28,7 @@
     "tipster": "ConfirmBets",
     "homeTeam": "Al Shabab",
     "awayTeam": "NEOM SC",
-    "league": "Saudi Arabia Saudi Professional League",
+    "league": "Saudi arabia Saudi Professional League",
     "kickoff": "2026-12-17T00:00:00Z",
     "market": "OU25",
     "selection": "over",
@@ -51,7 +51,7 @@
     "tipster": "ConfirmBets",
     "homeTeam": "Al Feiha",
     "awayTeam": "Al Nassr",
-    "league": "Saudi Arabia Saudi Professional League",
+    "league": "Saudi arabia Saudi Professional League",
     "kickoff": "2026-12-17T00:00:00Z",
     "market": "BTTS",
     "selection": "yes",
@@ -135,5 +135,17 @@
     "market": "BTTS",
     "selection": "yes",
     "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "FK Kauno Zalgiris",
+    "awayTeam": "Freiburg",
+    "league": "Conference league League Stage",
+    "kickoff": "2026-12-17T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 2.5
   }
 ]
