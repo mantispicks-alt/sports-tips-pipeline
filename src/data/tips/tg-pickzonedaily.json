@@ -2,14 +2,52 @@
   {
     "source": "tg:pickzonedaily",
     "tipster": "TG:pickzonedaily",
-    "homeTeam": "Athletic Bilbao",
-    "awayTeam": "Real Betis Seville",
-    "league": "La Liga",
-    "kickoff": "2026-12-21T20:00:00.000Z",
+    "homeTeam": "Atalanta",
+    "awayTeam": "Napoli",
+    "league": "Serie A",
+    "kickoff": "2026-12-20T19:45:00.000Z",
     "dateVerified": true,
+    "market": "DNB",
+    "selection": "away",
+    "odds": 1.9
+  },
+  {
+    "source": "tg:pickzonedaily",
+    "tipster": "TG:pickzonedaily",
+    "homeTeam": "New Jersey Devils",
+    "awayTeam": "Toronto Maple Leafs",
+    "league": "NHL",
+    "kickoff": "2026-12-17T18:00:00Z",
+    "dateVerified": false,
     "market": "OU25",
     "selection": "under",
-    "odds": 1.72,
-    "line": 3
+    "odds": 1.78,
+    "line": 6.5
+  },
+  {
+    "source": "tg:pickzonedaily",
+    "tipster": "TG:pickzonedaily",
+    "homeTeam": "Utah Mammoth",
+    "awayTeam": "Carolina Hurricanes",
+    "league": "NHL",
+    "kickoff": "2026-12-17T18:00:00Z",
+    "dateVerified": false,
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.7,
+    "line": 5.5
+  },
+  {
+    "source": "tg:pickzonedaily",
+    "tipster": "TG:pickzonedaily",
+    "homeTeam": "Edmonton Oilers",
+    "awayTeam": "Dallas Stars",
+    "league": "NHL",
+    "kickoff": "2026-12-17T18:00:00Z",
+    "dateVerified": false,
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.8,
+    "line": 5.5
   }
 ]
