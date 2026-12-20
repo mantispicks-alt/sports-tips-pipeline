@@ -2,36 +2,26 @@
   {
     "source": "web:kcpredict",
     "tipster": "KCPredict",
-    "homeTeam": "Gençlerbirliği S.K.",
-    "awayTeam": "Çorum FK",
-    "league": "Turkey Süper Lig",
-    "kickoff": "2026-12-20T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
-    "odds": 2.76
-  },
-  {
-    "source": "web:kcpredict",
-    "tipster": "KCPredict",
     "homeTeam": "NEC Nijmegen",
     "awayTeam": "ADO Den Haag",
     "league": "Netherlands Eredivisie",
     "kickoff": "2026-12-20T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.51
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.38,
+    "line": 1.5
   },
   {
     "source": "web:kcpredict",
     "tipster": "KCPredict",
-    "homeTeam": "Fiorentina",
-    "awayTeam": "Bologna",
-    "league": "Italy Serie A",
+    "homeTeam": "Cambuur",
+    "awayTeam": "Groningen",
+    "league": "Netherlands Eredivisie",
     "kickoff": "2026-12-20T00:00:00Z",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.65,
-    "line": 1.5
+    "odds": 1.44,
+    "line": 2.5
   },
   {
     "source": "web:kcpredict",
@@ -42,51 +32,85 @@
     "kickoff": "2026-12-20T00:00:00Z",
     "market": "1X2",
     "selection": "away",
-    "odds": 1.45
+    "odds": 1.49
   },
   {
     "source": "web:kcpredict",
     "tipster": "KCPredict",
-    "homeTeam": "Standard Liege",
-    "awayTeam": "Anderlecht",
-    "league": "Belgium Jupiler Pro League",
+    "homeTeam": "Rangers",
+    "awayTeam": "Heart Of Midlothian",
+    "league": "Scotland Premiership",
+    "kickoff": "2026-12-20T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.31
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Venezia",
+    "awayTeam": "Monza",
+    "league": "Italy Serie A",
+    "kickoff": "2026-12-20T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.31
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Nottingham Forest",
+    "awayTeam": "Everton",
+    "league": "England Premier League",
     "kickoff": "2026-12-20T00:00:00Z",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.69,
+    "odds": 1.34,
+    "line": 1.5
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Arsenal",
+    "awayTeam": "Manchester United",
+    "league": "England Premier League",
+    "kickoff": "2026-12-20T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.44
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "SC Freiburg",
+    "awayTeam": "VfB Stuttgart",
+    "league": "Germany Bundesliga",
+    "kickoff": "2026-12-20T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.59,
     "line": 2.5
   },
   {
     "source": "web:kcpredict",
     "tipster": "KCPredict",
-    "homeTeam": "Al Bataeh",
-    "awayTeam": "Dibba Al-Fujairah",
-    "league": "United-Arab-Emirates Division 1",
+    "homeTeam": "Celta Vigo",
+    "awayTeam": "Atletico Madrid",
+    "league": "Spain La Liga",
     "kickoff": "2026-12-20T00:00:00Z",
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": 1.6
+    "market": "DC",
+    "selection": "x2",
+    "odds": 1.29
   },
   {
     "source": "web:kcpredict",
     "tipster": "KCPredict",
-    "homeTeam": "Al Urooba",
-    "awayTeam": "Gulf United",
-    "league": "United-Arab-Emirates Division 1",
+    "homeTeam": "Deportivo La Coruna",
+    "awayTeam": "Real Madrid",
+    "league": "Spain La Liga",
     "kickoff": "2026-12-20T00:00:00Z",
     "market": "1X2",
-    "selection": "home",
-    "odds": 1.35
-  },
-  {
-    "source": "web:kcpredict",
-    "tipster": "KCPredict",
-    "homeTeam": "Forte Virtus",
-    "awayTeam": "Al Jazira Al Hamra",
-    "league": "United-Arab-Emirates Division 1",
-    "kickoff": "2026-12-20T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.34
+    "selection": "away",
+    "odds": 1.23
   }
 ]

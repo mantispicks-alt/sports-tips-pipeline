@@ -15,27 +15,14 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Famalicao",
-    "awayTeam": "Porto",
+    "homeTeam": "FC Famalicao",
+    "awayTeam": "FC Porto",
     "league": "PT1",
     "kickoff": "2026-12-21T20:45:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "away",
     "odds": 1.46,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "RC Lens",
-    "awayTeam": "Paris Saint-Germain",
-    "league": "FR1",
-    "kickoff": "2026-12-20T00:00:00Z",
-    "dateVerified": false,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 1.61,
     "sport": "football"
   },
   {
@@ -68,13 +55,26 @@
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
     "homeTeam": "UD Leiria",
-    "awayTeam": "Felgueiras",
+    "awayTeam": "FC Felgueiras 1932",
     "league": "PT2",
     "kickoff": "2026-12-22T18:00:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
     "odds": 1.95,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Thanh Pho Dong Nai FC",
+    "awayTeam": "Song Lam Nghe An",
+    "league": "VN1",
+    "kickoff": "2026-12-20T11:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 2.35,
     "sport": "football"
   },
   {
@@ -93,8 +93,8 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Richards Bay",
-    "awayTeam": "Siwelele",
+    "homeTeam": "Richards Bay FC",
+    "awayTeam": "Siwelele FC",
     "league": "ZA1",
     "kickoff": "2026-12-20T13:30:00.000Z",
     "dateVerified": true,
@@ -114,19 +114,6 @@
     "market": "1X2",
     "selection": "away",
     "odds": 2.7,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "SV Ried",
-    "awayTeam": "SCR Altach",
-    "league": "AT1",
-    "kickoff": "2026-12-20T00:00:00Z",
-    "dateVerified": false,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 3.3,
     "sport": "football"
   }
 ]
