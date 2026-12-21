@@ -2,8 +2,8 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Universitatea Craiova",
-    "awayTeam": "Otelul Galati",
+    "homeTeam": "CS Universitatea Craiova",
+    "awayTeam": "ASC Otelul Galati",
     "league": "RO1",
     "kickoff": "2026-12-21T18:00:00.000Z",
     "dateVerified": true,
@@ -15,8 +15,8 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Famalicao",
-    "awayTeam": "Porto",
+    "homeTeam": "FC Famalicao",
+    "awayTeam": "FC Porto",
     "league": "PT1",
     "kickoff": "2026-12-21T20:45:00.000Z",
     "dateVerified": true,
@@ -54,21 +54,8 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Mardin 1969 Spor",
-    "awayTeam": "Pendikspor",
-    "league": "TU2",
-    "kickoff": "2026-12-21T14:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.88,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
     "homeTeam": "UD Leiria",
-    "awayTeam": "Felgueiras",
+    "awayTeam": "FC Felgueiras 1932",
     "league": "PT2",
     "kickoff": "2026-12-22T18:00:00.000Z",
     "dateVerified": true,
@@ -127,6 +114,19 @@
     "market": "1X2",
     "selection": "away",
     "odds": 3.1,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Tottenham Hotspur",
+    "awayTeam": "AFC Bournemouth",
+    "league": "UK1",
+    "kickoff": "2026-12-26T15:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 3.2,
     "sport": "football"
   }
 ]
