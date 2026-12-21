@@ -2,16 +2,54 @@
   {
     "source": "site:stakegains",
     "tipster": "StakeGains",
-    "homeTeam": "Chelsea FC",
-    "awayTeam": "Aston Villa",
-    "league": "England · Premier League",
-    "kickoff": "2026-12-21T20:00:00.000Z",
+    "homeTeam": "Al-Riyadh",
+    "awayTeam": "Al-Hilal",
+    "league": "Saudi-Arabia · Pro League",
+    "kickoff": "2026-12-21T14:45:00.000Z",
     "dateVerified": true,
-    "market": "OU25",
-    "selection": "over",
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.15,
+    "sport": "football"
+  },
+  {
+    "source": "site:stakegains",
+    "tipster": "StakeGains",
+    "homeTeam": "Al-Ittihad",
+    "awayTeam": "Al-Shabab",
+    "league": "Saudi-Arabia · Pro League",
+    "kickoff": "2026-12-21T17:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.3,
+    "sport": "football"
+  },
+  {
+    "source": "site:stakegains",
+    "tipster": "StakeGains",
+    "homeTeam": "Ham-Kam",
+    "awayTeam": "Kongsvinger",
+    "league": "Norway · Eliteserien",
+    "kickoff": "2026-12-21T17:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
     "odds": 1.55,
-    "sport": "football",
-    "line": 2.5
+    "sport": "football"
+  },
+  {
+    "source": "site:stakegains",
+    "tipster": "StakeGains",
+    "homeTeam": "Maccabi Kabilio Jaffa",
+    "awayTeam": "FC Ashdod",
+    "league": "Israel · Liga Leumit",
+    "kickoff": "2026-12-21T17:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.25,
+    "sport": "football"
   },
   {
     "source": "site:stakegains",
@@ -22,7 +60,7 @@
     "kickoff": "2026-12-21T20:00:00.000Z",
     "dateVerified": true,
     "market": "DC",
-    "selection": "2x",
+    "selection": "x2",
     "odds": 1.75,
     "sport": "football"
   },
@@ -113,8 +151,8 @@
     "league": "France · Ligue 1",
     "kickoff": "2027-01-02T20:00:00.000Z",
     "dateVerified": true,
-    "market": "DC",
-    "selection": "1x",
+    "market": "1X2",
+    "selection": "home",
     "odds": 1.25,
     "sport": "football"
   },
@@ -126,9 +164,22 @@
     "league": "France · Ligue 1",
     "kickoff": "2027-01-03T16:15:00.000Z",
     "dateVerified": true,
-    "market": "DC",
-    "selection": "1x",
+    "market": "1X2",
+    "selection": "home",
     "odds": 1.35,
+    "sport": "football"
+  },
+  {
+    "source": "site:stakegains",
+    "tipster": "StakeGains",
+    "homeTeam": "Athletic Bilbao",
+    "awayTeam": "Real Betis Seville",
+    "league": "Spain · La Liga",
+    "kickoff": "2026-12-21T20:00:00.000Z",
+    "dateVerified": true,
+    "market": "DC",
+    "selection": "x2",
+    "odds": 1.75,
     "sport": "football"
   }
 ]
