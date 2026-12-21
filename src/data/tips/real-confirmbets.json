@@ -2,6 +2,72 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
+    "homeTeam": "Arsenal",
+    "awayTeam": "Manchester United",
+    "league": "England Premier League",
+    "kickoff": "2026-12-21T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Besiktas",
+    "awayTeam": "Rizespor",
+    "league": "Turkiye Süper Lig",
+    "kickoff": "2026-12-21T00:00:00Z",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Hong Kong FC",
+    "awayTeam": "Kitchee",
+    "league": "Hong kong Premier League",
+    "kickoff": "2026-12-21T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Schalke 04",
+    "awayTeam": "Borussia M’gladbach",
+    "league": "Germany Bundesliga",
+    "kickoff": "2026-12-21T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Nottingham Forest",
+    "awayTeam": "Everton",
+    "league": "England Premier League",
+    "kickoff": "2026-12-21T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Rayo Vallecano",
+    "awayTeam": "Malaga",
+    "league": "Spain LaLiga",
+    "kickoff": "2026-12-21T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
     "homeTeam": "Trabzonspor",
     "awayTeam": "Kocaelispor",
     "league": "Turkiye Süper Lig",
@@ -46,31 +112,9 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
-    "homeTeam": "Imisli FK",
-    "awayTeam": "Sabah FK",
-    "league": "Azerbaijan Premier League",
-    "kickoff": "2026-12-21T00:00:00Z",
-    "market": "1X2",
-    "selection": "away",
-    "odds": null
-  },
-  {
-    "source": "web:confirmbets",
-    "tipster": "ConfirmBets",
     "homeTeam": "Shafa",
     "awayTeam": "Qarabag FK",
     "league": "Azerbaijan Premier League",
-    "kickoff": "2026-12-21T00:00:00Z",
-    "market": "1X2",
-    "selection": "away",
-    "odds": null
-  },
-  {
-    "source": "web:confirmbets",
-    "tipster": "ConfirmBets",
-    "homeTeam": "Al Riyadh",
-    "awayTeam": "Al Hilal",
-    "league": "Saudi arabia Saudi Professional League",
     "kickoff": "2026-12-21T00:00:00Z",
     "market": "1X2",
     "selection": "away",
@@ -83,19 +127,9 @@
     "awayTeam": "Aston Villa",
     "league": "England Premier League",
     "kickoff": "2026-12-21T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
-    "odds": null
-  },
-  {
-    "source": "web:confirmbets",
-    "tipster": "ConfirmBets",
-    "homeTeam": "Trabzonspor",
-    "awayTeam": "Kocaelispor",
-    "league": "Turkiye Süper Lig",
-    "kickoff": "2026-12-21T00:00:00Z",
-    "market": "BTTS",
-    "selection": "yes",
-    "odds": null
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 2.5
   }
 ]
