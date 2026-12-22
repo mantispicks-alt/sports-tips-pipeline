@@ -29,13 +29,26 @@
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
     "homeTeam": "Charlton Athletic",
-    "awayTeam": "Southampton FC",
+    "awayTeam": "Southampton",
     "league": "UK2",
     "kickoff": "2026-12-26T15:00:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "away",
     "odds": 1.9,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "UD Leiria",
+    "awayTeam": "Felgueiras",
+    "league": "PT2",
+    "kickoff": "2026-12-22T18:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.95,
     "sport": "football"
   },
   {
@@ -48,19 +61,6 @@
     "dateVerified": true,
     "market": "1X2",
     "selection": "away",
-    "odds": 1.95,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "UD Leiria",
-    "awayTeam": "FC Felgueiras 1932",
-    "league": "PT2",
-    "kickoff": "2026-12-22T18:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
     "odds": 1.95,
     "sport": "football"
   },
