@@ -2,6 +2,32 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
+    "homeTeam": "Espanyol Barcelona",
+    "awayTeam": "FC Barcelona",
+    "league": "ES1",
+    "kickoff": "2027-01-02T20:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.25,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Hull City",
+    "awayTeam": "Liverpool FC",
+    "league": "UK1",
+    "kickoff": "2026-12-26T17:30:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.53,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
     "homeTeam": "RC Lens",
     "awayTeam": "Paris Saint-Germain",
     "league": "FR1",
@@ -29,7 +55,7 @@
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
     "homeTeam": "Charlton Athletic",
-    "awayTeam": "Southampton",
+    "awayTeam": "Southampton FC",
     "league": "UK2",
     "kickoff": "2026-12-26T15:00:00.000Z",
     "dateVerified": true,
@@ -101,32 +127,6 @@
     "market": "1X2",
     "selection": "away",
     "odds": 3.1,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Tottenham Hotspur",
-    "awayTeam": "AFC Bournemouth",
-    "league": "UK1",
-    "kickoff": "2026-12-26T15:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 3.2,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "SV Ried",
-    "awayTeam": "SCR Altach",
-    "league": "AT1",
-    "kickoff": "2026-12-23T00:00:00Z",
-    "dateVerified": false,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 3.3,
     "sport": "football"
   }
 ]
