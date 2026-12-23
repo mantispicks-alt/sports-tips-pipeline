@@ -2,6 +2,19 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
+    "homeTeam": "Sidama Bunna",
+    "awayTeam": "Ethiopian Medhin",
+    "league": "ET1",
+    "kickoff": "2026-12-23T13:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 3.3,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
     "homeTeam": "Espanyol Barcelona",
     "awayTeam": "FC Barcelona",
     "league": "ES1",
@@ -16,7 +29,7 @@
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
     "homeTeam": "Hull City",
-    "awayTeam": "Liverpool FC",
+    "awayTeam": "Liverpool",
     "league": "UK1",
     "kickoff": "2026-12-26T17:30:00.000Z",
     "dateVerified": true,
@@ -55,7 +68,7 @@
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
     "homeTeam": "Charlton Athletic",
-    "awayTeam": "Southampton FC",
+    "awayTeam": "Southampton",
     "league": "UK2",
     "kickoff": "2026-12-26T15:00:00.000Z",
     "dateVerified": true,
@@ -119,14 +132,14 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Arezzo",
-    "awayTeam": "Vicenza",
-    "league": "IT2",
-    "kickoff": "2026-12-27T14:00:00.000Z",
+    "homeTeam": "Bolton Wanderers",
+    "awayTeam": "Burnley",
+    "league": "UK2",
+    "kickoff": "2026-12-26T12:30:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "away",
-    "odds": 3.1,
+    "odds": 2.75,
     "sport": "football"
   }
 ]
