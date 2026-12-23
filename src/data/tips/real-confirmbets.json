@@ -9,14 +9,14 @@
     "market": "OU25",
     "selection": "over",
     "odds": null,
-    "line": 2
+    "line": 2.5
   },
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
     "homeTeam": "Konyaspor",
     "awayTeam": "Umraniyespor",
-    "league": "Turkiye Turkiye Cup: Qualification",
+    "league": "Turkiye Cup: Qualification",
     "kickoff": "2026-12-23T00:00:00Z",
     "market": "1X2",
     "selection": "home",
@@ -43,7 +43,7 @@
     "market": "OU25",
     "selection": "over",
     "odds": null,
-    "line": 1
+    "line": 1.5
   },
   {
     "source": "web:confirmbets",
@@ -55,7 +55,7 @@
     "market": "OU25",
     "selection": "over",
     "odds": null,
-    "line": 1
+    "line": 1.5
   },
   {
     "source": "web:confirmbets",
@@ -63,6 +63,74 @@
     "homeTeam": "Wycombe Wanderers",
     "awayTeam": "Arsenal U21",
     "league": "England EFL Trophy: Knockout Stage",
+    "kickoff": "2026-12-23T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Yokohama FC",
+    "awayTeam": "Yokohama F.Marinos",
+    "league": "Japan Emperor's Cup",
+    "kickoff": "2026-12-23T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 1.5
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Sanfrecce Hiroshima",
+    "awayTeam": "Gamba Osaka",
+    "league": "Japan Emperor's Cup",
+    "kickoff": "2026-12-23T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 1.5
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Shimizu S-Pulse",
+    "awayTeam": "Kashima Antlers",
+    "league": "Japan Emperor's Cup",
+    "kickoff": "2026-12-23T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Uthai Thani FC",
+    "awayTeam": "Buriram United",
+    "league": "Thailand Thai League",
+    "kickoff": "2026-12-23T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Johor Darul Ta'zim FC",
+    "awayTeam": "Selangor",
+    "league": "Malaysia Super League",
+    "kickoff": "2026-12-23T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Galatasaray",
+    "awayTeam": "Mus Spor",
+    "league": "Turkiye Cup: Qualification",
     "kickoff": "2026-12-23T00:00:00Z",
     "market": "1X2",
     "selection": "home",
