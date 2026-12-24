@@ -2,6 +2,18 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
+    "homeTeam": "Lamphun Warrior",
+    "awayTeam": "Ratchaburi FC",
+    "league": "Thai League",
+    "kickoff": "2026-12-24T00:00:00Z",
+    "market": "OU25",
+    "selection": "under",
+    "odds": null,
+    "line": 3.5
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
     "homeTeam": "Keciorengucu",
     "awayTeam": "Kocaelispor",
     "league": "Turkiye Cup: Qualification",
@@ -17,8 +29,8 @@
     "awayTeam": "Al Ahly",
     "league": "Egypt Premier League",
     "kickoff": "2026-12-24T00:00:00Z",
-    "market": "DC",
-    "selection": "x2",
+    "market": "1X2",
+    "selection": "home",
     "odds": null
   },
   {
@@ -46,23 +58,13 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
-    "homeTeam": "Lamphun Warrior",
-    "awayTeam": "Ratchaburi FC",
-    "league": "Thai League",
+    "homeTeam": "Petrojet",
+    "awayTeam": "Modern Sport FC",
+    "league": "Egypt Premier League",
     "kickoff": "2026-12-24T00:00:00Z",
-    "market": "DC",
-    "selection": "1x",
-    "odds": null
-  },
-  {
-    "source": "web:confirmbets",
-    "tipster": "ConfirmBets",
-    "homeTeam": "Besiktas",
-    "awayTeam": "Eskisehirspor",
-    "league": "Turkiye Cup: Qualification",
-    "kickoff": "2026-12-24T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
-    "odds": null
+    "market": "OU25",
+    "selection": "under",
+    "odds": null,
+    "line": 3.5
   }
 ]
