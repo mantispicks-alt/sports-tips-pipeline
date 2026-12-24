@@ -470,8 +470,8 @@
   {
     "source": "site:typersi",
     "tipster": "Typersi DODONI",
-    "homeTeam": "AL Talaba",
-    "awayTeam": "Erbil SC",
+    "homeTeam": "Al-Talaba",
+    "awayTeam": "Erbil",
     "league": "Various",
     "kickoff": "2026-12-24T15:30:00.000Z",
     "dateVerified": true,
@@ -933,6 +933,19 @@
     "market": "1X2",
     "selection": "away",
     "odds": 5.55,
+    "sport": "football"
+  },
+  {
+    "source": "site:typersi",
+    "tipster": "Typersi Teciech",
+    "homeTeam": "Borneo Samarinda",
+    "awayTeam": "Arema FC",
+    "league": "Various",
+    "kickoff": "2026-12-24T08:30:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 5.06,
     "sport": "football"
   },
   {
@@ -1497,11 +1510,11 @@
   {
     "source": "site:typersi",
     "tipster": "Typersi Elec",
-    "homeTeam": "Venados",
-    "awayTeam": "Club America",
+    "homeTeam": "Venados (Mex)",
+    "awayTeam": "Club America (Mex)",
     "league": "Various",
-    "kickoff": "2026-12-24T01:00:00.000Z",
-    "dateVerified": true,
+    "kickoff": "2026-12-24T00:00:00Z",
+    "dateVerified": false,
     "market": "1X2",
     "selection": "draw",
     "odds": 4.1,
