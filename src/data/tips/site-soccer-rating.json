@@ -16,7 +16,7 @@
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
     "homeTeam": "Hull City",
-    "awayTeam": "Liverpool",
+    "awayTeam": "Liverpool FC",
     "league": "UK1",
     "kickoff": "2026-12-26T17:30:00.000Z",
     "dateVerified": true,
@@ -55,7 +55,7 @@
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
     "homeTeam": "Charlton Athletic",
-    "awayTeam": "Southampton",
+    "awayTeam": "Southampton FC",
     "league": "UK2",
     "kickoff": "2026-12-26T15:00:00.000Z",
     "dateVerified": true,
@@ -93,6 +93,19 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
+    "homeTeam": "Casa Pia Lisbon",
+    "awayTeam": "FC Famalicao",
+    "league": "PT1",
+    "kickoff": "2026-12-29T18:45:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 2.3,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
     "homeTeam": "KV Kortrijk",
     "awayTeam": "Cercle Brugge",
     "league": "BE1",
@@ -114,19 +127,6 @@
     "market": "1X2",
     "selection": "away",
     "odds": 2.65,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Bolton Wanderers",
-    "awayTeam": "Burnley",
-    "league": "UK2",
-    "kickoff": "2026-12-26T12:30:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 2.75,
     "sport": "football"
   }
 ]
