@@ -122,8 +122,8 @@
   {
     "source": "site:stakegains",
     "tipster": "StakeGains",
-    "homeTeam": "Aston Villa (Bookings)",
-    "awayTeam": "Leeds United (Bookings)",
+    "homeTeam": "Aston Villa",
+    "awayTeam": "Leeds United",
     "league": "England · Premier League",
     "kickoff": "2026-12-26T12:30:00.000Z",
     "dateVerified": true,
@@ -135,8 +135,8 @@
   {
     "source": "site:stakegains",
     "tipster": "StakeGains",
-    "homeTeam": "Everton",
-    "awayTeam": "Sunderland",
+    "homeTeam": "Everton FC",
+    "awayTeam": "Sunderland AFC",
     "league": "England · Premier League",
     "kickoff": "2026-12-26T15:00:00.000Z",
     "dateVerified": true,
@@ -149,7 +149,7 @@
     "source": "site:stakegains",
     "tipster": "StakeGains",
     "homeTeam": "Tottenham Hotspur",
-    "awayTeam": "Bournemouth",
+    "awayTeam": "AFC Bournemouth",
     "league": "England · Premier League",
     "kickoff": "2026-12-26T15:00:00.000Z",
     "dateVerified": true,
@@ -239,6 +239,46 @@
     "odds": 1.55,
     "sport": "football",
     "line": 2.5
+  },
+  {
+    "source": "site:stakegains",
+    "tipster": "StakeGains",
+    "homeTeam": "Stade Brest 29",
+    "awayTeam": "Olympique Marseille",
+    "league": "France · Ligue 1",
+    "kickoff": "2027-01-02T16:00:00.000Z",
+    "dateVerified": true,
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.45,
+    "sport": "football",
+    "line": 0.5
+  },
+  {
+    "source": "site:stakegains",
+    "tipster": "StakeGains",
+    "homeTeam": "AS Monaco",
+    "awayTeam": "OGC Nice",
+    "league": "France · Ligue 1",
+    "kickoff": "2027-01-02T20:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.25,
+    "sport": "football"
+  },
+  {
+    "source": "site:stakegains",
+    "tipster": "StakeGains",
+    "homeTeam": "Torino FC",
+    "awayTeam": "Venezia FC",
+    "league": "Italy · Serie A",
+    "kickoff": "2027-01-02T14:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.35,
+    "sport": "football"
   },
   {
     "source": "site:stakegains",
@@ -337,33 +377,6 @@
   {
     "source": "site:stakegains",
     "tipster": "StakeGains",
-    "homeTeam": "Stade Brest 29",
-    "awayTeam": "Olympique Marseille",
-    "league": "France · Ligue 1",
-    "kickoff": "2027-01-02T16:00:00.000Z",
-    "dateVerified": true,
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.45,
-    "sport": "football",
-    "line": 0.5
-  },
-  {
-    "source": "site:stakegains",
-    "tipster": "StakeGains",
-    "homeTeam": "AS Monaco",
-    "awayTeam": "OGC Nice",
-    "league": "France · Ligue 1",
-    "kickoff": "2027-01-02T20:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.25,
-    "sport": "football"
-  },
-  {
-    "source": "site:stakegains",
-    "tipster": "StakeGains",
     "homeTeam": "1899 Hoffenheim",
     "awayTeam": "SV Elversberg",
     "league": "Germany · Bundesliga",
@@ -385,32 +398,6 @@
     "market": "DC",
     "selection": "2x",
     "odds": 1.55,
-    "sport": "football"
-  },
-  {
-    "source": "site:stakegains",
-    "tipster": "StakeGains",
-    "homeTeam": "Torino FC",
-    "awayTeam": "Venezia FC",
-    "league": "Italy · Serie A",
-    "kickoff": "2027-01-02T14:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.35,
-    "sport": "football"
-  },
-  {
-    "source": "site:stakegains",
-    "tipster": "StakeGains",
-    "homeTeam": "AC Monza",
-    "awayTeam": "AC Milan",
-    "league": "Italy · Serie A",
-    "kickoff": "2027-01-02T19:45:00.000Z",
-    "dateVerified": true,
-    "market": "DC",
-    "selection": "2x",
-    "odds": 1.25,
     "sport": "football"
   },
   {
@@ -439,31 +426,5 @@
     "odds": 1.45,
     "sport": "football",
     "line": 2.5
-  },
-  {
-    "source": "site:stakegains",
-    "tipster": "StakeGains",
-    "homeTeam": "Rayo Vallecano",
-    "awayTeam": "Atletico Madrid",
-    "league": "Spain · La Liga",
-    "kickoff": "2027-01-02T13:00:00.000Z",
-    "dateVerified": true,
-    "market": "DC",
-    "selection": "2x",
-    "odds": 1.85,
-    "sport": "football"
-  },
-  {
-    "source": "site:stakegains",
-    "tipster": "StakeGains",
-    "homeTeam": "Real Sociedad San Sebastian",
-    "awayTeam": "CA Osasuna",
-    "league": "Spain · La Liga",
-    "kickoff": "2027-01-02T17:30:00.000Z",
-    "dateVerified": true,
-    "market": "DC",
-    "selection": "1x",
-    "odds": 1.25,
-    "sport": "football"
   }
 ]
