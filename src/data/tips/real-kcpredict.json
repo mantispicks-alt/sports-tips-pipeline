@@ -21,5 +21,73 @@
     "market": "1X2",
     "selection": "draw",
     "odds": 1.8
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Hapoel Marmorek",
+    "awayTeam": "FC Jerusalem",
+    "league": "Israel Liga Alef",
+    "kickoff": "2026-12-25T00:00:00Z",
+    "market": "1X2",
+    "selection": "draw",
+    "odds": 1.69
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Nordia Jerusalem",
+    "awayTeam": "Hapoel Sderot",
+    "league": "Israel Liga Alef",
+    "kickoff": "2026-12-25T00:00:00Z",
+    "market": "1X2",
+    "selection": "draw",
+    "odds": 1.39
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Zaqatala",
+    "awayTeam": "Şahdağ",
+    "league": "Azerbaijan Birinci Dasta",
+    "kickoff": "2026-12-25T00:00:00Z",
+    "market": "1X2",
+    "selection": "draw",
+    "odds": 1.19
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Shimshon Tel Aviv",
+    "awayTeam": "Hapoel Herzliya",
+    "league": "Israel Liga Alef",
+    "kickoff": "2026-12-25T00:00:00Z",
+    "market": "BTTS",
+    "selection": "no",
+    "odds": 1.94
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Holon Yermiyahu",
+    "awayTeam": "Ironi Beit Shemesh",
+    "league": "Israel Liga Alef",
+    "kickoff": "2026-12-25T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.22,
+    "line": 1.5
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Maccabi Nujeidat Ahmed",
+    "awayTeam": "Hapoel Ironi Karmiel",
+    "league": "Israel Liga Alef",
+    "kickoff": "2026-12-25T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.18,
+    "line": 1.5
   }
 ]
