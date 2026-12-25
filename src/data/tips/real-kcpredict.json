@@ -2,8 +2,8 @@
   {
     "source": "web:kcpredict",
     "tipster": "KCPredict",
-    "homeTeam": "Hapoel Sderot",
-    "awayTeam": "Nordia Jerusalem",
+    "homeTeam": "Nordia Jerusalem",
+    "awayTeam": "Hapoel Sderot",
     "league": "Israel Liga Alef",
     "kickoff": "2026-12-25T00:00:00Z",
     "market": "1X2",
@@ -13,12 +13,12 @@
   {
     "source": "web:kcpredict",
     "tipster": "KCPredict",
-    "homeTeam": "Šahdağ",
-    "awayTeam": "Zaqatala",
+    "homeTeam": "Zaqatala",
+    "awayTeam": "Šahdağ",
     "league": "Azerbaijan Birinci Dasta",
     "kickoff": "2026-12-25T00:00:00Z",
     "market": "1X2",
-    "selection": "home",
+    "selection": "away",
     "odds": 1.13
   },
   {
@@ -76,98 +76,5 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.45
-  },
-  {
-    "source": "web:kcpredict",
-    "tipster": "KCPredict",
-    "homeTeam": "Aston Villa",
-    "awayTeam": "Leeds",
-    "league": "England Premier League",
-    "kickoff": "2026-12-25T00:00:00Z",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.38,
-    "line": 2.5
-  },
-  {
-    "source": "web:kcpredict",
-    "tipster": "KCPredict",
-    "homeTeam": "Club Brugge KV",
-    "awayTeam": "Charleroi",
-    "league": "Belgium Jupiler Pro League",
-    "kickoff": "2026-12-25T00:00:00Z",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.53,
-    "line": 2.5
-  },
-  {
-    "source": "web:kcpredict",
-    "tipster": "KCPredict",
-    "homeTeam": "Bolton",
-    "awayTeam": "Burnley",
-    "league": "England Championship",
-    "kickoff": "2026-12-25T00:00:00Z",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.63,
-    "line": 2.5
-  },
-  {
-    "source": "web:kcpredict",
-    "tipster": "KCPredict",
-    "homeTeam": "Sheffield Utd",
-    "awayTeam": "Middlesbrough",
-    "league": "England Championship",
-    "kickoff": "2026-12-25T00:00:00Z",
-    "market": "DC",
-    "selection": "x2",
-    "odds": 1.34
-  },
-  {
-    "source": "web:kcpredict",
-    "tipster": "KCPredict",
-    "homeTeam": "Kortrijk",
-    "awayTeam": "Cercle Brugge",
-    "league": "Belgium Jupiler Pro League",
-    "kickoff": "2026-12-25T00:00:00Z",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.2,
-    "line": 2.5
-  },
-  {
-    "source": "web:kcpredict",
-    "tipster": "KCPredict",
-    "homeTeam": "Blackburn",
-    "awayTeam": "Birmingham",
-    "league": "England Championship",
-    "kickoff": "2026-12-25T00:00:00Z",
-    "market": "DC",
-    "selection": "x2",
-    "odds": 1.29
-  },
-  {
-    "source": "web:kcpredict",
-    "tipster": "KCPredict",
-    "homeTeam": "Cardiff",
-    "awayTeam": "Millwall",
-    "league": "England Championship",
-    "kickoff": "2026-12-25T00:00:00Z",
-    "market": "DC",
-    "selection": "1x",
-    "odds": 1.35
-  },
-  {
-    "source": "web:kcpredict",
-    "tipster": "KCPredict",
-    "homeTeam": "Charlton",
-    "awayTeam": "Southampton",
-    "league": "England Championship",
-    "kickoff": "2026-12-25T00:00:00Z",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.16,
-    "line": 1.5
   }
 ]
