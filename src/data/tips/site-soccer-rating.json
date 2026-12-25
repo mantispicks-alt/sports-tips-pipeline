@@ -16,7 +16,7 @@
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
     "homeTeam": "Hull City",
-    "awayTeam": "Liverpool FC",
+    "awayTeam": "Liverpool",
     "league": "UK1",
     "kickoff": "2026-12-26T17:30:00.000Z",
     "dateVerified": true,
@@ -41,6 +41,19 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
+    "homeTeam": "Real Sociedad San Sebastian",
+    "awayTeam": "CA Osasuna",
+    "league": "ES1",
+    "kickoff": "2027-01-02T17:30:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.66,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
     "homeTeam": "1899 Hoffenheim",
     "awayTeam": "SV Elversberg 07",
     "league": "DE1",
@@ -55,7 +68,7 @@
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
     "homeTeam": "Charlton Athletic",
-    "awayTeam": "Southampton FC",
+    "awayTeam": "Southampton",
     "league": "UK2",
     "kickoff": "2026-12-26T15:00:00.000Z",
     "dateVerified": true,
@@ -93,8 +106,8 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Hapoel Kfar Shalem FC",
-    "awayTeam": "Hapoel Afula FC",
+    "homeTeam": "Hapoel Kfar Shalem",
+    "awayTeam": "Hapoel Afula",
     "league": "ILCUP",
     "kickoff": "2026-12-25T12:00:00.000Z",
     "dateVerified": true,
@@ -114,19 +127,6 @@
     "market": "1X2",
     "selection": "away",
     "odds": 2.3,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Estoril Praia",
-    "awayTeam": "FC Alverca SAD",
-    "league": "PT1",
-    "kickoff": "2026-12-30T20:15:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 2.55,
     "sport": "football"
   }
 ]
