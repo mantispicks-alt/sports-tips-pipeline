@@ -15,19 +15,6 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Hull City",
-    "awayTeam": "Liverpool",
-    "league": "UK1",
-    "kickoff": "2026-12-26T17:30:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
-    "odds": 1.53,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
     "homeTeam": "RC Lens",
     "awayTeam": "Paris Saint-Germain",
     "league": "FR1",
@@ -54,10 +41,10 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "Benfica II",
-    "awayTeam": "Sporting Lisbon II",
+    "homeTeam": "CF Benfica",
+    "awayTeam": "Sporting Cp B",
     "league": "PT1",
-    "kickoff": "2026-12-30T18:00:00.000Z",
+    "kickoff": "2027-01-09T15:00:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
@@ -67,11 +54,11 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
-    "homeTeam": "1899 Hoffenheim",
-    "awayTeam": "SV Elversberg 07",
+    "homeTeam": "TSG Hoffenheim",
+    "awayTeam": "SV 07 Elversberg",
     "league": "DE1",
-    "kickoff": "2026-12-26T00:00:00Z",
-    "dateVerified": false,
+    "kickoff": "2027-01-09T14:30:00.000Z",
+    "dateVerified": true,
     "market": "1X2",
     "selection": "home",
     "odds": 1.68,
@@ -127,6 +114,19 @@
     "market": "1X2",
     "selection": "home",
     "odds": 2.1,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
+    "homeTeam": "Casa Pia Lisbon",
+    "awayTeam": "FC Famalicao",
+    "league": "PT1",
+    "kickoff": "2026-12-29T18:45:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 2.3,
     "sport": "football"
   }
 ]
