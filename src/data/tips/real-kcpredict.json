@@ -152,6 +152,18 @@
   {
     "source": "web:kcpredict",
     "tipster": "KCPredict",
+    "homeTeam": "Gulf United",
+    "awayTeam": "Dubai City",
+    "league": "United-Arab-Emirates Division 1",
+    "kickoff": "2026-12-26T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.18,
+    "line": 2.5
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
     "homeTeam": "CS Sfaxien",
     "awayTeam": "ES Metlaoui",
     "league": "Tunisia Ligue 1",
@@ -159,17 +171,5 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.24
-  },
-  {
-    "source": "web:kcpredict",
-    "tipster": "KCPredict",
-    "homeTeam": "Al-Gharafa",
-    "awayTeam": "Al Ahli Doha",
-    "league": "Qatar QSL Cup",
-    "kickoff": "2026-12-26T00:00:00Z",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.37,
-    "line": 2.5
   }
 ]
