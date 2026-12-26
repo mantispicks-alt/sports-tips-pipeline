@@ -16,7 +16,7 @@
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
     "homeTeam": "Hull City",
-    "awayTeam": "Liverpool",
+    "awayTeam": "Liverpool FC",
     "league": "UK1",
     "kickoff": "2026-12-26T17:30:00.000Z",
     "dateVerified": true,
@@ -67,8 +67,21 @@
   {
     "source": "site:soccer-rating",
     "tipster": "Soccer-Rating",
+    "homeTeam": "Bnei Sakhnin FC",
+    "awayTeam": "Hapoel Be`er Sheva FC",
+    "league": "ILCUP",
+    "kickoff": "2026-12-26T13:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.88,
+    "sport": "football"
+  },
+  {
+    "source": "site:soccer-rating",
+    "tipster": "Soccer-Rating",
     "homeTeam": "Charlton Athletic",
-    "awayTeam": "Southampton",
+    "awayTeam": "Southampton FC",
     "league": "UK2",
     "kickoff": "2026-12-26T15:00:00.000Z",
     "dateVerified": true,
@@ -114,19 +127,6 @@
     "market": "1X2",
     "selection": "away",
     "odds": 2.3,
-    "sport": "football"
-  },
-  {
-    "source": "site:soccer-rating",
-    "tipster": "Soccer-Rating",
-    "homeTeam": "Estoril Praia",
-    "awayTeam": "FC Alverca SAD",
-    "league": "PT1",
-    "kickoff": "2026-12-30T20:15:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 2.55,
     "sport": "football"
   }
 ]
