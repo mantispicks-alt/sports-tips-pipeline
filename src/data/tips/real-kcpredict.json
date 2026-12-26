@@ -71,6 +71,39 @@
   {
     "source": "web:kcpredict",
     "tipster": "KCPredict",
+    "homeTeam": "Fulham",
+    "awayTeam": "Brighton",
+    "league": "England Premier League",
+    "kickoff": "2026-12-26T00:00:00Z",
+    "market": "DC",
+    "selection": "12",
+    "odds": 1.44
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Kashima",
+    "awayTeam": "Yokohama FC",
+    "league": "Japan Emperor Cup",
+    "kickoff": "2026-12-26T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.17
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Ratchaburi",
+    "awayTeam": "Rasi Salai United",
+    "league": "Thailand Thai League 1",
+    "kickoff": "2026-12-26T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.12
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
     "homeTeam": "Heart Of Midlothian",
     "awayTeam": "Hibernian",
     "league": "Scotland Premiership",
@@ -119,49 +152,24 @@
   {
     "source": "web:kcpredict",
     "tipster": "KCPredict",
-    "homeTeam": "Coventry",
-    "awayTeam": "Chelsea",
-    "league": "England Premier League",
+    "homeTeam": "CS Sfaxien",
+    "awayTeam": "ES Metlaoui",
+    "league": "Tunisia Ligue 1",
     "kickoff": "2026-12-26T00:00:00Z",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.22,
-    "line": 2.5
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.24
   },
   {
     "source": "web:kcpredict",
     "tipster": "KCPredict",
-    "homeTeam": "Genk",
-    "awayTeam": "Lommel United",
-    "league": "Belgium Jupiler Pro League",
+    "homeTeam": "Al-Gharafa",
+    "awayTeam": "Al Ahli Doha",
+    "league": "Qatar QSL Cup",
     "kickoff": "2026-12-26T00:00:00Z",
     "market": "OU25",
     "selection": "over",
-    "odds": 1.35,
-    "line": 2.5
-  },
-  {
-    "source": "web:kcpredict",
-    "tipster": "KCPredict",
-    "homeTeam": "Santa Clara",
-    "awayTeam": "Estrela",
-    "league": "Portugal Primeira Liga",
-    "kickoff": "2026-12-26T00:00:00Z",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.28,
-    "line": 2.5
-  },
-  {
-    "source": "web:kcpredict",
-    "tipster": "KCPredict",
-    "homeTeam": "Manchester United",
-    "awayTeam": "Nottingham Forest",
-    "league": "England Premier League",
-    "kickoff": "2026-12-26T00:00:00Z",
-    "market": "OU25",
-    "selection": "over",
-    "odds": 1.66,
+    "odds": 1.37,
     "line": 2.5
   }
 ]
