@@ -2,10 +2,10 @@
   {
     "source": "site:stakegains",
     "tipster": "StakeGains",
-    "homeTeam": "Adelaide United",
+    "homeTeam": "Adelaide United FC",
     "awayTeam": "Central Coast Mariners",
     "league": "Australia · A-League",
-    "kickoff": "2026-12-27T09:00:00.000Z",
+    "kickoff": "2026-12-27T05:50:00.000Z",
     "dateVerified": true,
     "market": "1X2",
     "selection": "home",
@@ -41,15 +41,16 @@
   {
     "source": "site:stakegains",
     "tipster": "StakeGains",
-    "homeTeam": "Caerphilly Athletic",
+    "homeTeam": "Caerphilly Athletic FC",
     "awayTeam": "Trethomas Bluebirds",
     "league": "Wales · FAW Championship",
     "kickoff": "2026-12-27T14:00:00.000Z",
     "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
+    "market": "OU25",
+    "selection": "over",
     "odds": 1.45,
-    "sport": "football"
+    "sport": "football",
+    "line": 2.5
   },
   {
     "source": "site:stakegains",
@@ -110,8 +111,8 @@
   {
     "source": "site:stakegains",
     "tipster": "StakeGains",
-    "homeTeam": "Santa Clara",
-    "awayTeam": "Estrela da Amadora",
+    "homeTeam": "Santa Clara Azores",
+    "awayTeam": "Estrela Amadora",
     "league": "Portugal · Primeira Liga",
     "kickoff": "2026-12-27T15:30:00.000Z",
     "dateVerified": true,
@@ -182,8 +183,8 @@
     "league": "Portugal · Segunda Liga",
     "kickoff": "2026-12-27T20:30:00.000Z",
     "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
+    "market": "DC",
+    "selection": "2x",
     "odds": 1.45,
     "sport": "football"
   },
@@ -212,19 +213,6 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.25,
-    "sport": "football"
-  },
-  {
-    "source": "site:stakegains",
-    "tipster": "StakeGains",
-    "homeTeam": "Manchester United",
-    "awayTeam": "Nottingham Forest",
-    "league": "England · Premier League",
-    "kickoff": "2026-12-27T16:30:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.35,
     "sport": "football"
   },
   {
@@ -274,8 +262,8 @@
     "league": "Italy · Serie A",
     "kickoff": "2027-01-02T19:45:00.000Z",
     "dateVerified": true,
-    "market": "1X2",
-    "selection": "away",
+    "market": "DC",
+    "selection": "2x",
     "odds": 1.25,
     "sport": "football"
   },
