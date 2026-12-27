@@ -77,5 +77,86 @@
     "market": "DC",
     "selection": "1x",
     "odds": 1.34
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Arema FC",
+    "awayTeam": "Persita",
+    "league": "Indonesia Liga 1",
+    "kickoff": "2026-12-27T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.99
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Pusamania Borneo",
+    "awayTeam": "Persepam Madura Utd",
+    "league": "Indonesia Liga 1",
+    "kickoff": "2026-12-27T00:00:00Z",
+    "market": "BTTS",
+    "selection": "no",
+    "odds": 1.9
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Stanway Rovers",
+    "awayTeam": "Maldon & Tiptree",
+    "league": "England Non League Premier - Isthmian",
+    "kickoff": "2026-12-27T00:00:00Z",
+    "market": "DC",
+    "selection": "x2",
+    "odds": 1.41
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "AFC Fylde",
+    "awayTeam": "Gateshead",
+    "league": "England National League",
+    "kickoff": "2026-12-27T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.29,
+    "line": 2.5
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Altrincham",
+    "awayTeam": "Barrow",
+    "league": "England National League",
+    "kickoff": "2026-12-27T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.46,
+    "line": 2.5
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Carlisle",
+    "awayTeam": "Hartlepool",
+    "league": "England National League",
+    "kickoff": "2026-12-27T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.5,
+    "line": 2.5
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "FC Halifax Town",
+    "awayTeam": "Scunthorpe",
+    "league": "England National League",
+    "kickoff": "2026-12-27T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.4,
+    "line": 2.5
   }
 ]

@@ -2,18 +2,6 @@
   {
     "source": "tg:pickzonedaily",
     "tipster": "TG:pickzonedaily",
-    "homeTeam": "Coventry City",
-    "awayTeam": "Chelsea",
-    "league": "Premier League",
-    "kickoff": "2026-12-27T14:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.62
-  },
-  {
-    "source": "tg:pickzonedaily",
-    "tipster": "TG:pickzonedaily",
     "homeTeam": "Manchester United",
     "awayTeam": "Nottingham Forest",
     "league": "Premier League",
@@ -130,5 +118,17 @@
     "market": "1X2",
     "selection": "away",
     "odds": null
+  },
+  {
+    "source": "tg:pickzonedaily",
+    "tipster": "TG:pickzonedaily",
+    "homeTeam": "Montreal Canadiens",
+    "awayTeam": "Toronto Maple Leafs",
+    "league": "NHL",
+    "kickoff": "2026-12-27T18:00:00Z",
+    "dateVerified": false,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.9
   }
 ]
