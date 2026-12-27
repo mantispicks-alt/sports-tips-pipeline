@@ -2,9 +2,53 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
+    "homeTeam": "Coventry City",
+    "awayTeam": "Chelsea",
+    "league": "England Premier League",
+    "kickoff": "2026-12-27T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
     "homeTeam": "Pyramids FC",
     "awayTeam": "El Zamalek",
     "league": "Egypt Premier League",
+    "kickoff": "2026-12-27T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Hearts",
+    "awayTeam": "Hibernian",
+    "league": "Scotland Premiership",
+    "kickoff": "2026-12-27T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Al Nassr",
+    "awayTeam": "Al-Wasl",
+    "league": "Asia AFC Champions League Elite: West",
+    "kickoff": "2026-12-27T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Genk",
+    "awayTeam": "Lommel",
+    "league": "Belgium Belgian Pro League",
     "kickoff": "2026-12-27T00:00:00Z",
     "market": "1X2",
     "selection": "home",
@@ -31,5 +75,40 @@
     "market": "1X2",
     "selection": "home",
     "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Pyramids FC",
+    "awayTeam": "El Zamalek",
+    "league": "Egypt Premier League",
+    "kickoff": "2026-12-27T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 1.5
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Hearts",
+    "awayTeam": "Hibernian",
+    "league": "Scotland Premiership",
+    "kickoff": "2026-12-27T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Al Nassr",
+    "awayTeam": "Al-Wasl",
+    "league": "Asia AFC Champions League Elite: West",
+    "kickoff": "2026-12-27T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": null,
+    "line": 2.5
   }
 ]
