@@ -40,8 +40,8 @@
     "awayTeam": "Hartlepool",
     "league": "England National League",
     "kickoff": "2026-12-28T00:00:00Z",
-    "market": "DC",
-    "selection": "1x",
+    "market": "1X2",
+    "selection": "home",
     "odds": 1.21
   },
   {
@@ -77,5 +77,96 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.43
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Dubai United",
+    "awayTeam": "Khorfakkan",
+    "league": "United-Arab-Emirates Pro League",
+    "kickoff": "2026-12-28T00:00:00Z",
+    "market": "DC",
+    "selection": "1x",
+    "odds": 1.34
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Sharjah FC",
+    "awayTeam": "Al Nasr",
+    "league": "United-Arab-Emirates Pro League",
+    "kickoff": "2026-12-28T00:00:00Z",
+    "market": "DC",
+    "selection": "1x",
+    "odds": 1.27
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Al Ain",
+    "awayTeam": "Ajman",
+    "league": "United-Arab-Emirates Pro League",
+    "kickoff": "2026-12-28T00:00:00Z",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": 1.68
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Wrexham",
+    "awayTeam": "Blackburn",
+    "league": "England Championship",
+    "kickoff": "2026-12-28T00:00:00Z",
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.65,
+    "line": 2.5
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Casa Pia",
+    "awayTeam": "Famalicao",
+    "league": "Portugal Primeira Liga",
+    "kickoff": "2026-12-28T00:00:00Z",
+    "market": "OU25",
+    "selection": "under",
+    "odds": 1.8,
+    "line": 2.5
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Hull City",
+    "awayTeam": "Leeds",
+    "league": "England Premier League",
+    "kickoff": "2026-12-28T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.22
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Tottenham",
+    "awayTeam": "Brighton",
+    "league": "England Premier League",
+    "kickoff": "2026-12-28T00:00:00Z",
+    "market": "OU25",
+    "selection": "under",
+    "odds": 1.43,
+    "line": 2.5
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Portadown",
+    "awayTeam": "Larne",
+    "league": "Northern-Ireland Premiership",
+    "kickoff": "2026-12-28T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.36
   }
 ]
