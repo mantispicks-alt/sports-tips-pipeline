@@ -6,8 +6,8 @@
     "awayTeam": "Luton",
     "league": "England: League One",
     "kickoff": "2026-12-30T00:00:00Z",
-    "market": "DC",
-    "selection": "x2",
+    "market": "1X2",
+    "selection": "away",
     "odds": null
   },
   {
@@ -28,8 +28,8 @@
     "awayTeam": "Harrogate",
     "league": "England: National League",
     "kickoff": "2026-12-30T00:00:00Z",
-    "market": "DC",
-    "selection": "x2",
+    "market": "1X2",
+    "selection": "away",
     "odds": null
   },
   {
@@ -39,8 +39,8 @@
     "awayTeam": "Manchester City",
     "league": "England: Premier League",
     "kickoff": "2026-12-30T00:00:00Z",
-    "market": "DC",
-    "selection": "x2",
+    "market": "DNB",
+    "selection": "away",
     "odds": null
   },
   {
@@ -52,6 +52,39 @@
     "kickoff": "2026-12-30T00:00:00Z",
     "market": "DNB",
     "selection": "home",
+    "odds": null
+  },
+  {
+    "source": "web:betagamers",
+    "tipster": "BetaGamers",
+    "homeTeam": "Newroz",
+    "awayTeam": "Erbil",
+    "league": "Iraq: Stars League",
+    "kickoff": "2026-12-30T00:00:00Z",
+    "market": "DC",
+    "selection": "x2",
+    "odds": null
+  },
+  {
+    "source": "web:betagamers",
+    "tipster": "BetaGamers",
+    "homeTeam": "Brisbane Roar",
+    "awayTeam": "Perth Glory",
+    "league": "Australia: A-League",
+    "kickoff": "2026-12-30T00:00:00Z",
+    "market": "DC",
+    "selection": "x2",
+    "odds": null
+  },
+  {
+    "source": "web:betagamers",
+    "tipster": "BetaGamers",
+    "homeTeam": "Al Buqaa",
+    "awayTeam": "Shabab Al Ordon",
+    "league": "Jordan: Premier League",
+    "kickoff": "2026-12-30T00:00:00Z",
+    "market": "DC",
+    "selection": "x2",
     "odds": null
   }
 ]
