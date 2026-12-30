@@ -41,6 +41,19 @@
   {
     "source": "site:sportschatplace-nba",
     "tipster": "SportsChatPlace NBA",
+    "homeTeam": "Bulls",
+    "awayTeam": "Celtics",
+    "league": "NBA",
+    "kickoff": "2026-12-30T00:00:00Z",
+    "dateVerified": false,
+    "market": "ML",
+    "selection": "celtics",
+    "odds": null,
+    "sport": "basketball"
+  },
+  {
+    "source": "site:sportschatplace-nba",
+    "tipster": "SportsChatPlace NBA",
     "homeTeam": "Raptors",
     "awayTeam": "Wizards",
     "league": "NBA",
@@ -48,19 +61,6 @@
     "dateVerified": false,
     "market": "ML",
     "selection": "raptors",
-    "odds": null,
-    "sport": "basketball"
-  },
-  {
-    "source": "site:sportschatplace-nba",
-    "tipster": "SportsChatPlace NBA",
-    "homeTeam": "Pistons",
-    "awayTeam": "Pelicans",
-    "league": "NBA",
-    "kickoff": "2026-12-30T00:00:00Z",
-    "dateVerified": false,
-    "market": "ML",
-    "selection": "pistons",
     "odds": null,
     "sport": "basketball"
   }
