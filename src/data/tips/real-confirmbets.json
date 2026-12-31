@@ -2,37 +2,13 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
-    "homeTeam": "Al-Gharraf",
-    "awayTeam": "Al-Karma",
-    "league": "Iraq Stars League",
+    "homeTeam": "Al Ittihad",
+    "awayTeam": "Al Taawoun",
+    "league": "Saudi Professional League",
     "kickoff": "2026-12-31T00:00:00Z",
-    "market": "DC",
-    "selection": "2x",
+    "market": "1X2",
+    "selection": "home",
     "odds": null
-  },
-  {
-    "source": "web:confirmbets",
-    "tipster": "ConfirmBets",
-    "homeTeam": "El Zamalek",
-    "awayTeam": "ENPPI",
-    "league": "Egypt Cup",
-    "kickoff": "2026-12-31T00:00:00Z",
-    "market": "OU25",
-    "selection": "under",
-    "odds": null,
-    "line": 0.5
-  },
-  {
-    "source": "web:confirmbets",
-    "tipster": "ConfirmBets",
-    "homeTeam": "Cardiff Met University",
-    "awayTeam": "Barry Town",
-    "league": "Wales JD Cymru Premier",
-    "kickoff": "2026-12-31T00:00:00Z",
-    "market": "OU25",
-    "selection": "under",
-    "odds": null,
-    "line": 4.5
   },
   {
     "source": "web:confirmbets",
@@ -48,9 +24,9 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
-    "homeTeam": "Ards",
-    "awayTeam": "Ballinamallard United",
-    "league": "Northern ireland Championship",
+    "homeTeam": "El Zamalek",
+    "awayTeam": "ENPPI",
+    "league": "Egypt Cup",
     "kickoff": "2026-12-31T00:00:00Z",
     "market": "DC",
     "selection": "1x",
@@ -63,8 +39,19 @@
     "awayTeam": "Connah's Quay",
     "league": "Wales JD Cymru Premier",
     "kickoff": "2026-12-31T00:00:00Z",
-    "market": "1X2",
-    "selection": "away",
+    "market": "DC",
+    "selection": "x2",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
+    "homeTeam": "Al-Gharraf",
+    "awayTeam": "Al-Karma",
+    "league": "Iraq Stars League",
+    "kickoff": "2026-12-31T00:00:00Z",
+    "market": "DC",
+    "selection": "x2",
     "odds": null
   }
 ]
