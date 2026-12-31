@@ -2,6 +2,32 @@
   {
     "source": "tg:pickzonedaily",
     "tipster": "TG:pickzonedaily",
+    "homeTeam": "Racing Santander",
+    "awayTeam": "Athletic Bilbao",
+    "league": "La Liga",
+    "kickoff": "2027-01-03T17:30:00.000Z",
+    "dateVerified": true,
+    "market": "OU25",
+    "selection": "under",
+    "odds": 1.7,
+    "line": 3.5
+  },
+  {
+    "source": "tg:pickzonedaily",
+    "tipster": "TG:pickzonedaily",
+    "homeTeam": "Real Madrid",
+    "awayTeam": "Getafe",
+    "league": "La Liga",
+    "kickoff": "2027-01-03T15:15:00.000Z",
+    "dateVerified": true,
+    "market": "OU25",
+    "selection": "over",
+    "odds": 1.88,
+    "line": 3.5
+  },
+  {
+    "source": "tg:pickzonedaily",
+    "tipster": "TG:pickzonedaily",
     "homeTeam": "Bologna",
     "awayTeam": "Juventus",
     "league": "Serie A",
@@ -10,43 +36,5 @@
     "market": "1X2",
     "selection": "away",
     "odds": 2
-  },
-  {
-    "source": "tg:pickzonedaily",
-    "tipster": "TG:pickzonedaily",
-    "homeTeam": "Como",
-    "awayTeam": "Lecce",
-    "league": "Serie A",
-    "kickoff": "2027-01-03T14:00:00.000Z",
-    "dateVerified": true,
-    "market": "OU25",
-    "selection": "under",
-    "odds": 1.67,
-    "line": 3.5
-  },
-  {
-    "source": "tg:pickzonedaily",
-    "tipster": "TG:pickzonedaily",
-    "homeTeam": "Internazionale",
-    "awayTeam": "Sassuolo",
-    "league": "Serie A",
-    "kickoff": "2027-01-03T11:30:00.000Z",
-    "dateVerified": true,
-    "market": "OU25",
-    "selection": "under",
-    "odds": 1.62,
-    "line": 4
-  },
-  {
-    "source": "tg:pickzonedaily",
-    "tipster": "TG:pickzonedaily",
-    "homeTeam": "Leeds United",
-    "awayTeam": "Everton",
-    "league": "Premier League",
-    "kickoff": "2027-01-01T20:00:00.000Z",
-    "dateVerified": true,
-    "market": "1X2",
-    "selection": "home",
-    "odds": 1.8
   }
 ]
