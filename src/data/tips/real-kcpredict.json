@@ -78,5 +78,39 @@
     "selection": "over",
     "odds": 1.38,
     "line": 1.5
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Cagliari",
+    "awayTeam": "Genoa",
+    "league": "Italy Serie A",
+    "kickoff": "2027-01-01T00:00:00Z",
+    "market": "OU25",
+    "selection": "under",
+    "odds": 1.6,
+    "line": 2.5
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Dundee",
+    "awayTeam": "Dundee Utd",
+    "league": "Scotland Premiership",
+    "kickoff": "2027-01-01T00:00:00Z",
+    "market": "1X2",
+    "selection": "draw",
+    "odds": 3.6
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Brighton",
+    "awayTeam": "Manchester United",
+    "league": "England Premier League",
+    "kickoff": "2027-01-01T00:00:00Z",
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.26
   }
 ]
