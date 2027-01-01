@@ -29,7 +29,7 @@
   {
     "source": "site:andysbetclub",
     "tipster": "Andy's Bet Club",
-    "homeTeam": "Barnsley FC",
+    "homeTeam": "Barnsley",
     "awayTeam": "Notts County",
     "league": "Championship",
     "kickoff": "2027-01-01T15:00:00.000Z",
@@ -81,13 +81,26 @@
   {
     "source": "site:andysbetclub",
     "tipster": "Andy's Bet Club",
-    "homeTeam": "Burnley FC",
-    "awayTeam": "Sheffield United",
+    "homeTeam": "Sheffield Wednesday",
+    "awayTeam": "Huddersfield Town",
     "league": "Championship",
-    "kickoff": "2027-01-01T17:30:00.000Z",
+    "kickoff": "2027-01-01T15:00:00.000Z",
     "dateVerified": true,
-    "market": "BTTS",
-    "selection": "yes",
+    "market": "1X2",
+    "selection": "home",
+    "odds": null,
+    "sport": "football"
+  },
+  {
+    "source": "site:andysbetclub",
+    "tipster": "Andy's Bet Club",
+    "homeTeam": "Port Vale",
+    "awayTeam": "Fleetwood Town",
+    "league": "Championship",
+    "kickoff": "2027-01-01T15:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
     "odds": null,
     "sport": "football"
   }
