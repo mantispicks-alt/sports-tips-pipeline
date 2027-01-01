@@ -112,5 +112,60 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.26
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Al Thaid",
+    "awayTeam": "Al Urooba",
+    "league": "United-Arab-Emirates Division 1",
+    "kickoff": "2027-01-01T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.6
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Dibba Al-Fujairah",
+    "awayTeam": "Dubai City",
+    "league": "United-Arab-Emirates Division 1",
+    "kickoff": "2027-01-01T00:00:00Z",
+    "market": "BTTS",
+    "selection": "no",
+    "odds": 1.99
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Emirates Club",
+    "awayTeam": "Forte Virtus",
+    "league": "United-Arab-Emirates Division 1",
+    "kickoff": "2027-01-01T00:00:00Z",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": 1.56
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Al-Dhafra",
+    "awayTeam": "Ajman",
+    "league": "United-Arab-Emirates Pro League",
+    "kickoff": "2027-01-01T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.76
+  },
+  {
+    "source": "web:kcpredict",
+    "tipster": "KCPredict",
+    "homeTeam": "Dubai United",
+    "awayTeam": "Al Ain",
+    "league": "United-Arab-Emirates Pro League",
+    "kickoff": "2027-01-01T00:00:00Z",
+    "market": "1X2",
+    "selection": "away",
+    "odds": 1.25
   }
 ]
