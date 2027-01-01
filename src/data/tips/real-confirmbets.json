@@ -2,9 +2,20 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
+    "homeTeam": "Millwall",
+    "awayTeam": "Wolves",
+    "league": "England Championship",
+    "kickoff": "2027-01-01T00:00:00Z",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
     "homeTeam": "NEOM SC",
     "awayTeam": "Al Ahli",
-    "league": "Saudi Professional League",
+    "league": "Saudi arabia Saudi Professional League",
     "kickoff": "2027-01-01T00:00:00Z",
     "market": "OU25",
     "selection": "over",
@@ -16,7 +27,7 @@
     "tipster": "ConfirmBets",
     "homeTeam": "Al Nassr",
     "awayTeam": "Al Hilal",
-    "league": "Saudi Professional League",
+    "league": "Saudi arabia Saudi Professional League",
     "kickoff": "2027-01-01T00:00:00Z",
     "market": "OU25",
     "selection": "over",
@@ -37,34 +48,23 @@
   {
     "source": "web:confirmbets",
     "tipster": "ConfirmBets",
+    "homeTeam": "Swansea City",
+    "awayTeam": "Charlton Athletic",
+    "league": "England Championship",
+    "kickoff": "2027-01-01T00:00:00Z",
+    "market": "BTTS",
+    "selection": "yes",
+    "odds": null
+  },
+  {
+    "source": "web:confirmbets",
+    "tipster": "ConfirmBets",
     "homeTeam": "Bristol City",
     "awayTeam": "West Ham United",
     "league": "England Championship",
     "kickoff": "2027-01-01T00:00:00Z",
     "market": "1X2",
     "selection": "away",
-    "odds": null
-  },
-  {
-    "source": "web:confirmbets",
-    "tipster": "ConfirmBets",
-    "homeTeam": "Middlesbrough",
-    "awayTeam": "Preston North End",
-    "league": "England Championship",
-    "kickoff": "2027-01-01T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
-    "odds": null
-  },
-  {
-    "source": "web:confirmbets",
-    "tipster": "ConfirmBets",
-    "homeTeam": "Briton Ferry",
-    "awayTeam": "Haverfordwest",
-    "league": "JD Cymru Premier",
-    "kickoff": "2027-01-01T00:00:00Z",
-    "market": "1X2",
-    "selection": "home",
     "odds": null
   }
 ]
