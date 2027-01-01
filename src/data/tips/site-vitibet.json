@@ -132,8 +132,8 @@
   {
     "source": "site:vitibet",
     "tipster": "Vitibet",
-    "homeTeam": "Bnei Yehuda Tel Aviv FC",
-    "awayTeam": "Hapoel Acre FC",
+    "homeTeam": "Bnei Yehuda Tel Aviv",
+    "awayTeam": "Hapoel Acre",
     "league": "Israel Liga Leumit",
     "kickoff": "2027-01-01T13:00:00.000Z",
     "dateVerified": true,
@@ -145,7 +145,20 @@
   {
     "source": "site:vitibet",
     "tipster": "Vitibet",
-    "homeTeam": "Pen-y-Bont FC",
+    "homeTeam": "Mohammedan Dhaka",
+    "awayTeam": "Brothers Union",
+    "league": "Bangladesh Premier League",
+    "kickoff": "2027-01-01T00:00:00Z",
+    "dateVerified": false,
+    "market": "1X2",
+    "selection": "home",
+    "odds": null,
+    "sport": "football"
+  },
+  {
+    "source": "site:vitibet",
+    "tipster": "Vitibet",
+    "homeTeam": "Penybont",
     "awayTeam": "Cambrian United",
     "league": "Wales Cymru Premier",
     "kickoff": "2027-01-01T14:30:00.000Z",
@@ -192,6 +205,45 @@
     "market": "1X2",
     "selection": "home",
     "odds": 1.5,
+    "sport": "football"
+  },
+  {
+    "source": "site:vitibet",
+    "tipster": "Vitibet",
+    "homeTeam": "Al-Karma",
+    "awayTeam": "Al-Kahrabaa",
+    "league": "Iraq Super League",
+    "kickoff": "2027-01-01T00:00:00Z",
+    "dateVerified": false,
+    "market": "1X2",
+    "selection": "home",
+    "odds": null,
+    "sport": "football"
+  },
+  {
+    "source": "site:vitibet",
+    "tipster": "Vitibet",
+    "homeTeam": "Grimsby",
+    "awayTeam": "Tranmere",
+    "league": "England League Two",
+    "kickoff": "2027-01-01T15:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": null,
+    "sport": "football"
+  },
+  {
+    "source": "site:vitibet",
+    "tipster": "Vitibet",
+    "homeTeam": "Leeds",
+    "awayTeam": "Everton",
+    "league": "England Premier League",
+    "kickoff": "2027-01-01T20:00:00.000Z",
+    "dateVerified": true,
+    "market": "1X2",
+    "selection": "home",
+    "odds": 1.75,
     "sport": "football"
   }
 ]
