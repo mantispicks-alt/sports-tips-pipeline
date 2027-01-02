@@ -58,9 +58,9 @@
     "awayTeam": "Elche",
     "league": "Spain - La Liga",
     "kickoff": "2027-01-03T17:30:00.000Z",
-    "home": 0.3837732880902531,
-    "draw": 0.26821724278130954,
-    "away": 0.34800946912843744
+    "home": 0.38367844092570036,
+    "draw": 0.26964068209500613,
+    "away": 0.34668087697929356
   },
   "2027-01-02|eibar|real sociedad ii": {
     "homeTeam": "Eibar",
@@ -76,9 +76,9 @@
     "awayTeam": "Venezia (Bookings)",
     "league": "Italy - Serie A Bookings",
     "kickoff": "2027-01-02T14:00:00.000Z",
-    "home": 0.25282615437135325,
-    "draw": 0.25492720274563047,
-    "away": 0.4922466428830163
+    "home": 0.2531532431480381,
+    "draw": 0.2559660569607941,
+    "away": 0.4908806998911677
   },
   "2027-01-02|maidenhead united|salisbury": {
     "homeTeam": "Maidenhead United",
@@ -121,9 +121,9 @@
     "awayTeam": "Genoa",
     "league": "Italy - Serie A",
     "kickoff": "2027-01-02T11:30:00.000Z",
-    "home": 0.34918356783210197,
-    "draw": 0.317232130252694,
-    "away": 0.333584301915204
+    "home": 0.3480388312971473,
+    "draw": 0.3194172168812635,
+    "away": 0.33254395182158936
   },
   "2027-01-02|dundee fc|dundee united": {
     "homeTeam": "Dundee FC",
@@ -211,27 +211,27 @@
     "awayTeam": "Difaa El Jadida",
     "league": "Morocco - Botola Pro",
     "kickoff": "2027-01-02T18:00:00.000Z",
-    "home": 0.3578358634859034,
-    "draw": 0.3277023170870905,
-    "away": 0.3144618194270061
+    "home": 0.36911975577038714,
+    "draw": 0.32767473056108054,
+    "away": 0.3032055136685323
   },
   "2027-01-02|fiorentina (bookings)|lazio (bookings)": {
     "homeTeam": "Fiorentina (Bookings)",
     "awayTeam": "Lazio (Bookings)",
     "league": "Italy - Serie A Bookings",
     "kickoff": "2027-01-02T14:00:00.000Z",
-    "home": 0.47991780462211603,
-    "draw": 0.21159508496881033,
-    "away": 0.3084871104090737
+    "home": 0.4805245486347922,
+    "draw": 0.21132402715400975,
+    "away": 0.3081514242111981
   },
   "2027-01-02|arsenal (bookings)|ipswich town (bookings)": {
     "homeTeam": "Arsenal (Bookings)",
     "awayTeam": "Ipswich Town (Bookings)",
     "league": "England - Premier League Bookings",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.1910222810095298,
-    "draw": 0.2109204352813558,
-    "away": 0.5980572837091145
+    "home": 0.19095697980684812,
+    "draw": 0.2107111501316945,
+    "away": 0.5983318700614574
   },
   "2027-01-02|sutton united|harrogate town": {
     "homeTeam": "Sutton United",
@@ -305,15 +305,6 @@
     "draw": 0.1633604979804722,
     "away": 0.12576339817608356
   },
-  "2027-01-02|toulouse|angers": {
-    "homeTeam": "Toulouse",
-    "awayTeam": "Angers",
-    "league": "France - Ligue 1",
-    "kickoff": "2027-01-02T20:00:00.000Z",
-    "home": 0.6421080582811934,
-    "draw": 0.20782904460496976,
-    "away": 0.15006289711383686
-  },
   "2027-01-05|venezia|roma": {
     "homeTeam": "Venezia",
     "awayTeam": "Roma",
@@ -322,6 +313,15 @@
     "home": 0.15817248478419174,
     "draw": 0.204975142268931,
     "away": 0.6368523729468772
+  },
+  "2027-01-02|toulouse|angers": {
+    "homeTeam": "Toulouse",
+    "awayTeam": "Angers",
+    "league": "France - Ligue 1",
+    "kickoff": "2027-01-02T20:00:00.000Z",
+    "home": 0.6421080582811934,
+    "draw": 0.20782904460496976,
+    "away": 0.15006289711383686
   },
   "2027-01-03|lens|paris saint-germain": {
     "homeTeam": "Lens",
@@ -337,9 +337,9 @@
     "awayTeam": "Venezia",
     "league": "Italy - Serie A",
     "kickoff": "2027-01-02T14:00:00.000Z",
-    "home": 0.4187532300225446,
-    "draw": 0.298008433635676,
-    "away": 0.2832383363417794
+    "home": 0.4198049985545715,
+    "draw": 0.29746918609234974,
+    "away": 0.2827258153530787
   },
   "2027-01-03|rangers|celtic": {
     "homeTeam": "Rangers",
@@ -373,9 +373,9 @@
     "awayTeam": "Dorking Wanderers",
     "league": "England - National League South",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.3335807483487873,
-    "draw": 0.231380764173301,
-    "away": 0.4350384874779116
+    "home": 0.33279706505886425,
+    "draw": 0.23165285901156232,
+    "away": 0.43555007592957345
   },
   "2027-01-06|al masry|ceramica cleopatra": {
     "homeTeam": "Al Masry",
@@ -472,18 +472,18 @@
     "awayTeam": "Hapoel Haifa",
     "league": "Israel - Premier League",
     "kickoff": "2027-01-02T16:00:00.000Z",
-    "home": 0.36369091543071225,
-    "draw": 0.3186856850931325,
-    "away": 0.31762339947615537
+    "home": 0.3624139035395324,
+    "draw": 0.3209254432016735,
+    "away": 0.31666065325879406
   },
   "2027-01-02|clyde|stranraer": {
     "homeTeam": "Clyde",
     "awayTeam": "Stranraer",
     "league": "Scotland - League Two",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.3780230683368473,
-    "draw": 0.2677663400719335,
-    "away": 0.3542105915912191
+    "home": 0.3687465390834385,
+    "draw": 0.2669856247369703,
+    "away": 0.36426783617959113
   },
   "2027-01-03|como|lecce": {
     "homeTeam": "Como",
@@ -535,9 +535,9 @@
     "awayTeam": "Club Africain",
     "league": "Tunisia - League 1",
     "kickoff": "2027-01-02T13:00:00.000Z",
-    "home": 0.1855033880025229,
-    "draw": 0.2853461901078563,
-    "away": 0.5291504218896208
+    "home": 0.18909025241651317,
+    "draw": 0.2883042737461651,
+    "away": 0.5226054738373217
   },
   "2027-01-02|crusaders|linfield": {
     "homeTeam": "Crusaders",
@@ -598,9 +598,9 @@
     "awayTeam": "Hull City (Bookings)",
     "league": "England - Premier League Bookings",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.22760418548315026,
-    "draw": 0.20282061861942943,
-    "away": 0.5695751958974203
+    "home": 0.22689608350274854,
+    "draw": 0.20235324003335636,
+    "away": 0.5707506764638951
   },
   "2027-01-02|stafford rangers|padiham": {
     "homeTeam": "Stafford Rangers",
@@ -616,9 +616,9 @@
     "awayTeam": "Pau FC",
     "league": "France - Ligue 2",
     "kickoff": "2027-01-02T18:00:00.000Z",
-    "home": 0.3390101055151935,
-    "draw": 0.2756892524735625,
-    "away": 0.385300642011244
+    "home": 0.33847318355976247,
+    "draw": 0.27702127991634734,
+    "away": 0.38450553652389013
   },
   "2027-01-04|annecy|saint-etienne": {
     "homeTeam": "Annecy",
@@ -737,15 +737,6 @@
     "draw": 0.23947043935362447,
     "away": 0.5561035758323057
   },
-  "2027-01-04|barletta|casertana": {
-    "homeTeam": "Barletta",
-    "awayTeam": "Casertana",
-    "league": "Italy - Serie C Group C",
-    "kickoff": "2027-01-04T19:30:00.000Z",
-    "home": 0.34288358822380544,
-    "draw": 0.31296757045931234,
-    "away": 0.34414884131688217
-  },
   "2027-01-03|manchester city (bookings)|tottenham hotspur (bookings)": {
     "homeTeam": "Manchester City (Bookings)",
     "awayTeam": "Tottenham Hotspur (Bookings)",
@@ -754,6 +745,15 @@
     "home": 0.25193184002346847,
     "draw": 0.21619682725418216,
     "away": 0.5318713327223493
+  },
+  "2027-01-04|barletta|casertana": {
+    "homeTeam": "Barletta",
+    "awayTeam": "Casertana",
+    "league": "Italy - Serie C Group C",
+    "kickoff": "2027-01-04T19:30:00.000Z",
+    "home": 0.34288358822380544,
+    "draw": 0.31296757045931234,
+    "away": 0.34414884131688217
   },
   "2027-01-02|worthing|kidderminster harriers": {
     "homeTeam": "Worthing",
@@ -805,9 +805,9 @@
     "awayTeam": "Lyon",
     "league": "France - Ligue 1",
     "kickoff": "2027-01-03T14:00:00.000Z",
-    "home": 0.2535359801488834,
-    "draw": 0.26461952026468155,
-    "away": 0.48184449958643516
+    "home": 0.25395764731816867,
+    "draw": 0.2657858117138094,
+    "away": 0.48025654096802195
   },
   "2027-01-06|lazio|internazionale": {
     "homeTeam": "Lazio",
@@ -823,18 +823,18 @@
     "awayTeam": "Kilmarnock",
     "league": "Scotland - Premiership",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.7159683095644924,
-    "draw": 0.1644393997258202,
-    "away": 0.11959229070968741
+    "home": 0.7146843473238861,
+    "draw": 0.16528060980513484,
+    "away": 0.12003504287097916
   },
   "2027-01-02|nashama al-mustaqbal|al istiqlal": {
     "homeTeam": "Nashama Al-Mustaqbal",
     "awayTeam": "Al Istiqlal",
     "league": "Jordan - Pro League Women",
     "kickoff": "2027-01-02T14:30:00.000Z",
-    "home": 0.6637248065117236,
-    "draw": 0.16662284362031712,
-    "away": 0.16965234986795924
+    "home": 0.6844322546121946,
+    "draw": 0.16030248850216217,
+    "away": 0.15526525688564322
   },
   "2027-01-04|leganes|celta vigo ii": {
     "homeTeam": "Leganes",
@@ -877,9 +877,9 @@
     "awayTeam": "Ballymena United",
     "league": "Northern Ireland - Premiership",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.6542710453829499,
-    "draw": 0.21410776776025753,
-    "away": 0.13162118685679253
+    "home": 0.6609070554709401,
+    "draw": 0.2111117826512008,
+    "away": 0.12798116187785924
   },
   "2027-01-05|genoa|monza": {
     "homeTeam": "Genoa",
@@ -904,18 +904,18 @@
     "awayTeam": "Atletico Madrid",
     "league": "Spain - La Liga",
     "kickoff": "2027-01-02T13:00:00.000Z",
-    "home": 0.19115909192415081,
-    "draw": 0.23477305949907842,
-    "away": 0.574067848576771
+    "home": 0.19085401182092712,
+    "draw": 0.234861611634005,
+    "away": 0.5742843765450678
   },
   "2027-01-02|al markhiya|al khor": {
     "homeTeam": "Al Markhiya",
     "awayTeam": "Al Khor",
     "league": "Qatar - Emir Cup",
     "kickoff": "2027-01-02T16:00:00.000Z",
-    "home": 0.47094074638741584,
-    "draw": 0.2603063671620696,
-    "away": 0.26875288645051437
+    "home": 0.4316474544511552,
+    "draw": 0.2647605025848656,
+    "away": 0.3035920429639792
   },
   "2027-01-02|western sydney wanderers|adelaide united": {
     "homeTeam": "Western Sydney Wanderers",
@@ -931,27 +931,27 @@
     "awayTeam": "Kelty Hearts",
     "league": "Scotland - League Two",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.32467947995763957,
-    "draw": 0.29584281561929654,
-    "away": 0.3794777044230639
+    "home": 0.323771599488279,
+    "draw": 0.2980414061514622,
+    "away": 0.3781869943602587
   },
   "2027-01-02|dunkerque|boulogne": {
     "homeTeam": "Dunkerque",
     "awayTeam": "Boulogne",
     "league": "France - Ligue 2",
     "kickoff": "2027-01-02T18:00:00.000Z",
-    "home": 0.375314309847919,
-    "draw": 0.27530218716638183,
-    "away": 0.34938350298569915
+    "home": 0.3917420501447908,
+    "draw": 0.27500516414175863,
+    "away": 0.3332527857134505
   },
   "2027-01-02|dover athletic|maidstone united": {
     "homeTeam": "Dover Athletic",
     "awayTeam": "Maidstone United",
     "league": "England - National League South",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.3307159710671876,
-    "draw": 0.24890728348740962,
-    "away": 0.4203767454454029
+    "home": 0.327386434133917,
+    "draw": 0.2483324920333386,
+    "away": 0.42428107383274444
   },
   "2027-01-03|renate|alcione": {
     "homeTeam": "Renate",
@@ -1003,9 +1003,9 @@
     "awayTeam": "Spartans",
     "league": "Scotland - League Two",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.2928408776802285,
-    "draw": 0.290945467468706,
-    "away": 0.41621365485106543
+    "home": 0.29122534636790653,
+    "draw": 0.2940804968224938,
+    "away": 0.4146941568095996
   },
   "2027-01-03|lille|strasbourg": {
     "homeTeam": "Lille",
@@ -1066,9 +1066,9 @@
     "awayTeam": "Hull City",
     "league": "England - Premier League",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.47032582730395633,
-    "draw": 0.30277225132692187,
-    "away": 0.2269019213691218
+    "home": 0.48426989651865415,
+    "draw": 0.29709809602371423,
+    "away": 0.2186320074576317
   },
   "2027-01-02|stirling albion|dumbarton": {
     "homeTeam": "Stirling Albion",
@@ -1093,18 +1093,18 @@
     "awayTeam": "Atletico Madrid (Bookings)",
     "league": "Spain - La Liga Bookings",
     "kickoff": "2027-01-02T13:00:00.000Z",
-    "home": 0.39767225288347957,
-    "draw": 0.2347581747301966,
-    "away": 0.3675695723863238
+    "home": 0.3981455081379986,
+    "draw": 0.2338474883240903,
+    "away": 0.3680070035379111
   },
   "2027-01-02|al wasl|al-nasr dubai": {
     "homeTeam": "Al Wasl",
     "awayTeam": "Al-Nasr Dubai",
     "league": "UAE - Pro League",
     "kickoff": "2027-01-02T15:45:00.000Z",
-    "home": 0.6001460653642506,
-    "draw": 0.2081431440569655,
-    "away": 0.19171079057878404
+    "home": 0.6011986172118302,
+    "draw": 0.20715865730531638,
+    "away": 0.19164272548285344
   },
   "2027-01-02|rodez|red star": {
     "homeTeam": "Rodez",
@@ -1237,9 +1237,9 @@
     "awayTeam": "AD Ceuta",
     "league": "Spain - Segunda Division",
     "kickoff": "2027-01-04T20:00:00.000Z",
-    "home": 0.5675177167265314,
-    "draw": 0.24075332491991067,
-    "away": 0.19172895835355794
+    "home": 0.5687470268046074,
+    "draw": 0.2400142527190483,
+    "away": 0.1912387204763443
   },
   "2027-01-03|udinese|atalanta": {
     "homeTeam": "Udinese",
@@ -1318,9 +1318,9 @@
     "awayTeam": "Burton Albion",
     "league": "England - League 1",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.7585884516921043,
-    "draw": 0.14807933934205658,
-    "away": 0.093332208965839
+    "home": 0.7539215003180354,
+    "draw": 0.15019587835089082,
+    "away": 0.09588262133107374
   },
   "2027-01-02|scarborough athletic|chester": {
     "homeTeam": "Scarborough Athletic",
@@ -1372,36 +1372,36 @@
     "awayTeam": "Frosinone",
     "league": "Italy - Serie A",
     "kickoff": "2027-01-02T17:00:00.000Z",
-    "home": 0.6592278923129231,
-    "draw": 0.16768151330633943,
-    "away": 0.17309059438073748
+    "home": 0.6603488166498671,
+    "draw": 0.16713942238670865,
+    "away": 0.1725117609634243
   },
   "2027-01-02|levante|valencia": {
     "homeTeam": "Levante",
     "awayTeam": "Valencia",
     "league": "Spain - La Liga",
     "kickoff": "2027-01-02T15:15:00.000Z",
-    "home": 0.36243061278435157,
-    "draw": 0.297949092718424,
-    "away": 0.33962029449722453
+    "home": 0.3631931535196942,
+    "draw": 0.2965522079197503,
+    "away": 0.3402546385605556
   },
   "2027-01-02|fiorentina|lazio": {
     "homeTeam": "Fiorentina",
     "awayTeam": "Lazio",
     "league": "Italy - Serie A",
     "kickoff": "2027-01-02T14:00:00.000Z",
-    "home": 0.27902314751975943,
-    "draw": 0.24636394959123797,
-    "away": 0.47461290288900254
+    "home": 0.27780777631849385,
+    "draw": 0.24924142399782612,
+    "away": 0.47295079968367987
   },
   "2027-01-02|oxford city|kings lynn town": {
     "homeTeam": "Oxford City",
     "awayTeam": "Kings Lynn Town",
     "league": "England - National League North",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.4692485687370064,
-    "draw": 0.26085226593323263,
-    "away": 0.269899165329761
+    "home": 0.46856190898594463,
+    "draw": 0.2619338739186085,
+    "away": 0.2695042170954469
   },
   "2027-01-03|albinoleffe|giana erminio": {
     "homeTeam": "Albinoleffe",
@@ -1426,9 +1426,9 @@
     "awayTeam": "Perth Glory (Bookings)",
     "league": "Australia - A League Bookings",
     "kickoff": "2027-01-03T06:00:00.000Z",
-    "home": 0.2967345838849898,
-    "draw": 0.24413877139743875,
-    "away": 0.45912664471757136
+    "home": 0.3011488277388534,
+    "draw": 0.24786243998881496,
+    "away": 0.45098873227233166
   },
   "2027-01-03|hong kong fc|southern district": {
     "homeTeam": "Hong Kong FC",
@@ -1462,9 +1462,9 @@
     "awayTeam": "Arbroath",
     "league": "Scotland - Championship",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.5690941032185356,
-    "draw": 0.2679350768448849,
-    "away": 0.16297081993657947
+    "home": 0.5629067014953304,
+    "draw": 0.27098835336174415,
+    "away": 0.16610494514292548
   },
   "2027-01-03|foggia|crotone": {
     "homeTeam": "Foggia",
@@ -1489,9 +1489,9 @@
     "awayTeam": "Alloa Athletic",
     "league": "Scotland - League One",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.33247559531103216,
-    "draw": 0.24890740513825918,
-    "away": 0.41861699955070863
+    "home": 0.33310656395507526,
+    "draw": 0.24937977896096172,
+    "away": 0.4175136570839631
   },
   "2027-01-05|sunderland|liverpool": {
     "homeTeam": "Sunderland",
@@ -1516,18 +1516,18 @@
     "awayTeam": "Marseille (Bookings)",
     "league": "France - Ligue 1 Bookings",
     "kickoff": "2027-01-02T16:00:00.000Z",
-    "home": 0.3943870192790541,
-    "draw": 0.2274558799307416,
-    "away": 0.3781571007902042
+    "home": 0.39464000445076736,
+    "draw": 0.22689376177267703,
+    "away": 0.3784662337765556
   },
   "2027-01-03|hapoel beer sheva|hapoel petah tikva": {
     "homeTeam": "Hapoel Beer Sheva",
     "awayTeam": "Hapoel Petah Tikva",
     "league": "Israel - Premier League",
     "kickoff": "2027-01-03T18:15:00.000Z",
-    "home": 0.7202242687889996,
-    "draw": 0.1645381566440329,
-    "away": 0.11523757456696755
+    "home": 0.7130338961024779,
+    "draw": 0.16746827854318086,
+    "away": 0.11949782535434135
   },
   "2027-01-02|montpellier|guingamp": {
     "homeTeam": "Montpellier",
@@ -1624,18 +1624,9 @@
     "awayTeam": "PVF-CAND",
     "league": "Vietnam - Cup",
     "kickoff": "2027-01-02T11:00:00.000Z",
-    "home": 0.22011353629305394,
-    "draw": 0.25060017566882314,
-    "away": 0.529286288038123
-  },
-  "2027-01-03|pergolettese|cittadella": {
-    "homeTeam": "Pergolettese",
-    "awayTeam": "Cittadella",
-    "league": "Italy - Serie C Group A",
-    "kickoff": "2027-01-03T16:30:00.000Z",
-    "home": 0.21949983866266157,
-    "draw": 0.28354842380435,
-    "away": 0.4969517375329884
+    "home": 0.2199366911651505,
+    "draw": 0.25753270674893686,
+    "away": 0.5225306020859126
   },
   "2027-01-02|espanyol (bookings)|barcelona (bookings)": {
     "homeTeam": "Espanyol (Bookings)",
@@ -1646,14 +1637,23 @@
     "draw": 0.2024728738265194,
     "away": 0.2601574532642742
   },
+  "2027-01-03|pergolettese|cittadella": {
+    "homeTeam": "Pergolettese",
+    "awayTeam": "Cittadella",
+    "league": "Italy - Serie C Group A",
+    "kickoff": "2027-01-03T16:30:00.000Z",
+    "home": 0.21518199730374363,
+    "draw": 0.2812921290054962,
+    "away": 0.5035258736907601
+  },
   "2027-01-02|roma (bookings)|frosinone (bookings)": {
     "homeTeam": "Roma (Bookings)",
     "awayTeam": "Frosinone (Bookings)",
     "league": "Italy - Serie A Bookings",
     "kickoff": "2027-01-02T17:00:00.000Z",
-    "home": 0.2503289074883142,
-    "draw": 0.2443210137085947,
-    "away": 0.505350078803091
+    "home": 0.25732638690669735,
+    "draw": 0.24299255633629777,
+    "away": 0.49968105675700497
   },
   "2027-01-02|savoia|picerno": {
     "homeTeam": "Savoia",
@@ -1678,9 +1678,18 @@
     "awayTeam": "Santa Clara",
     "league": "Portugal - Primeira Liga",
     "kickoff": "2027-01-02T20:30:00.000Z",
-    "home": 0.7139117381034067,
-    "draw": 0.17845505567256031,
-    "away": 0.10763320622403301
+    "home": 0.7189910243375933,
+    "draw": 0.1765189669403635,
+    "away": 0.10449000872204325
+  },
+  "2027-01-02|girona (bookings)|sabadell (bookings)": {
+    "homeTeam": "Girona (Bookings)",
+    "awayTeam": "Sabadell (Bookings)",
+    "league": "Spain - Segunda Division Bookings",
+    "kickoff": "2027-01-02T15:15:00.000Z",
+    "home": 0.28285462784859644,
+    "draw": 0.19072148143318224,
+    "away": 0.5264238907182213
   },
   "2027-01-05|ghazl el mahallah|zed": {
     "homeTeam": "Ghazl El Mahallah",
@@ -1732,9 +1741,9 @@
     "awayTeam": "Crystal Palace (Bookings)",
     "league": "England - Premier League Bookings",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.24731438810017672,
-    "draw": 0.22210272717734322,
-    "away": 0.53058288472248
+    "home": 0.24711094629510708,
+    "draw": 0.2215066795705538,
+    "away": 0.5313823741343392
   },
   "2027-01-03|hatta|shabab al ahli": {
     "homeTeam": "Hatta",
@@ -1813,9 +1822,9 @@
     "awayTeam": "Burgos",
     "league": "Spain - Segunda Division",
     "kickoff": "2027-01-02T17:30:00.000Z",
-    "home": 0.5145988178889426,
-    "draw": 0.26724334745440254,
-    "away": 0.2181578346566551
+    "home": 0.5111436205479414,
+    "draw": 0.2683796957544593,
+    "away": 0.2204766836975993
   },
   "2027-01-03|bologna|juventus": {
     "homeTeam": "Bologna",
@@ -1876,9 +1885,9 @@
     "awayTeam": "Coventry City (Bookings)",
     "league": "England - Premier League Bookings",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.25565186833782355,
-    "draw": 0.23588497130139394,
-    "away": 0.5084631603607824
+    "home": 0.25599237598199454,
+    "draw": 0.23569630525196428,
+    "away": 0.5083113187660412
   },
   "2027-01-04|vizela|leixoes": {
     "homeTeam": "Vizela",
@@ -1930,27 +1939,27 @@
     "awayTeam": "Marseille",
     "league": "France - Ligue 1",
     "kickoff": "2027-01-02T16:00:00.000Z",
-    "home": 0.35308066730457216,
-    "draw": 0.2631359986687191,
-    "away": 0.3837833340267088
+    "home": 0.35142621449600026,
+    "draw": 0.26214496000242177,
+    "away": 0.386428825501578
   },
   "2027-01-02|bournemouth|aston villa": {
     "homeTeam": "Bournemouth",
     "awayTeam": "Aston Villa",
     "league": "England - Premier League",
     "kickoff": "2027-01-02T17:30:00.000Z",
-    "home": 0.43750479187735714,
-    "draw": 0.261795320206936,
-    "away": 0.30069988791570673
+    "home": 0.43719545208446137,
+    "draw": 0.2623172712506767,
+    "away": 0.30048727666486197
   },
   "2027-01-02|arsenal|ipswich town": {
     "homeTeam": "Arsenal",
     "awayTeam": "Ipswich Town",
     "league": "England - Premier League",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.8314289629253337,
-    "draw": 0.11296736552606217,
-    "away": 0.05560367154860418
+    "home": 0.8384011752098797,
+    "draw": 0.10941093452615556,
+    "away": 0.05218789026396483
   },
   "2027-01-02|troyes (bookings)|rennes (bookings)": {
     "homeTeam": "Troyes (Bookings)",
@@ -2020,9 +2029,9 @@
     "awayTeam": "Van Hien University",
     "league": "Vietnam - Cup",
     "kickoff": "2027-01-02T11:00:00.000Z",
-    "home": 0.6431722923833555,
-    "draw": 0.2118558416296729,
-    "away": 0.14497186598697165
+    "home": 0.6315372849840456,
+    "draw": 0.22179658064862817,
+    "away": 0.14666613436732626
   },
   "2027-01-02|real sociedad|osasuna": {
     "homeTeam": "Real Sociedad",
@@ -2056,9 +2065,9 @@
     "awayTeam": "Fulham",
     "league": "England - Premier League",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.5118571560146319,
-    "draw": 0.27139284982768597,
-    "away": 0.21674999415768206
+    "home": 0.5183183974696891,
+    "draw": 0.26917501317870324,
+    "away": 0.2125065893516078
   },
   "2027-01-02|lorient (bookings)|auxerre (bookings)": {
     "homeTeam": "Lorient (Bookings)",
@@ -2074,27 +2083,27 @@
     "awayTeam": "Folkestone Invicta",
     "league": "England - National League South",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.5901067836614821,
-    "draw": 0.22301716931966667,
-    "away": 0.18687604701885116
+    "home": 0.600183353069254,
+    "draw": 0.21979449176821117,
+    "away": 0.18002215516253486
   },
   "2027-01-02|brighton|manchester united": {
     "homeTeam": "Brighton",
     "awayTeam": "Manchester United",
     "league": "England - Premier League",
     "kickoff": "2027-01-02T12:30:00.000Z",
-    "home": 0.5378633994797747,
-    "draw": 0.22996534894622195,
-    "away": 0.23217125157400345
+    "home": 0.5437076289165259,
+    "draw": 0.2284149089640476,
+    "away": 0.22787746211942633
   },
   "2027-01-02|wellington phoenix (bookings)|newcastle jets (bookings)": {
     "homeTeam": "Wellington Phoenix (Bookings)",
     "awayTeam": "Newcastle Jets (Bookings)",
     "league": "Australia - A League Bookings",
     "kickoff": "2027-01-02T04:00:00.000Z",
-    "home": 0.3607400827900585,
-    "draw": 0.263855603412157,
-    "away": 0.3754043137977844
+    "home": 0.3601169712793733,
+    "draw": 0.26518642297650125,
+    "away": 0.37469660574412533
   },
   "2027-01-02|chanmari|real kashmir": {
     "homeTeam": "Chanmari",
@@ -2155,9 +2164,9 @@
     "awayTeam": "Newcastle United",
     "league": "England - Premier League",
     "kickoff": "2027-01-03T14:00:00.000Z",
-    "home": 0.5355479269510289,
-    "draw": 0.23946569713556065,
-    "away": 0.22498637591341047
+    "home": 0.5352298892374953,
+    "draw": 0.2399173440910889,
+    "away": 0.22485276667141582
   },
   "2027-01-04|aris limassol|ypsonas": {
     "homeTeam": "Aris Limassol",
@@ -2191,9 +2200,9 @@
     "awayTeam": "Getafe",
     "league": "Spain - La Liga",
     "kickoff": "2027-01-03T15:15:00.000Z",
-    "home": 0.8925882192590653,
-    "draw": 0.07107466057466659,
-    "away": 0.03633712016626803
+    "home": 0.8933720222601063,
+    "draw": 0.07066562657595908,
+    "away": 0.03596235116393463
   },
   "2027-01-02|spennymoor town|worksop town": {
     "homeTeam": "Spennymoor Town",
@@ -2317,9 +2326,9 @@
     "awayTeam": "Tonbridge Angels",
     "league": "England - National League South",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.37225982021723086,
-    "draw": 0.25694020199776263,
-    "away": 0.3707999777850065
+    "home": 0.36934306569343067,
+    "draw": 0.256934306569343,
+    "away": 0.3737226277372262
   },
   "2027-01-05|arsenal|brentford": {
     "homeTeam": "Arsenal",
@@ -2398,9 +2407,9 @@
     "awayTeam": "Fulham (Bookings)",
     "league": "England - Premier League Bookings",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.2917870424085688,
-    "draw": 0.2262250155957793,
-    "away": 0.481987941995652
+    "home": 0.2917276909323602,
+    "draw": 0.22539352160055215,
+    "away": 0.4828787874670877
   },
   "2027-01-02|girona|sabadell": {
     "homeTeam": "Girona",
@@ -2470,18 +2479,18 @@
     "awayTeam": "Auxerre",
     "league": "France - Ligue 1",
     "kickoff": "2027-01-02T20:00:00.000Z",
-    "home": 0.5983932664959583,
-    "draw": 0.2389560064349049,
-    "away": 0.1626507270691369
+    "home": 0.6034378482290996,
+    "draw": 0.23699868241929553,
+    "away": 0.15956346935160493
   },
   "2027-01-02|tamworth|gateshead": {
     "homeTeam": "Tamworth",
     "awayTeam": "Gateshead",
     "league": "England - National League",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.5137714350631016,
-    "draw": 0.2142598095492141,
-    "away": 0.27196875538768434
+    "home": 0.5083660538964514,
+    "draw": 0.2145425489993857,
+    "away": 0.2770913971041628
   },
   "2027-01-03|juventud torremolinos|ud ibiza": {
     "homeTeam": "Juventud Torremolinos",
@@ -2497,9 +2506,9 @@
     "awayTeam": "Walton and Hersham",
     "league": "England - National League South",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.5916759024294319,
-    "draw": 0.20790612087735513,
-    "away": 0.20041797669321307
+    "home": 0.6043329887857555,
+    "draw": 0.2038284603224896,
+    "away": 0.19183855089175494
   },
   "2027-01-02|loughborough university|mickleover": {
     "homeTeam": "Loughborough University",
@@ -2515,18 +2524,18 @@
     "awayTeam": "Newcastle Jets",
     "league": "Australia - A League",
     "kickoff": "2027-01-02T04:00:00.000Z",
-    "home": 0.49571460695361763,
-    "draw": 0.2136476283517116,
-    "away": 0.2906377646946707
+    "home": 0.5137842142957981,
+    "draw": 0.20871993752861803,
+    "away": 0.27749584817558387
   },
   "2027-01-02|sport recife|decisao": {
     "homeTeam": "Sport Recife",
     "awayTeam": "Decisao",
     "league": "Brazil - Pernambucano",
     "kickoff": "2027-01-02T19:30:00.000Z",
-    "home": 0.31841957861174547,
-    "draw": 0.2667585850316687,
-    "away": 0.41482183635658587
+    "home": 0.47768362598515657,
+    "draw": 0.21787635264383215,
+    "away": 0.3044400213710113
   },
   "2027-01-03|internazionale|sassuolo": {
     "homeTeam": "Internazionale",
@@ -2569,9 +2578,9 @@
     "awayTeam": "Barcelona",
     "league": "Spain - La Liga",
     "kickoff": "2027-01-02T20:00:00.000Z",
-    "home": 0.05762828857794993,
-    "draw": 0.10974316458124403,
-    "away": 0.8326285468408061
+    "home": 0.06240113535755136,
+    "draw": 0.11531131958886437,
+    "away": 0.8222875450535843
   },
   "2027-01-02|al-qadisiyah|al-khaleej": {
     "homeTeam": "Al-Qadisiyah",
@@ -2596,9 +2605,9 @@
     "awayTeam": "Scunthorpe United",
     "league": "England - National League",
     "kickoff": "2027-01-02T15:00:00.000Z",
-    "home": 0.516687574788036,
-    "draw": 0.24012091265295793,
-    "away": 0.243191512559006
+    "home": 0.5217253702729313,
+    "draw": 0.23973967585815278,
+    "away": 0.23853495386891582
   },
   "2027-01-02|coleraine|carrick rangers": {
     "homeTeam": "Coleraine",
@@ -2641,9 +2650,9 @@
     "awayTeam": "CE Europa",
     "league": "Spain - Primera Federacion",
     "kickoff": "2027-01-02T15:30:00.000Z",
-    "home": 0.581414623310456,
-    "draw": 0.2450593550409568,
-    "away": 0.17352602164858713
+    "home": 0.5841530597831968,
+    "draw": 0.2432226353513394,
+    "away": 0.17262430486546373
   },
   "2027-01-02|sorrento|salernitana": {
     "homeTeam": "Sorrento",
@@ -2686,8 +2695,8 @@
     "awayTeam": "Valencia (Bookings)",
     "league": "Spain - La Liga Bookings",
     "kickoff": "2027-01-02T15:15:00.000Z",
-    "home": 0.3476170256716281,
-    "draw": 0.20904531839933896,
-    "away": 0.44333765592903285
+    "home": 0.3495087105913558,
+    "draw": 0.20688407981192358,
+    "away": 0.44360720959672073
   }
 }
